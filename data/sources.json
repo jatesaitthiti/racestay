@@ -340,20 +340,48 @@
   ],
   "followUps": [
     {
+      "event": "atm-2026",
+      "todo": "2027 date not announced (checked 2026-12-01). Page shows TBA with 2026 details labelled. When announced: update events.json, atm-2026.html, data/hotels/atm-2026.json race dates."
+    },
+    {
+      "event": "bangsaen42-marathon",
+      "todo": "2027 date not announced (checked 2026-12-01); course page was a loading placeholder."
+    },
+    {
       "event": "amazing-nan-marathon",
-      "todo": "Confirm start times and finish point from an official source (only aggregators have them as of 2026-10-22)."
+      "todo": "2027 date not announced; official FB shows nothing without login (checked 2026-12-01). Start times and finish still unconfirmed."
     },
     {
-      "event": "ironman-703-bangsaen",
-      "todo": "Watch ironman.com for the next date and transition location."
+      "event": "korat-marathon",
+      "todo": "2027 is 6–7 Nov (save-the-date on koratmarathon.com, 2026-12-01). Start, finish, distances per day and times not announced; times set to TBA, finish TBC."
     },
     {
-      "event": "pattaya-marathon",
-      "todo": "Watch pattayamarathon.com for the 2027 date."
+      "event": "laguna-phuket-triathlon",
+      "todo": "2027 is 21 Nov (lagunaphukettri.com, 2026-12-01). Race-schedule page still shows 2026; start times set to TBA until the 2027 schedule is posted."
+    },
+    {
+      "event": "doi-inthanon-utmb",
+      "todo": "Running 27 Nov – 6 Dec 2026. After 6 Dec switch to dateTba unless chiangmai.utmb.world has announced 2027 (not on the UTMB calendar as of 2026-12-01). Do not confuse with 'Ultra Trail Chiang Mai' (8–10 Jan 2027, non-UTMB)."
+    },
+    {
+      "event": "chiang-mai-marathon",
+      "todo": "20 Dec 2026 confirmed. After race day, switch to dateTba until the 2027 date is out."
     },
     {
       "event": "chiang-mai-gran-fondo",
-      "todo": "Route and finish point to be announced by the organizer."
+      "todo": "13 Dec 2026 confirmed. Finish point still not stated (route maps are images/GPX). After race day, switch to dateTba."
+    },
+    {
+      "event": "buriram-marathon",
+      "todo": "23 Jan 2027 confirmed; burirammarathon.com/start-finish/ still 'Coming Soon', so re-confirm the Chang Arena finish when published."
+    },
+    {
+      "event": "pattaya-marathon",
+      "todo": "Last held 26–27 Sep 2026; next date not announced (checked 2026-12-01)."
+    },
+    {
+      "event": "ironman-703-bangsaen",
+      "todo": "ironman.com shows date TBD (checked 2026-12-01). Watch for date and transition location."
     }
   ],
   "removedEvents": [

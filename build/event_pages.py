@@ -196,6 +196,11 @@ def headlines(ev):
         else:
             th_s, en_s = f"{d1} {TH_MON[m1-1]}–{d2} {TH_MON[m2-1]}", f"{d1} {EN_MONTH[m1-1]}–{d2} {EN_MONTH[m2-1]}"
         out.append((f"แข่ง {th_s} {y}", f"Racing {en_s} {y}"))
+    elif re.match(r"\d{1,2}–\d{1,2} [A-Z]{3} \d{4}$", d.get("dayLabel", "")):
+        # multi-day weekend announced, but which distance runs on which day isn't out yet
+        span, y = d["dayLabel"].rsplit(" ", 1)
+        (m1, d1), (_, d2) = daymonths(span)
+        out.append((f"แข่ง {d1}–{d2} {TH_MON[m1-1]} {y}", f"Racing {d1}–{d2} {EN_MONTH[m1-1]} {y}"))
     else:
         y, m, dd = (int(v) for v in ev["date"].split("-"))
         wd = date(y, m, dd).weekday()

@@ -6,13 +6,14 @@
       "name": "Amazing Thailand Marathon",
       "sport": "road",
       "date": "2026-11-29",
-      "dateLabel": "28–29 NOV 2026",
+      "dateLabel": "TBA",
       "city": "Bangkok",
       "featured": true,
-      "blurbTh": "สนามหลวง · ปล่อยตัวตี 2 · ที่พักเดินถึงสตาร์ท + แผนที่ Stay22",
-      "blurbEn": "Sanam Luang · 2 AM start · walkable hotels + Stay22 map",
+      "blurbTh": "ฟูลปล่อยตัวตี 2 ที่สนามหลวง ฮาล์ฟสตาร์ทเอ็มบีเค · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 28–29 พ.ย. 2026)",
+      "blurbEn": "Full starts 2 AM at Sanam Luang, half from MBK · next edition not announced yet (last held 28–29 Nov 2026)",
       "source": "https://amazingthailandmarathon.com/",
-      "checkedOn": "2026-10-22"
+      "checkedOn": "2026-12-01",
+      "dateTba": true
     },
     {
       "slug": "buriram-marathon",
@@ -24,7 +25,7 @@
       "blurbTh": "วิ่งช่วงเย็นถึงค่ำ สตาร์ทที่สนามช้าง อินเตอร์เนชั่นแนล เซอร์กิต เข้าเส้นชัยที่ช้าง อารีน่า · พักใกล้สนามเดินไปได้",
       "blurbEn": "An evening race from Chang International Circuit to the finish at Chang Arena · stay near the circuit and walk over",
       "source": "https://burirammarathon.com/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "23 JAN 2027",
         "start": "Chang International Circuit",
@@ -83,7 +84,7 @@
       "blurbTh": "สตาร์ทที่ข่วงประตูท่าแพ · ฟูลและฮาล์ฟวิ่งไปจบที่แม่ริม มีรถสองแถวพากลับประตูท่าแพ",
       "blurbEn": "Starts at Tha Phae Gate · the full and half finish in Mae Rim, with free songthaews back to the gate",
       "source": "https://www.chiangmaimarathon.com",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "20 DEC 2026",
         "start": "Tha Phae Gate",
@@ -127,14 +128,14 @@
       "slug": "pattaya-marathon",
       "name": "Amazing Thailand Pattaya Marathon",
       "sport": "road",
-      "date": "2027-09-26",
+      "date": "2026-09-27",
       "dateLabel": "TBA",
       "city": "Chonburi",
       "blurbTh": "สตาร์ทและเข้าเส้นชัยหน้าเทอร์มินอล 21 ถนนพัทยาเหนือ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด ก.ย. 2026)",
       "blurbEn": "Start and finish outside Terminal21 on North Pattaya Road · next date not announced yet (last held Sep 2026)",
       "dateTba": true,
       "source": "https://www.pattayamarathon.com",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "TBA",
         "start": "Terminal21 Pattaya (Dolphin Roundabout)",
@@ -186,7 +187,7 @@
       "blurbTh": "สตาร์ทและเข้าเส้นชัยที่ลากูน่า โกรฟ · 10 กม. และ 5 กม. วิ่งเย็นวันเสาร์ ฟูลและฮาล์ฟวิ่งเช้ามืดวันอาทิตย์",
       "blurbEn": "Start and finish at Laguna Grove · the 10K/5K run on Saturday evening, the full and half before dawn on Sunday",
       "source": "https://phuketmarathon.com/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "12–13 JUN 2027",
         "start": "Laguna Grove, Laguna Phuket",
@@ -234,7 +235,7 @@
       "blurbTh": "สตาร์ทและเข้าเส้นชัยที่ถนนกัลปพฤกษ์ หน้าศูนย์ประชุมกาญจนาภิเษก ม.ขอนแก่น · พักรอบมหาวิทยาลัยหรือในเมือง",
       "blurbEn": "Start and finish on Kalapaphruek Road at KKU's Kanjanaphisek Convention Center · stay by the university or in town",
       "source": "https://www.khonkaenmarathon.com/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "9–10 JAN 2027",
         "start": "Kanjanaphisek Convention Center, KKU",
@@ -286,7 +287,7 @@
       "blurbTh": "เทรลซีรีส์ UTMB สองสุดสัปดาห์ · ดอยอินทนนท์ (28–29 พ.ย.) แล้วต่อที่สวนเฉลิมพระเกียรติ อบจ.เชียงใหม่ (4–6 ธ.ค.)",
       "blurbEn": "A UTMB World Series event over two weekends · Doi Inthanon (28–29 Nov), then Chiang Mai PAO Park (4–6 Dec)",
       "source": "https://chiangmai.utmb.world/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "27 NOV – 6 DEC 2026",
         "start": "Doi Inthanon NP HQ / Chiang Mai PAO Park",
@@ -320,28 +321,28 @@
           {
             "name": "Inthanon 20",
             "km": "20",
-            "time": "29 NOV",
+            "time": "29 NOV · 07:00",
             "start": "Doi Inthanon NP HQ",
             "finish": "Doi Inthanon NP HQ"
           },
           {
             "name": "Elephant 100",
-            "km": "100",
+            "km": "94",
             "time": "4 DEC · 08:00",
             "start": "Wat Nong Bua Noi (Mae Taeng)",
             "finish": "Chiang Mai PAO Park"
           },
           {
             "name": "Chiang Dao 160",
-            "km": "173",
+            "km": "167",
             "time": "4 DEC · 10:00",
             "start": "Wat Tham Chiang Dao",
             "finish": "Chiang Mai PAO Park"
           },
           {
             "name": "Hmong 50",
-            "km": "63",
-            "time": "5 DEC",
+            "km": "57",
+            "time": "5 DEC · 06:00",
             "start": "Chiang Mai PAO Park",
             "finish": "Chiang Mai PAO Park"
           },
@@ -355,7 +356,7 @@
           {
             "name": "Chedi 20",
             "km": "17",
-            "time": "6 DEC",
+            "time": "6 DEC · 07:30",
             "start": "Chiang Mai PAO Park",
             "finish": "Chiang Mai PAO Park"
           }
@@ -388,15 +389,15 @@
       "slug": "laguna-phuket-triathlon",
       "name": "Laguna Phuket Triathlon",
       "sport": "tri",
-      "date": "2026-11-15",
-      "dateLabel": "15 NOV 2026",
+      "date": "2027-11-21",
+      "dateLabel": "21 NOV 2027",
       "city": "Phuket",
       "blurbTh": "ว่ายทะเลหน้าหาดลากูน่า ปั่น 50 กม. วิ่ง 12 กม. · จุดทรานซิชันและเส้นชัยที่ลากูน่า โกรฟ",
       "blurbEn": "A sea swim off Laguna beach, 50 km bike and 12 km run · transition and finish at Laguna Grove",
       "source": "https://www.lagunaphukettri.com/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
-        "dayLabel": "15 NOV 2026",
+        "dayLabel": "21 NOV 2027",
         "start": "Laguna Grove (transition)",
         "finish": "Laguna Grove",
         "lat": 7.99727,
@@ -406,19 +407,19 @@
           {
             "name": "Triathlon (Individual / Pro / Relay)",
             "km": "1.8 / 50 / 12",
-            "time": "06:30–06:37",
+            "time": null,
             "start": "SAii Laguna Phuket beach (swim)"
           },
           {
             "name": "Sprint",
             "km": "0.5 / 20 / 6",
-            "time": "07:15",
+            "time": null,
             "start": "SAii Laguna Phuket beach (swim)"
           },
           {
             "name": "Duathlon",
             "km": "4 / 50 / 12",
-            "time": "06:45",
+            "time": null,
             "start": "Laguna Grove"
           }
         ],
@@ -441,7 +442,7 @@
       "blurbEn": "IRONMAN 70.3 on Bang Saen beach (1.9 / 90 / 21.1 km) · ironman.com hasn't announced the next date yet",
       "dateTba": true,
       "source": "https://www.ironman.com/races/im703-bangsaen",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "TBA",
         "start": "Bang Saen (transition TBA)",
@@ -484,7 +485,7 @@
       "blurbTh": "ปั่น 4 ระยะ 25–120 กม. สตาร์ทที่สวนเฉลิมพระเกียรติ อบจ.เชียงใหม่ 7 โมงเช้า · พักเชียงใหม่ฝั่งเหนือ",
       "blurbEn": "Four routes from 25 to 120 km, starting 7 am at Chiang Mai PAO Park · stay on the north side of town",
       "source": "https://chiangmaigranfondo.com/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "13 DEC 2026",
         "start": "Chiang Mai PAO Park",
@@ -545,7 +546,7 @@
       "blurbTh": "วิ่ง 8 กม. สลับ 8 สเตชันออกกำลังกาย ที่ไบเทค บางนา · พักย่านบางนาเดินถึงฮอลล์ หรือพักแนว BTS",
       "blurbEn": "8 km of running split by 8 workout stations at BITEC Bang Na · stay in Bang Na within walking distance, or along the BTS",
       "source": "https://hyroxthailand.com/event/hyrox-bangkok/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "11–14 FEB 2027",
         "start": "BITEC Bang Na",
@@ -598,7 +599,7 @@
       "blurbTh": "ปล่อยตัวหลังเที่ยงคืนที่ถนนสนามไชย ข้างพระบรมมหาราชวัง · พักย่านเกาะรัตนโกสินทร์เดินถึงเส้นสตาร์ท",
       "blurbEn": "A past-midnight start on Sanam Chai Road beside the Grand Palace · stay in Rattanakosin and walk to the line",
       "source": "https://www.bkkmarathon.com/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
         "dayLabel": "10 JAN 2027",
         "start": "Sanam Chai Road (Grand Palace)",
@@ -659,14 +660,14 @@
       "name": "Bangsaen42 Chonburi Marathon",
       "sport": "road",
       "date": "2026-11-15",
-      "dateLabel": "15 NOV 2026",
+      "dateLabel": "TBA",
       "city": "Chonburi",
-      "blurbTh": "มาราธอนระยะเดียวเลียบชายหาดบางแสน · สตาร์ทและเข้าเส้นชัยหน้าโรงแรมบางแสนเฮอริเทจ",
-      "blurbEn": "A marathon-only race along Bang Saen beach · start and finish at Bangsaen Heritage Hotel",
+      "blurbTh": "มาราธอนระยะเดียวเลียบชายหาดบางแสน สตาร์ทและเข้าเส้นชัยหน้าโรงแรมบางแสนเฮอริเทจ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 15 พ.ย. 2026)",
+      "blurbEn": "A marathon-only race along Bang Saen beach, start and finish at Bangsaen Heritage Hotel · next edition not announced yet (last held 15 Nov 2026)",
       "source": "https://www.bangsaen42.com",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
-        "dayLabel": "15 NOV 2026",
+        "dayLabel": "TBA",
         "start": "Bangsaen Heritage Hotel",
         "lat": 13.2916,
         "lng": 100.91,
@@ -674,13 +675,13 @@
         "distances": [
           {
             "km": "42.195",
-            "time": "02:30 / 02:45 / 03:00"
+            "time": null
           }
         ],
         "zoneTh": "ริมหาดบางแสน / ถนนบางแสนสาย 1–2",
         "zoneEn": "Bang Saen beachfront / Bang Saen Sai 1–2 roads",
-        "zoneNoteTh": "ปล่อยตัวเป็นรอบตั้งแต่ 02:30 น. และถนนบางแสนสาย 1 ช่วงจุดปล่อยตัวปิดตั้งแต่ค่ำวันเสาร์ พักริมหาดในระยะเดินจะสะดวกที่สุด",
-        "zoneNoteEn": "Waves start from 02:30 and Bang Saen Sai 1 Road at the start closes from Saturday evening — a walkable beachfront stay is easiest",
+        "zoneNoteTh": "รอบล่าสุด (15 พ.ย. 2026) ปล่อยตัวเป็นรอบตั้งแต่ 02:30 น. และปิดถนนบางแสนสาย 1 ตั้งแต่ค่ำวันเสาร์ พักริมหาดในระยะเดินสะดวกที่สุด · รอผู้จัดประกาศวันรอบหน้า",
+        "zoneNoteEn": "Last edition (15 Nov 2026) started in waves from 02:30 with Bang Saen Beach Road 1 closed from Saturday evening, so a beachfront stay within walking distance works best · waiting for the organizer to announce the next date",
         "schedule": [
           {
             "when": "13–14 NOV",
@@ -699,52 +700,52 @@
         ],
         "cityPage": "city-chonburi.html",
         "officialUrl": "https://www.bangsaen42.com"
-      }
+      },
+      "dateTba": true
     },
     {
       "slug": "korat-marathon",
       "name": "Korat Marathon",
       "sport": "road",
-      "date": "2026-11-08",
-      "dateLabel": "8 NOV 2026",
+      "date": "2027-11-06",
+      "dateLabel": "6–7 NOV 2027",
       "city": "Nakhon Ratchasima",
-      "blurbTh": "ปล่อยตัวที่อนุสาวรีย์ท้าวสุรนารี เข้าเส้นชัยที่สวนน้ำบุ่งตาหลั่ว · พักกลางเมืองโคราชใกล้ย่าโม",
-      "blurbEn": "Start at the Thao Suranari Monument, finish at Bung Ta Lua Water Park · stay in central Korat near the monument",
+      "blurbTh": "ปี 2027 จัด 2 วัน 6–7 พ.ย. · จุดปล่อยตัวและเวลารอผู้จัดประกาศ (ปีก่อนสตาร์ทที่อนุสาวรีย์ท้าวสุรนารี) · พักกลางเมืองโคราชใกล้ย่าโม",
+      "blurbEn": "2027 runs over two days, 6–7 Nov · start point and times still to be announced (last year started at the Thao Suranari Monument) · stay in central Korat near the monument",
       "source": "https://www.koratmarathon.com",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
-        "dayLabel": "8 NOV 2026",
+        "dayLabel": "6–7 NOV 2027",
         "start": "Thao Suranari Monument",
-        "finish": "Bung Ta Lua Water Park",
+        "finish": null,
         "lat": 14.9747,
         "lng": 102.0981,
         "startMap": "Thao Suranari Monument",
         "distances": [
           {
             "km": "42.195",
-            "time": "03:00"
+            "time": null
           },
           {
             "km": "21.1",
-            "time": "04:00"
+            "time": null
           },
           {
             "km": "10",
-            "time": "05:00"
+            "time": null
           },
           {
             "km": "5",
-            "time": "05:30"
+            "time": null
           }
         ],
         "zoneTh": "ในเมืองโคราช / รอบอนุสาวรีย์ย่าโม",
         "zoneEn": "Central Korat / around the monument",
-        "zoneNoteTh": "จุดปล่อยตัวกับเส้นชัยอยู่คนละที่ พักใกล้อนุสาวรีย์แล้วเดินไปสตาร์ท จบแล้วค่อยนั่งรถกลับจากสวนน้ำบุ่งตาหลั่ว",
-        "zoneNoteEn": "Start and finish are in different places — stay near the monument, walk to the start, and ride back from Bung Ta Lua after",
+        "zoneNoteTh": "ผู้จัดประกาศวัน 6–7 พ.ย. 2027 แล้ว แต่ยังไม่ประกาศจุดปล่อยตัว เส้นชัย และเวลา · ปีก่อนปล่อยตัวที่อนุสาวรีย์ท้าวสุรนารีและเข้าเส้นชัยที่สวนน้ำบุ่งตาหลั่ว พักกลางเมืองใกล้อนุสาวรีย์ไว้ก่อนได้",
+        "zoneNoteEn": "The organizer has set 6–7 Nov 2027 but not yet the start, finish or times · last year started at the Thao Suranari Monument and finished at Bung Ta Lua Water Park, so central Korat near the monument is a safe base",
         "cityPage": "city-nakhon-ratchasima.html",
         "officialUrl": "https://www.koratmarathon.com",
-        "finishLat": 14.9586576,
-        "finishLng": 102.0882256
+        "finishTbc": true
       }
     },
     {
@@ -752,14 +753,14 @@
       "name": "Amazing Nan Marathon",
       "sport": "road",
       "date": "2026-11-01",
-      "dateLabel": "1 NOV 2026",
+      "dateLabel": "TBA",
       "city": "Nan",
-      "blurbTh": "มาราธอนผ่านเมืองเก่าน่าน สตาร์ทที่ข่วงเมืองน่านข้างวัดภูมินทร์ · พักในตัวเมืองเดินถึงจุดปล่อยตัว",
-      "blurbEn": "A marathon through Nan's old town, starting at Khuang Muang Nan by Wat Phumin · stay in town and walk to the start",
+      "blurbTh": "มาราธอนผ่านเมืองเก่าน่าน สตาร์ทที่ข่วงเมืองน่านข้างวัดภูมินทร์ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 1 พ.ย. 2026)",
+      "blurbEn": "A marathon through Nan's old town, starting at Khuang Muang Nan by Wat Phumin · next edition not announced yet (last held 1 Nov 2026)",
       "source": "https://www.facebook.com/marathonofnan/",
-      "checkedOn": "2026-10-22",
+      "checkedOn": "2026-12-01",
       "detail": {
-        "dayLabel": "1 NOV 2026",
+        "dayLabel": "TBA",
         "start": "Khuang Muang Nan (Wat Phumin)",
         "finish": null,
         "finishTbc": true,
@@ -789,7 +790,8 @@
         "zoneNoteTh": "เมืองเก่าน่านเล็กและเดินง่าย พักในตัวเมืองเดินถึงข่วงเมืองได้ · เวลาปล่อยตัวและจุดเส้นชัยรอประกาศทางการ",
         "zoneNoteEn": "Nan's old town is compact — stay in town and walk to the plaza · start times and finish point await official confirmation",
         "officialUrl": "https://www.facebook.com/marathonofnan/"
-      }
+      },
+      "dateTba": true
     }
   ],
   "cities": [
