@@ -34,6 +34,30 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Grande Centre Point Pattaya",
+      "zoneTh": "พัทยาเหนือ",
+      "zoneEn": "North Pattaya",
+      "lat": 12.9495973,
+      "lng": 100.8893276,
+      "website": "https://grandecentrepointpattaya.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/838813335"
+    },
+    {
+      "name": "The Green Park Resort",
+      "zoneTh": "พัทยาเหนือ",
+      "zoneEn": "North Pattaya",
+      "lat": 12.9517759,
+      "lng": 100.885278,
+      "website": "https://www.greenparkpattaya.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/284816315"
     }
   ]
 }

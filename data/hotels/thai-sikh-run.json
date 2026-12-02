@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "way/1355673681"
+    },
+    {
+      "name": "Bangkok Bed and Bike",
+      "zoneTh": "วังบูรพา",
+      "zoneEn": "Wang Burapha",
+      "lat": 13.7473942,
+      "lng": 100.4974451,
+      "website": "https://www.bangkokbedandbike.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/138947233"
+    },
+    {
+      "name": "Green Teak House",
+      "zoneTh": "เสาชิงช้า",
+      "zoneEn": "Sao Chingcha",
+      "lat": 13.7539614,
+      "lng": 100.5001684,
+      "website": "https://www.greenteakhouse.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1524453899"
     }
   ]
 }

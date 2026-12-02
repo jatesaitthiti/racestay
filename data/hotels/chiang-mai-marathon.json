@@ -34,6 +34,30 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Hotel M Chiang Mai",
+      "zoneTh": "ประตูท่าแพ",
+      "zoneEn": "Tha Phae Gate",
+      "lat": 18.78811,
+      "lng": 98.99292,
+      "website": "https://hotelmchiangmai.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "relation/13477671"
+    },
+    {
+      "name": "Amora Hotel Chiang Mai",
+      "zoneTh": "ประตูท่าแพ",
+      "zoneEn": "Tha Phae Gate",
+      "lat": 18.78937,
+      "lng": 98.99399,
+      "website": "https://www.amorahotels.com/amora-tapae-hotel-chiang-mai/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/481700410"
     }
   ]
 }

@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/6789821552"
+    },
+    {
+      "name": "Wild Hippie Chang Resort",
+      "zoneTh": "บางเบ้า",
+      "zoneEn": "Bang Bao",
+      "lat": 11.97428,
+      "lng": 102.31085,
+      "website": "https://www.facebook.com/people/Wild-Hippie-Chang-Resort/100090926850183/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/395277966"
+    },
+    {
+      "name": "Klong Kloi Cottage",
+      "zoneTh": "หาดคลองกลอย",
+      "zoneEn": "Khlong Kloi Beach",
+      "lat": 11.97485,
+      "lng": 102.32421,
+      "website": "https://www.facebook.com/klongkloicottage/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/6593663585"
+    },
+    {
+      "name": "Chivapuri Beach Resort",
+      "zoneTh": "หาดคลองกลอย",
+      "zoneEn": "Khlong Kloi Beach",
+      "lat": 11.97414,
+      "lng": 102.32653,
+      "website": "https://www.chivapuriresort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3392281632"
     }
   ]
 }

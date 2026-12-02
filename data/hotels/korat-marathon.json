@@ -23,6 +23,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Urban-Bamboo",
+      "zoneTh": "ใกล้อนุสาวรีย์ย่าโม ในเมืองโคราช",
+      "zoneEn": "near Thao Suranari Monument, Korat city",
+      "lat": 14.9733353,
+      "lng": 102.1007538,
+      "website": "https://urban-bamboo.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4733956191"
+    },
+    {
+      "name": "Korat Hotel",
+      "zoneTh": "ถนนอัษฎางค์ ในเมืองโคราช",
+      "zoneEn": "Atsadang Road, Korat city",
+      "lat": 14.9767017,
+      "lng": 102.1017022,
+      "website": "https://korathotel.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/561162765"
+    },
+    {
+      "name": "Centre Point Hotel Terminal21 Korat",
+      "zoneTh": "เทอร์มินอล 21 ถนนมิตรภาพ",
+      "zoneEn": "Terminal 21, Mittraphap Road",
+      "lat": 14.9829313,
+      "lng": 102.0902779,
+      "website": "https://www.centrepoint.com/korat",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12480534585"
     }
   ]
 }

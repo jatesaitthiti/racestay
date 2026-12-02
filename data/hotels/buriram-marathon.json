@@ -23,6 +23,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Diamond Hotel Buriram",
+      "zoneTh": "ใกล้สนามช้างอารีน่า",
+      "zoneEn": "near Chang Arena",
+      "lat": 14.9709721,
+      "lng": 103.0775326,
+      "website": "https://www.facebook.com/DiamondHotelBuriram",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1497691520"
+    },
+    {
+      "name": "Fortune Hotel Buriram",
+      "zoneTh": "ตำบลอิสาณ เมืองบุรีรัมย์",
+      "zoneEn": "Isan, Mueang Buriram",
+      "lat": 14.9802575,
+      "lng": 103.0739005,
+      "website": "https://www.fortunehotelgroup.com/fortune-buriram-hotel/en/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12804142601"
+    },
+    {
+      "name": "HOP INN Buriram",
+      "zoneTh": "ถนนจิระ ตัวเมืองบุรีรัมย์",
+      "zoneEn": "Jira Road, Buriram town",
+      "lat": 14.986899,
+      "lng": 103.0876213,
+      "website": "https://www.hopinnhotel.com/our-hotels/hop-inn-buriram",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/5181140321"
     }
   ]
 }

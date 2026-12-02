@@ -34,6 +34,30 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Piman Garden Boutique Hotel",
+      "zoneTh": "ถนนกลางเมือง ในเมืองขอนแก่น",
+      "zoneEn": "Klang Muang Road, Khon Kaen city",
+      "lat": 16.4372343,
+      "lng": 102.8358901,
+      "website": "https://pimangardenhotel.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/683753211"
+    },
+    {
+      "name": "Ad Lib Khon Kaen",
+      "zoneTh": "ถนนศรีจันทร์ ในเมืองขอนแก่น",
+      "zoneEn": "Srichan Road, Khon Kaen city",
+      "lat": 16.4301002,
+      "lng": 102.8323441,
+      "website": "https://www.adlibhotels.co/khon-kaen",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/10556309470"
     }
   ]
 }

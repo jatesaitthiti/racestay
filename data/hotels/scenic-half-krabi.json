@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/13551127901"
+    },
+    {
+      "name": "The Tama Hotel",
+      "zoneTh": "อ่าวน้ำเมา",
+      "zoneEn": "Ao Nam Mao",
+      "lat": 8.03454,
+      "lng": 98.86114,
+      "website": "https://thetamahotel.com/en-gb/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12415421001"
+    },
+    {
+      "name": "Pinthong Aonang Villa",
+      "zoneTh": "อ่าวนาง",
+      "zoneEn": "Ao Nang",
+      "lat": 8.04563,
+      "lng": 98.84594,
+      "website": "https://www.facebook.com/pinja2018/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12197736701"
     }
   ]
 }

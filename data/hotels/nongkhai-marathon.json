@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/3326552493"
+    },
+    {
+      "name": "Iyara Hotel Nongkhai",
+      "zoneTh": "ถนนมิตรภาพ เมืองหนองคาย",
+      "zoneEn": "Mittraphap Road, Nong Khai",
+      "lat": 17.8710961,
+      "lng": 102.7435216,
+      "website": "https://www.facebook.com/Iyarahotel/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/629211731"
+    },
+    {
+      "name": "Asawann Hotel",
+      "zoneTh": "ถนนมิตรภาพ เมืองหนองคาย",
+      "zoneEn": "Mittraphap Road, Nong Khai",
+      "lat": 17.8728983,
+      "lng": 102.742927,
+      "website": "https://www.facebook.com/asawann.hotelnongkhai/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/629214156"
+    },
+    {
+      "name": "Crystal Nongkhai Hotel",
+      "zoneTh": "ตัวเมืองหนองคาย",
+      "zoneEn": "Nong Khai town",
+      "lat": 17.8750361,
+      "lng": 102.7412133,
+      "website": "https://www.facebook.com/CrystalNongkhai/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/629209103"
     }
   ]
 }

@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/13765516786"
+    },
+    {
+      "name": "U Pattaya",
+      "zoneTh": "บางเสร่",
+      "zoneEn": "Bang Saray",
+      "lat": 12.7775658,
+      "lng": 100.9039336,
+      "website": "https://www.uhotelsresorts.com/upattaya/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/683323933"
+    },
+    {
+      "name": "Sunset Park Resort & Spa",
+      "zoneTh": "นาจอมเทียน",
+      "zoneEn": "Na Jomtien",
+      "lat": 12.7943168,
+      "lng": 100.9113374,
+      "website": "https://www.sunsetpark.co.th/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/186631032"
+    },
+    {
+      "name": "Kantary Hotel, Ban Chang",
+      "zoneTh": "บ้านฉาง",
+      "zoneEn": "Ban Chang",
+      "lat": 12.7193674,
+      "lng": 101.0448508,
+      "website": "https://www.kantaryhotel-banchang.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/11546007287"
     }
   ]
 }

@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/2485971307"
+    },
+    {
+      "name": "Full House Hotel",
+      "zoneTh": "คอหงส์",
+      "zoneEn": "Kho Hong",
+      "lat": 6.99871,
+      "lng": 100.50719,
+      "website": "https://www.facebook.com/Fullhousehotel/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4386876790"
+    },
+    {
+      "name": "SUBANAN Hotel and Residence Hatyai",
+      "zoneTh": "คอหงส์",
+      "zoneEn": "Kho Hong",
+      "lat": 6.99699,
+      "lng": 100.50195,
+      "website": "https://www.facebook.com/SUBANANHotelandResidenceHatyai/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1315024484"
+    },
+    {
+      "name": "Richmann Resort Hotel Hatyai",
+      "zoneTh": "คอหงส์",
+      "zoneEn": "Kho Hong",
+      "lat": 6.99731,
+      "lng": 100.49718,
+      "website": "https://www.richmannhatyai.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12338721693"
     }
   ]
 }

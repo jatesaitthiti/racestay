@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/4605033294"
+    },
+    {
+      "name": "Chiang Dao Nest",
+      "zoneTh": "ถ้ำเชียงดาว",
+      "zoneEn": "Chiang Dao Cave",
+      "lat": 19.40455,
+      "lng": 98.92623,
+      "website": "https://www.chiangdaonest.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1014183053"
+    },
+    {
+      "name": "Malee's Nature Lovers Bungalows",
+      "zoneTh": "ถ้ำเชียงดาว",
+      "zoneEn": "Chiang Dao Cave",
+      "lat": 19.40372,
+      "lng": 98.92639,
+      "website": "http://www.maleenature.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1986321693"
     }
   ]
 }

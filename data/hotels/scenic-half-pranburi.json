@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "way/1232134198"
+    },
+    {
+      "name": "Pran Seaview Resort",
+      "zoneTh": "ปากน้ำปราณ",
+      "zoneEn": "Pak Nam Pran",
+      "lat": 12.38734,
+      "lng": 99.99225,
+      "website": "https://www.facebook.com/pranseaviewresort/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/5687123744"
+    },
+    {
+      "name": "Bacchus Home Resort",
+      "zoneTh": "ปากน้ำปราณ",
+      "zoneEn": "Pak Nam Pran",
+      "lat": 12.39607,
+      "lng": 99.99485,
+      "website": "https://bacchushomeresort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/9681407676"
+    },
+    {
+      "name": "Pattawia Resort & Spa",
+      "zoneTh": "ปากน้ำปราณ",
+      "zoneEn": "Pak Nam Pran",
+      "lat": 12.3813,
+      "lng": 99.99919,
+      "website": "https://pattawiabeachresort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1232134196"
     }
   ]
 }

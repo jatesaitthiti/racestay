@@ -23,6 +23,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Khum Muang Min Boutique Hotel",
+      "zoneTh": "ในเวียง เมืองน่าน",
+      "zoneEn": "Nai Wiang, Nan",
+      "lat": 18.77364,
+      "lng": 100.77294,
+      "website": "https://www.facebook.com/khummuangmin",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/246845817"
+    },
+    {
+      "name": "Wiang Phumin Hotel",
+      "zoneTh": "ในเวียง เมืองน่าน",
+      "zoneEn": "Nai Wiang, Nan",
+      "lat": 18.77322,
+      "lng": 100.77041,
+      "website": "https://www.wiangphumin.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/246845821"
+    },
+    {
+      "name": "Pukha Nanfa Hotel",
+      "zoneTh": "ในเวียง เมืองน่าน",
+      "zoneEn": "Nai Wiang, Nan",
+      "lat": 18.77838,
+      "lng": 100.77533,
+      "website": "https://www.pukhananfahotel.co.th/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/246845822"
     }
   ]
 }

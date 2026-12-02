@@ -13,6 +13,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/14002662517"
+    },
+    {
+      "name": "Dragon Hills Golf & Country Club",
+      "zoneTh": "ปากท่อ",
+      "zoneEn": "Pak Tho",
+      "lat": 13.4602286,
+      "lng": 99.6260053,
+      "website": "https://www.dragonhillsgolf.com/hotel-and-resort/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/204090576"
+    },
+    {
+      "name": "My Room Ratchaburi",
+      "zoneTh": "ตัวเมืองราชบุรี",
+      "zoneEn": "Ratchaburi town",
+      "lat": 13.535314,
+      "lng": 99.8094605,
+      "website": "https://myroomth.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1179702867"
+    },
+    {
+      "name": "HOP INN Ratchaburi",
+      "zoneTh": "ตัวเมืองราชบุรี",
+      "zoneEn": "Ratchaburi town",
+      "lat": 13.5364484,
+      "lng": 99.8184617,
+      "website": "https://www.hopinnhotel.com/our-hotels/hop-inn-ratchaburi",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13327724511"
     }
   ]
 }

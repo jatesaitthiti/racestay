@@ -23,6 +23,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "HOP INN Bangkok Bangna",
+      "zoneTh": "บางนา",
+      "zoneEn": "Bang Na",
+      "lat": 13.6722608,
+      "lng": 100.6158257,
+      "website": "https://www.hopinnhotel.com/our-hotels/hop-inn-bangkok-bangna",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12463441203"
+    },
+    {
+      "name": "Lasalle Suites & Spa",
+      "zoneTh": "ลาซาล",
+      "zoneEn": "Lasalle",
+      "lat": 13.6644741,
+      "lng": 100.6182854,
+      "website": "https://lasallesuitesandspa.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/10654143305"
+    },
+    {
+      "name": "Marigold Sukhumvit",
+      "zoneTh": "แบริ่ง",
+      "zoneEn": "Bearing",
+      "lat": 13.6521795,
+      "lng": 100.5997744,
+      "website": "https://www.marigoldsukhumvit.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/336447586"
     }
   ]
 }

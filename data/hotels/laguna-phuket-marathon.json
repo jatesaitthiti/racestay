@@ -23,6 +23,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Hilton Garden Inn Phuket Bang Tao",
+      "zoneTh": "บางเทา",
+      "zoneEn": "Bang Tao",
+      "lat": 7.9962,
+      "lng": 98.29987,
+      "website": "https://www.hilton.com/en/hotels/hktbtgi-hilton-garden-inn-phuket-bang-tao/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1020883441"
+    },
+    {
+      "name": "Cassia Phuket",
+      "zoneTh": "บางเทา",
+      "zoneEn": "Bang Tao",
+      "lat": 8.00021,
+      "lng": 98.29634,
+      "website": "https://www.cassia.com/thailand/cassia-phuket",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/611236208"
+    },
+    {
+      "name": "SAii Laguna Phuket",
+      "zoneTh": "บางเทา",
+      "zoneEn": "Bang Tao",
+      "lat": 7.99722,
+      "lng": 98.29406,
+      "website": "https://www.saiihotels.com/thailand/laguna-phuket/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/611761515"
     }
   ]
 }

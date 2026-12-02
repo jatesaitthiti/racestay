@@ -33,6 +33,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "Royal Orchid Park Hotel",
+      "zoneTh": "ช้างเผือก",
+      "zoneEn": "Chang Phueak",
+      "lat": 18.84084,
+      "lng": 98.97572,
+      "website": "https://www.facebook.com/RoyalOrchidPark/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13624254201"
+    },
+    {
+      "name": "Pause and Play Hotel",
+      "zoneTh": "คลองชลประทาน ช้างเผือก",
+      "zoneEn": "Khlong Chonprathan, Chang Phueak",
+      "lat": 18.81819,
+      "lng": 98.96354,
+      "website": "https://pauseandplayhotel.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/443317068"
+    },
+    {
+      "name": "Nattida Place",
+      "zoneTh": "ถนนโชตนา",
+      "zoneEn": "Chotana Road",
+      "lat": 18.82682,
+      "lng": 98.98495,
+      "website": "https://www.facebook.com/nattidaplaces/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4348202493"
     }
   ]
 }

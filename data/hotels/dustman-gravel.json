@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/1834101319"
+    },
+    {
+      "name": "Yoko River Kwai Resort",
+      "zoneTh": "ลุ่มสุ่ม ไทรโยค",
+      "zoneEn": "Lum Sum, Sai Yok",
+      "lat": 14.1108094,
+      "lng": 99.1535529,
+      "website": "https://www.facebook.com/p/Yoko-River-Kwai-Resort-100063685683347/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/7048145494"
+    },
+    {
+      "name": "Mida Resort Kanchanaburi",
+      "zoneTh": "ถนนลาดหญ้า–ศรีสวัสดิ์",
+      "zoneEn": "Lat Ya–Si Sawat Road",
+      "lat": 14.1751964,
+      "lng": 99.2627632,
+      "website": "https://mhg.co.th/midaresortkanchanaburi/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1034943411"
     }
   ]
 }

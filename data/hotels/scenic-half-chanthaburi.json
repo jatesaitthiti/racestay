@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "way/1467037972"
+    },
+    {
+      "name": "BedTel",
+      "zoneTh": "ตัวเมืองจันทบุรี",
+      "zoneEn": "Chanthaburi town",
+      "lat": 12.657201,
+      "lng": 102.089834,
+      "website": "https://bedtel.co/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/5837812985"
+    },
+    {
+      "name": "Mercure Rayong Lomtalay Villas & Resort",
+      "zoneTh": "แหลมแม่พิมพ์",
+      "zoneEn": "Laem Mae Phim",
+      "lat": 12.64407,
+      "lng": 101.6366251,
+      "website": "https://www.mercurerayonglomtalay.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/2926179357"
+    },
+    {
+      "name": "Kasemsarn Hotel",
+      "zoneTh": "ตัวเมืองจันทบุรี",
+      "zoneEn": "Chanthaburi town",
+      "lat": 12.6116567,
+      "lng": 102.1131407,
+      "website": "http://www.hotelkasemsarn.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/551783566"
     }
   ]
 }

@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/12803454101"
+    },
+    {
+      "name": "Pimsiri Hotel",
+      "zoneTh": "ตัวเมืองนครพนม",
+      "zoneEn": "Nakhon Phanom town",
+      "lat": 17.3847109,
+      "lng": 104.7929093,
+      "website": "https://www.facebook.com/pimsirihotel/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3476223568"
+    },
+    {
+      "name": "Mekong Heritage Hotel",
+      "zoneTh": "ถนนนครพนม–ธาตุพนม ริมโขง",
+      "zoneEn": "Nakhon Phanom–That Phanom Road, riverside",
+      "lat": 17.376891,
+      "lng": 104.7937964,
+      "website": "https://www.facebook.com/MekongHeritageHotel/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/6917917626"
     }
   ]
 }

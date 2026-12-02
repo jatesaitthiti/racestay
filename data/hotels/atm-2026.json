@@ -43,6 +43,30 @@
           "source": "official website + OpenStreetMap",
           "checkedOn": "2026-11-04",
           "facilities": {}
+        },
+        {
+          "name": "New Siam Palace Ville",
+          "zoneTh": "บางลำพู",
+          "zoneEn": "Banglamphu",
+          "lat": 13.7599606,
+          "lng": 100.4930821,
+          "website": "https://www.newsiampalaceville.com/",
+          "source": "official website + OpenStreetMap",
+          "checkedOn": "2026-12-02",
+          "facilities": {},
+          "osm": "node/4329284690"
+        },
+        {
+          "name": "Riva Surya Bangkok",
+          "zoneTh": "ถนนพระอาทิตย์",
+          "zoneEn": "Phra Athit Road",
+          "lat": 13.7621571,
+          "lng": 100.4930821,
+          "website": "https://www.rivasuryabangkok.com/",
+          "source": "official website + OpenStreetMap",
+          "checkedOn": "2026-12-02",
+          "facilities": {},
+          "osm": "way/214117737"
         }
       ]
     },
@@ -87,6 +111,30 @@
           "source": "official website + OpenStreetMap",
           "checkedOn": "2026-11-04",
           "facilities": {}
+        },
+        {
+          "name": "ibis Bangkok Siam",
+          "zoneTh": "สนามกีฬาแห่งชาติ",
+          "zoneEn": "National Stadium",
+          "lat": 13.7469672,
+          "lng": 100.528996,
+          "website": "https://all.accor.com/hotel/8016/index.en.shtml",
+          "source": "official website + OpenStreetMap",
+          "checkedOn": "2026-12-02",
+          "facilities": {},
+          "osm": "node/4586283530"
+        },
+        {
+          "name": "Mercure Bangkok Siam",
+          "zoneTh": "สนามกีฬาแห่งชาติ",
+          "zoneEn": "National Stadium",
+          "lat": 13.7469847,
+          "lng": 100.5288795,
+          "website": "https://all.accor.com/hotel/8015/index.en.shtml",
+          "source": "official website + OpenStreetMap",
+          "checkedOn": "2026-12-02",
+          "facilities": {},
+          "osm": "node/5486035928"
         }
       ]
     },
@@ -131,6 +179,30 @@
           "source": "official website + OpenStreetMap",
           "checkedOn": "2026-11-04",
           "facilities": {}
+        },
+        {
+          "name": "New Siam Palace Ville",
+          "zoneTh": "บางลำพู",
+          "zoneEn": "Banglamphu",
+          "lat": 13.7599606,
+          "lng": 100.4930821,
+          "website": "https://www.newsiampalaceville.com/",
+          "source": "official website + OpenStreetMap",
+          "checkedOn": "2026-12-02",
+          "facilities": {},
+          "osm": "node/4329284690"
+        },
+        {
+          "name": "Riva Surya Bangkok",
+          "zoneTh": "ถนนพระอาทิตย์",
+          "zoneEn": "Phra Athit Road",
+          "lat": 13.7621571,
+          "lng": 100.4930821,
+          "website": "https://www.rivasuryabangkok.com/",
+          "source": "official website + OpenStreetMap",
+          "checkedOn": "2026-12-02",
+          "facilities": {},
+          "osm": "way/214117737"
         }
       ]
     }

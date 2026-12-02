@@ -23,6 +23,42 @@
       "source": "official website + OpenStreetMap",
       "checkedOn": "2026-11-04",
       "facilities": {}
+    },
+    {
+      "name": "The Tide Resort",
+      "zoneTh": "หาดบางแสน",
+      "zoneEn": "Bang Saen Beach",
+      "lat": 13.2896992,
+      "lng": 100.9117305,
+      "website": "https://www.mosaic-collection.com/tide-resort-bangsaen",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/6283064562"
+    },
+    {
+      "name": "Phu Places",
+      "zoneTh": "หาดบางแสน",
+      "zoneEn": "Bang Saen Beach",
+      "lat": 13.2955502,
+      "lng": 100.9111583,
+      "website": "https://www.phuplaces.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3891452212"
+    },
+    {
+      "name": "B2 Bang Saen Premier Hotel",
+      "zoneTh": "หาดบางแสน",
+      "zoneEn": "Bang Saen Beach",
+      "lat": 13.2885836,
+      "lng": 100.9241545,
+      "website": "https://b2hotel.com/pattaya-chon-buri/b2-bang-saen-premier-hotel",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1353956071"
     }
   ]
 }

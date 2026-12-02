@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "way/448938556"
+    },
+    {
+      "name": "Punyin Hotel",
+      "zoneTh": "ดอยแก้ว จอมทอง",
+      "zoneEn": "Doi Kaeo, Chom Thong",
+      "lat": 18.41314,
+      "lng": 98.67328,
+      "website": "https://www.facebook.com/punyinhotel",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/7038075485"
+    },
+    {
+      "name": "Touch Star Resort",
+      "zoneTh": "บ้านหลวง จอมทอง",
+      "zoneEn": "Ban Luang, Chom Thong",
+      "lat": 18.48887,
+      "lng": 98.68075,
+      "website": "https://www.touchstarresort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/2685123871"
     }
   ]
 }

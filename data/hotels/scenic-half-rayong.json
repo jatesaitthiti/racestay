@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/1800709109"
+    },
+    {
+      "name": "Star Convention Hotel",
+      "zoneTh": "ตัวเมืองระยอง",
+      "zoneEn": "Rayong town",
+      "lat": 12.6865017,
+      "lng": 101.2701479,
+      "website": "https://www.starconventionhotel.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1800827026"
+    },
+    {
+      "name": "Holiday Inn & Suites Rayong City Centre",
+      "zoneTh": "ตัวเมืองระยอง",
+      "zoneEn": "Rayong town",
+      "lat": 12.6835197,
+      "lng": 101.2501459,
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/rayong/bkkrt/hoteldetail",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/5475645630"
+    },
+    {
+      "name": "Hilton Garden Inn Rayong",
+      "zoneTh": "ตัวเมืองระยอง",
+      "zoneEn": "Rayong town",
+      "lat": 12.6970285,
+      "lng": 101.2692304,
+      "website": "https://www.hilton.com/en/hotels/utpragi-hilton-garden-inn-rayong/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1336488309"
     }
   ]
 }

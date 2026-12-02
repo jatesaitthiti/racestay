@@ -53,6 +53,30 @@
         "breakfastBox",
         "luggage"
       ]
+    },
+    {
+      "name": "INN A DAY",
+      "zoneTh": "ท่าเตียน",
+      "zoneEn": "Tha Tien",
+      "lat": 13.7451147,
+      "lng": 100.4911408,
+      "website": "https://www.innaday.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/6407176806"
+    },
+    {
+      "name": "Green Teak House",
+      "zoneTh": "เสาชิงช้า",
+      "zoneEn": "Sao Chingcha",
+      "lat": 13.7539614,
+      "lng": 100.5001684,
+      "website": "https://www.greenteakhouse.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1524453899"
     }
   ],
   "_sampleFacilities": "sampleFacilities are made-up mockup data to preview the chips, labelled as samples on the card. Delete them once real phone checks exist."

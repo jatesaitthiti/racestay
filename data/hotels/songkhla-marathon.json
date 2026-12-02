@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "way/243245633"
+    },
+    {
+      "name": "Noppakao Mansion",
+      "zoneTh": "บ่อยาง",
+      "zoneEn": "Bo Yang",
+      "lat": 7.20758,
+      "lng": 100.59485,
+      "website": "https://www.facebook.com/NoppakaoMansionSongkhla/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4805459622"
+    },
+    {
+      "name": "Montana Hotel Songkhla",
+      "zoneTh": "บ่อยาง",
+      "zoneEn": "Bo Yang",
+      "lat": 7.20744,
+      "lng": 100.59308,
+      "website": "https://www.facebook.com/montana88888888/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13588745701"
+    },
+    {
+      "name": "Pavilion Songkhla Hotel",
+      "zoneTh": "บ่อยาง",
+      "zoneEn": "Bo Yang",
+      "lat": 7.20336,
+      "lng": 100.59363,
+      "website": "https://www.pavilionhotels.com/Songkhla/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4484783209"
     }
   ]
 }

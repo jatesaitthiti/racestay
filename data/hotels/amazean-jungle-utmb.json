@@ -25,6 +25,42 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/13762465585"
+    },
+    {
+      "name": "Sri Betong Hotel",
+      "zoneTh": "ตัวเมืองเบตง",
+      "zoneEn": "Betong Town",
+      "lat": 5.77153,
+      "lng": 101.06971,
+      "website": "https://www.facebook.com/sribetong/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4698797948"
+    },
+    {
+      "name": "Fah Un Rung Hotel",
+      "zoneTh": "ตัวเมืองเบตง",
+      "zoneEn": "Betong Town",
+      "lat": 5.77237,
+      "lng": 101.06967,
+      "website": "https://www.facebook.com/FahUnRung/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1188540926"
+    },
+    {
+      "name": "Penthouse Resort Hotel Betong",
+      "zoneTh": "ตัวเมืองเบตง",
+      "zoneEn": "Betong Town",
+      "lat": 5.7752,
+      "lng": 101.06775,
+      "website": "https://betongpenthouseresort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3152590626"
     }
   ]
 }

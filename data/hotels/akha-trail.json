@@ -37,6 +37,30 @@
       "checkedOn": "2026-12-02",
       "facilities": {},
       "osm": "node/13701621704"
+    },
+    {
+      "name": "Poonyamantra Resort Chiang Rai",
+      "zoneTh": "แม่ไร่ แม่จัน",
+      "zoneEn": "Mae Rai, Mae Chan",
+      "lat": 20.27093,
+      "lng": 99.84041,
+      "website": "https://www.poonyamantra.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/2172524430"
+    },
+    {
+      "name": "Silamanee Resort",
+      "zoneTh": "ศรีเมืองชุม แม่สาย",
+      "zoneEn": "Si Mueang Chum, Mae Sai",
+      "lat": 20.41231,
+      "lng": 99.88394,
+      "website": "https://www.facebook.com/silamaneeresort",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3143853229"
     }
   ]
 }
