@@ -792,6 +792,825 @@
         "officialUrl": "https://www.facebook.com/marathonofnan/"
       },
       "dateTba": true
+    },
+    {
+      "slug": "bangsaen21",
+      "name": "Bangsaen21",
+      "sport": "road",
+      "date": "2026-12-20",
+      "dateLabel": "20 DEC 2026",
+      "city": "Chonburi",
+      "blurbTh": "ฮาล์ฟมาราธอนระดับ World Athletics Platinum เลียบหาดบางแสน · สตาร์ทและเข้าเส้นชัยหน้าโรงแรมบางแสนเฮอริเทจ",
+      "blurbEn": "A World Athletics Platinum half marathon along Bang Saen beach · start and finish at Bangsaen Heritage Hotel",
+      "source": "https://bangsaen21.com/",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Bangsaen Heritage Hotel",
+        "lat": 13.29158,
+        "lng": 100.91002,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": "04:00"
+          }
+        ],
+        "zoneTh": "ริมหาดบางแสน / ถนนบางแสนสาย 1–2",
+        "zoneEn": "Bang Saen beachfront / Beach Roads 1–2",
+        "zoneNoteTh": "ปล่อยตัวเป็นรอบตั้งแต่ 04:00 น. ที่ถนนเลียบหาดหน้าโรงแรมบางแสนเฮอริเทจ พักริมหาดในระยะเดินจะไม่ต้องหาที่จอดรถตอนเช้ามืด",
+        "zoneNoteEn": "Waves start from 04:00 on the beach road in front of Bangsaen Heritage Hotel · a beachfront stay within walking distance saves the pre-dawn parking hunt",
+        "cityPage": "city-chonburi.html",
+        "officialUrl": "https://bangsaen21.com/",
+        "dayLabel": "20 DEC 2026"
+      }
+    },
+    {
+      "slug": "bangsaen10",
+      "name": "Bangsaen10",
+      "sport": "road",
+      "date": "2026-09-13",
+      "dateLabel": "TBA",
+      "city": "Chonburi",
+      "blurbTh": "10 กม. ระดับ World Athletics Label เลียบหาดบางแสน · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 13 ก.ย. 2026)",
+      "blurbEn": "A World Athletics Label 10K along Bang Saen beach · next edition not announced yet (last held 13 Sep 2026)",
+      "source": "https://bangsaen10.com/",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "Bangsaen Heritage Hotel",
+        "lat": 13.29158,
+        "lng": 100.91002,
+        "distances": [
+          {
+            "km": "10",
+            "time": null
+          },
+          {
+            "km": "5",
+            "time": null
+          }
+        ],
+        "zoneTh": "ริมหาดบางแสน / ถนนบางแสนสาย 1–2",
+        "zoneEn": "Bang Saen beachfront / Beach Roads 1–2",
+        "zoneNoteTh": "รอบล่าสุด (13 ก.ย. 2026) สตาร์ทและเข้าเส้นชัยหน้าโรงแรมบางแสนเฮอริเทจ · รอผู้จัดประกาศวันรอบหน้า พักริมหาดเดินถึงจุดปล่อยตัวได้",
+        "zoneNoteEn": "Last edition (13 Sep 2026) started and finished in front of Bangsaen Heritage Hotel · waiting for the next date; a beachfront stay puts you within walking distance",
+        "cityPage": "city-chonburi.html",
+        "officialUrl": "https://bangsaen10.com/",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "chombueng-marathon",
+      "name": "Chombueng Marathon",
+      "sport": "road",
+      "date": "2027-01-17",
+      "dateLabel": "17 JAN 2027",
+      "city": "Ratchaburi",
+      "blurbTh": "มาราธอนเก่าแก่ของจอมบึง สมาชิก AIMS · งานจัดที่มหาวิทยาลัยราชภัฏหมู่บ้านจอมบึง เวลาปล่อยตัวรอประกาศ",
+      "blurbEn": "A long-running AIMS member marathon in Chom Bueng · held at Muban Chombueng Rajabhat University, start times to be announced",
+      "source": "https://www.facebook.com/chombuengmarathon",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Muban Chombueng Rajabhat University",
+        "lat": 13.62117,
+        "lng": 99.58716,
+        "distances": [
+          {
+            "km": "42.195",
+            "time": null
+          },
+          {
+            "km": "21.1",
+            "time": null
+          },
+          {
+            "km": "10",
+            "time": null
+          }
+        ],
+        "zoneTh": "จอมบึง / รอบมหาวิทยาลัย",
+        "zoneEn": "Chom Bueng / around the university",
+        "zoneNoteTh": "งานจัดในมหาวิทยาลัยราชภัฏหมู่บ้านจอมบึง อำเภอเล็ก ที่พักมีจำกัด จองล่วงหน้าหรือเผื่อพักในตัวเมืองราชบุรีแล้วขับมาตอนเช้า · ผู้จัดยังไม่ระบุจุดปล่อยตัวในมหาวิทยาลัยและเวลา",
+        "zoneNoteEn": "The race is based at Muban Chombueng Rajabhat University in a small district with few rooms · book early, or stay in Ratchaburi town and drive in · exact start line and times not out yet",
+        "officialUrl": "https://www.facebook.com/chombuengmarathon",
+        "dayLabel": "17 JAN 2027"
+      }
+    },
+    {
+      "slug": "thai-sikh-run",
+      "name": "Thai Sikh Run",
+      "sport": "road",
+      "date": "2027-01-31",
+      "dateLabel": "31 JAN 2027",
+      "city": "Bangkok",
+      "blurbTh": "งานวิ่งสมาชิก AIMS ย่านพาหุรัด · สตาร์ทที่ดิโอลด์สยามพลาซ่า เวลาปล่อยตัวรอประกาศ",
+      "blurbEn": "An AIMS member race in the Phahurat area · starts at The Old Siam Plaza, start times to be announced",
+      "source": "https://www.facebook.com/Thaisikhrun/",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "The Old Siam Plaza",
+        "lat": 13.74598,
+        "lng": 100.50007,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": null
+          },
+          {
+            "km": "10",
+            "time": null
+          },
+          {
+            "km": "4",
+            "time": null
+          }
+        ],
+        "zoneTh": "พาหุรัด / เยาวราช / รัตนโกสินทร์",
+        "zoneEn": "Phahurat / Chinatown / Rattanakosin",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่ใกล้ MRT สามยอด พักย่านพาหุรัด เยาวราช หรือรัตนโกสินทร์เดินถึงได้ · ผู้จัดยังไม่ประกาศเวลาปล่อยตัว",
+        "zoneNoteEn": "The start is near MRT Sam Yot · stays in Phahurat, Chinatown or Rattanakosin are walkable · start times not announced yet",
+        "cityPage": "city-bangkok.html",
+        "officialUrl": "https://www.facebook.com/Thaisikhrun/",
+        "dayLabel": "31 JAN 2027"
+      }
+    },
+    {
+      "slug": "scenic-half-rayong",
+      "name": "Rayong Scenic Half Marathon",
+      "sport": "road",
+      "date": "2027-08-08",
+      "dateLabel": "8 AUG 2027",
+      "city": "Rayong",
+      "blurbTh": "ฮาล์ฟมาราธอนริมทะเลระยอง · สตาร์ทและเข้าเส้นชัยที่สวนสาธารณะหาดแหลมเจริญ",
+      "blurbEn": "A seaside half marathon in Rayong · start and finish at Laem Charoen Beach Park",
+      "source": "https://scenicmarathon.com/event.html?event=RSMH",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Laem Charoen Beach Park",
+        "lat": 12.65703,
+        "lng": 101.27559,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": "04:30"
+          },
+          {
+            "km": "10",
+            "time": null
+          }
+        ],
+        "zoneTh": "หาดแหลมเจริญ / ตัวเมืองระยอง",
+        "zoneEn": "Laem Charoen Beach / Rayong town",
+        "zoneNoteTh": "สตาร์ทและเข้าเส้นชัยที่สวนสาธารณะหาดแหลมเจริญ พักริมหาดหรือในตัวเมืองระยองเดินทางสั้น · เวลาปล่อยตัว 10 กม. ปี 2027 รอยืนยัน",
+        "zoneNoteEn": "Start and finish at Laem Charoen Beach Park · stay by the beach or in Rayong town for a short trip · the 2027 10K start time is not confirmed yet",
+        "officialUrl": "https://scenicmarathon.com/event.html?event=RSMH",
+        "dayLabel": "8 AUG 2027"
+      }
+    },
+    {
+      "slug": "scenic-half-chanthaburi",
+      "name": "Chanthaburi Scenic Half Marathon",
+      "sport": "road",
+      "date": "2027-06-06",
+      "dateLabel": "6 JUN 2027",
+      "city": "Chanthaburi",
+      "blurbTh": "ฮาล์ฟมาราธอนริมทะเลหาดคุ้งวิมาน จันทบุรี · สตาร์ทและเข้าเส้นชัยที่จุดชมวิวหินโคร่ง",
+      "blurbEn": "A seaside half marathon at Kung Wiman Beach, Chanthaburi · start and finish at Hin Khrong Viewpoint",
+      "source": "https://scenicmarathon.com/event.html?event=CSMH",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Hin Khrong Viewpoint, Kung Wiman Beach",
+        "lat": 12.60797,
+        "lng": 101.87028,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": null
+          },
+          {
+            "km": "10",
+            "time": null
+          },
+          {
+            "km": "5",
+            "time": null
+          },
+          {
+            "km": "3",
+            "time": null
+          }
+        ],
+        "zoneTh": "หาดคุ้งวิมาน / หาดเจ้าหลาว",
+        "zoneEn": "Kung Wiman / Chao Lao beaches",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่ริมหาดคุ้งวิมาน ห่างตัวเมืองจันทบุรีราว 30 กม. พักรีสอร์ตแถวคุ้งวิมานหรือเจ้าหลาวสะดวกกว่า · เวลาปล่อยตัวปี 2027 รอยืนยัน",
+        "zoneNoteEn": "The start is on Kung Wiman beach, about 30 km from Chanthaburi town · resorts around Kung Wiman or Chao Lao are easier · 2027 start times not confirmed yet",
+        "officialUrl": "https://scenicmarathon.com/event.html?event=CSMH",
+        "dayLabel": "6 JUN 2027"
+      }
+    },
+    {
+      "slug": "songkhla-marathon",
+      "name": "Songkhla Marathon",
+      "sport": "road",
+      "date": "2026-08-23",
+      "dateLabel": "TBA",
+      "city": "Songkhla",
+      "blurbTh": "มาราธอนระดับ World Athletics Label ริมหาดสมิหลา สตาร์ทถนนชลาทัศน์ · รอผู้จัดยืนยันวันปี 2027 (AIMS ลงไว้ 21 ส.ค.)",
+      "blurbEn": "A World Athletics Label marathon by Samila Beach, starting on Chalathat Road · waiting for the organizer to confirm 2027 (AIMS lists 21 Aug)",
+      "source": "https://songkhlamarathon.com",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "Chalathat Road (Tinsulanonda Stadium)",
+        "lat": 7.20703,
+        "lng": 100.5986,
+        "distances": [
+          {
+            "km": "42.195",
+            "time": null
+          },
+          {
+            "km": "21.1",
+            "time": null
+          },
+          {
+            "km": "10",
+            "time": null
+          },
+          {
+            "km": "5",
+            "time": null
+          }
+        ],
+        "zoneTh": "หาดสมิหลา / ถนนชลาทัศน์",
+        "zoneEn": "Samila Beach / Chalathat Road",
+        "zoneNoteTh": "รอบล่าสุด (ส.ค. 2026) สตาร์ทและเข้าเส้นชัยที่ลานเก้าอี้ดำ ถนนชลาทัศน์ ข้างสนามติณสูลานนท์ พักริมหาดสมิหลาเดินถึงได้ · AIMS ลงวัน 21 ส.ค. 2027 แต่ผู้จัดยังไม่ยืนยัน",
+        "zoneNoteEn": "Last edition (Aug 2026) started and finished on Chalathat Road beside Tinsulanonda Stadium · a Samila Beach stay is walkable · AIMS lists 21 Aug 2027, not yet confirmed by the organizer",
+        "officialUrl": "https://songkhlamarathon.com",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "hatyai21",
+      "name": "HATYAi21",
+      "sport": "road",
+      "date": "2026-05-10",
+      "dateLabel": "TBA",
+      "city": "Songkhla",
+      "blurbTh": "ฮาล์ฟมาราธอนระดับ World Athletics Label ที่หาดใหญ่ · สตาร์ทที่ ICC หาดใหญ่ รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 10 พ.ค. 2026)",
+      "blurbEn": "A World Athletics Label half marathon in Hat Yai · starts at ICC Hat Yai · next edition not announced yet (last held 10 May 2026)",
+      "source": "https://hatyai21.com",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "ICC Hat Yai",
+        "lat": 7.00164,
+        "lng": 100.50573,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": null
+          }
+        ],
+        "zoneTh": "รอบ ม.อ. / ICC หาดใหญ่",
+        "zoneEn": "Around PSU / ICC Hat Yai",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่ที่ศูนย์ประชุมนานาชาติ ICC ใน ม.อ. หาดใหญ่ ไม่ใช่กลางเมือง พักรอบมหาวิทยาลัยเดินถึง ถ้าพักกลางเมืองหาดใหญ่เผื่อเวลาเดินทาง · รอผู้จัดประกาศวันรอบหน้า",
+        "zoneNoteEn": "The start is at the ICC on the PSU campus, not downtown · stay around the university to walk; from central Hat Yai allow travel time · waiting for the next date",
+        "officialUrl": "https://hatyai21.com",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "scenic-half-krabi",
+      "name": "Krabi Scenic Half Marathon",
+      "sport": "road",
+      "date": "2027-07-11",
+      "dateLabel": "11 JUL 2027",
+      "city": "Krabi",
+      "blurbTh": "ฮาล์ฟมาราธอนระดับ World Athletics Label ที่กระบี่ · สตาร์ทสนามกีฬากลางจังหวัด อ่าวนาง เข้าเส้นชัยหาดนพรัตน์ธารา",
+      "blurbEn": "A World Athletics Label half marathon in Krabi · starts at the provincial stadium in Ao Nang and finishes at Noppharat Thara Beach",
+      "source": "https://scenicmarathon.com/event.html?event=KSMH",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Krabi Provincial Stadium",
+        "lat": 8.04146,
+        "lng": 98.85106,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": null
+          },
+          {
+            "km": "10",
+            "time": null
+          },
+          {
+            "name": "Beach Run",
+            "km": "5",
+            "time": null,
+            "start": "Noppharat Thara Beach"
+          },
+          {
+            "name": "Beach Run",
+            "km": "3",
+            "time": null,
+            "start": "Noppharat Thara Beach"
+          }
+        ],
+        "zoneTh": "อ่าวนาง / หาดนพรัตน์ธารา",
+        "zoneEn": "Ao Nang / Noppharat Thara",
+        "zoneNoteTh": "ฮาล์ฟและ 10 กม. สตาร์ทที่สนามกีฬากลางจังหวัดแล้ววิ่งไปจบที่หาดนพรัตน์ธารา ห่างกันราว 6 กม. พักอ่าวนางหรือนพรัตน์ธาราใกล้ทั้งสองจุด · เวลาปล่อยตัวปี 2027 รอยืนยัน",
+        "zoneNoteEn": "The half and 10K start at the provincial stadium and finish at Noppharat Thara Beach, about 6 km apart · Ao Nang or Noppharat Thara stays are close to both · 2027 times not confirmed yet",
+        "officialUrl": "https://scenicmarathon.com/event.html?event=KSMH",
+        "finish": "Noppharat Thara Beach",
+        "finishLat": 8.04705,
+        "finishLng": 98.7999,
+        "dayLabel": "11 JUL 2027"
+      }
+    },
+    {
+      "slug": "scenic-half-pranburi",
+      "name": "Pranburi Scenic Half Marathon",
+      "sport": "road",
+      "date": "2027-02-14",
+      "dateLabel": "13–14 FEB 2027",
+      "city": "Prachuap Khiri Khan",
+      "blurbTh": "ฮาล์ฟมาราธอนระดับ World Athletics Label ริมทะเลปราณบุรี · สตาร์ทและเข้าเส้นชัยที่ปากน้ำปราณบีชพาร์ค",
+      "blurbEn": "A World Athletics Label half marathon by the sea in Pranburi · start and finish at Pak Nam Pran Beach Park",
+      "source": "https://scenicmarathon.com/event.html?event=PSMH",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Pak Nam Pran Beach Park",
+        "lat": 12.38945,
+        "lng": 99.99765,
+        "distances": [
+          {
+            "km": "21.1",
+            "time": null
+          },
+          {
+            "km": "10",
+            "time": null
+          },
+          {
+            "km": "5",
+            "time": null
+          },
+          {
+            "name": "Beach Run",
+            "km": "3",
+            "time": null
+          },
+          {
+            "name": "Kids Run",
+            "km": "1",
+            "time": null
+          }
+        ],
+        "zoneTh": "ปากน้ำปราณ",
+        "zoneEn": "Pak Nam Pran",
+        "zoneNoteTh": "สตาร์ทและเข้าเส้นชัยริมหาดปากน้ำปราณ มีรีสอร์ตริมหาดหลายแห่งในระยะเดิน ห่างหัวหินราว 30 กม. · เวลาปล่อยตัวและวันของแต่ละระยะปี 2027 รอยืนยัน",
+        "zoneNoteEn": "Start and finish on the Pak Nam Pran beachfront, with resorts within walking distance, about 30 km south of Hua Hin · 2027 times and day per distance not confirmed yet",
+        "officialUrl": "https://scenicmarathon.com/event.html?event=PSMH",
+        "dayLabel": "13–14 FEB 2027"
+      }
+    },
+    {
+      "slug": "scenic-marathon-nakhon-phanom",
+      "name": "Scenic Marathon Nakhon Phanom",
+      "sport": "road",
+      "date": "2026-12-13",
+      "dateLabel": "12–13 DEC 2026",
+      "city": "Nakhon Phanom",
+      "blurbTh": "มาราธอนริมแม่น้ำโขง นครพนม · สตาร์ทและเข้าเส้นชัยที่ลานแสงสิงแก้ว 5 และ 3 กม. วิ่งเย็นวันเสาร์",
+      "blurbEn": "A Mekong riverside marathon in Nakhon Phanom · start and finish at Saeng Sing Kaeo Pier, with the 5K and 3K on Saturday evening",
+      "source": "https://scenicmarathon.com/event.html?event=NSMH",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Saeng Sing Kaeo Pier",
+        "lat": 17.38845,
+        "lng": 104.79374,
+        "distances": [
+          {
+            "km": "42.195",
+            "time": "13 DEC · 03:30"
+          },
+          {
+            "km": "21.1",
+            "time": "13 DEC · 05:00"
+          },
+          {
+            "km": "10",
+            "time": "13 DEC · 05:30"
+          },
+          {
+            "km": "5",
+            "time": "12 DEC · 16:45"
+          },
+          {
+            "km": "3",
+            "time": "12 DEC · 17:00"
+          }
+        ],
+        "zoneTh": "ริมโขง / ตัวเมืองนครพนม",
+        "zoneEn": "Mekong riverfront / Nakhon Phanom town",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่ริมโขงกลางเมือง พักริมถนนสุนทรวิจิตรเดินถึงได้ · ฟูลปล่อยตัวตี 3 ครึ่ง",
+        "zoneNoteEn": "The start is on the Mekong riverfront in town · stays along Sunthon Wichit Road are walkable · the full starts at 3:30 AM",
+        "officialUrl": "https://scenicmarathon.com/event.html?event=NSMH",
+        "dayLabel": "12–13 DEC 2026"
+      }
+    },
+    {
+      "slug": "nongkhai-marathon",
+      "name": "Nongkhai Marathon",
+      "sport": "road",
+      "date": "2027-02-28",
+      "dateLabel": "28 FEB 2027",
+      "city": "Nong Khai",
+      "blurbTh": "มาราธอนหนองคาย · สตาร์ทและเข้าเส้นชัยที่ชิค ชิค มาร์เก็ต ฟูลปล่อยตัวตี 3",
+      "blurbEn": "A marathon in Nong Khai · start and finish at Chic Chic Market, the full starts at 3 AM",
+      "source": "https://nkmarathon.com/",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Chic Chic Market Nong Khai",
+        "lat": 17.85337,
+        "lng": 102.7528,
+        "distances": [
+          {
+            "km": "42.195",
+            "time": "03:00"
+          },
+          {
+            "km": "21.1",
+            "time": "04:30"
+          },
+          {
+            "km": "10",
+            "time": "05:30"
+          },
+          {
+            "km": "5",
+            "time": "05:45"
+          }
+        ],
+        "zoneTh": "ถนนมิตรภาพ / ตัวเมืองหนองคาย",
+        "zoneEn": "Mittraphap Road / Nong Khai town",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่ถนนมิตรภาพ ฝั่งเข้าเมือง พักแถวถนนมิตรภาพเดินถึงได้ ถ้าพักริมโขงเผื่อเวลาเดินทางช่วงตีสอง",
+        "zoneNoteEn": "The start is on Mittraphap Road at the edge of town · stays along that road are walkable; from the riverside allow travel time before 3 AM",
+        "officialUrl": "https://nkmarathon.com/",
+        "dayLabel": "28 FEB 2027"
+      }
+    },
+    {
+      "slug": "ultra-trail-chiang-mai",
+      "name": "Ultra Trail Chiang Mai",
+      "sport": "trail",
+      "date": "2027-01-08",
+      "dateLabel": "8–10 JAN 2027",
+      "city": "Chiang Mai",
+      "blurbTh": "เทรลระดับ ITRA มีระยะ 200 กม. · สตาร์ทที่บ้านเมืองคอง อ.เชียงดาว (คนละงานกับ UTMB เชียงใหม่)",
+      "blurbEn": "An ITRA trail race with a 200 km distance · starts at Ban Mueang Khong, Chiang Dao (a different event from UTMB Chiang Mai)",
+      "source": "https://itra.run/Races/RaceDetails/Ultra.Trail.Chiang.Mai.2027.HN100/2027/113792",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Ban Mueang Khong, Chiang Dao",
+        "lat": 19.3855,
+        "lng": 98.7157,
+        "distances": [
+          {
+            "name": "GT200",
+            "km": "200",
+            "time": "8 JAN"
+          },
+          {
+            "name": "HN100",
+            "km": "103",
+            "time": "9 JAN · 07:00"
+          },
+          {
+            "name": "DD75",
+            "km": "76",
+            "time": null
+          },
+          {
+            "name": "WH40",
+            "km": "40.7",
+            "time": "10 JAN · 06:00"
+          }
+        ],
+        "zoneTh": "บ้านเมืองคอง / เชียงดาว",
+        "zoneEn": "Ban Mueang Khong / Chiang Dao",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่หมู่บ้านเมืองคองในหุบเขา ห่างตัวอำเภอเชียงดาวราว 40 กม. ที่พักในหมู่บ้านเป็นโฮมสเตย์ไม่กี่แห่ง จองเร็ว หรือพักเชียงดาวแล้วเผื่อเวลาขับขึ้นเขา · ITRA ระบุเวลาปล่อยตัวไม่ครบทุกระยะ",
+        "zoneNoteEn": "The start is in Ban Mueang Khong, a valley village about 40 km from Chiang Dao town · only a few homestays there, so book early or stay in Chiang Dao and allow for the mountain drive · ITRA does not list every start time",
+        "cityPage": "city-chiang-mai.html",
+        "officialUrl": "https://www.facebook.com/UTCMThailand",
+        "dayLabel": "8–10 JAN 2027"
+      }
+    },
+    {
+      "slug": "akha-trail",
+      "name": "AKHA Trail",
+      "sport": "trail",
+      "date": "2027-07-31",
+      "dateLabel": "31 JUL – 1 AUG 2027",
+      "city": "Chiang Rai",
+      "blurbTh": "เทรลระดับ ITRA บนดอยแม่สาย · สตาร์ทและเข้าเส้นชัยที่โรงเรียนบ้านผาฮี้",
+      "blurbEn": "An ITRA trail race in the Mae Sai hills · start and finish at Ban Pha Hee School",
+      "source": "https://itra.run/Races/RaceDetails/AKHA.Trail.ESP.100/2027/122459",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Ban Pha Hee School",
+        "lat": 20.34814,
+        "lng": 99.83113,
+        "distances": [
+          {
+            "name": "ESP 100",
+            "km": "99.7",
+            "time": "31 JUL · 04:00"
+          },
+          {
+            "name": "AME 75",
+            "km": "76.6",
+            "time": "31 JUL · 06:00"
+          },
+          {
+            "name": "DRT 50",
+            "km": "53.9",
+            "time": "31 JUL · 07:00"
+          },
+          {
+            "name": "CAP 25",
+            "km": "22.9",
+            "time": "1 AUG · 06:00"
+          }
+        ],
+        "zoneTh": "บ้านผาฮี้ / ดอยตุง / แม่สาย",
+        "zoneEn": "Ban Pha Hee / Doi Tung / Mae Sai",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่หมู่บ้านผาฮี้บนดอย ใกล้แหล่งปลูกกาแฟ มีโฮมสเตย์ในหมู่บ้านไม่มาก ถ้าพักแม่สายหรือดอยตุงเผื่อเวลาขับขึ้นเขาก่อนตีสี่",
+        "zoneNoteEn": "The start is in Pha Hee, a hill village known for coffee, with only a few homestays · from Mae Sai or Doi Tung allow for the mountain drive before a 4 AM start",
+        "dayLabel": "31 JUL – 1 AUG 2027"
+      }
+    },
+    {
+      "slug": "amazean-jungle-utmb",
+      "name": "Amazean Jungle Thailand by UTMB",
+      "sport": "trail",
+      "date": "2027-04-30",
+      "dateLabel": "29 APR – 2 MAY 2027",
+      "city": "Yala",
+      "blurbTh": "เทรลซีรีส์ UTMB งานที่สองในไทย ที่เบตง · ทุกระยะสตาร์ทที่อุโมงค์เบตงมงคลฤทธิ์ เข้าเส้นชัยหอนาฬิกาเบตง",
+      "blurbEn": "Thailand's second UTMB World Series event, in Betong · every race starts at the Betong Mongkollit Tunnel and finishes at the Betong clock tower",
+      "source": "https://amazean.utmb.world",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Betong Mongkollit Tunnel",
+        "lat": 5.76921,
+        "lng": 101.07188,
+        "distances": [
+          {
+            "name": "BETONG 100M",
+            "km": "115",
+            "time": "30 APR · 16:00"
+          },
+          {
+            "name": "TUNNEL 100K",
+            "km": "91",
+            "time": "1 MAY · 04:00"
+          },
+          {
+            "name": "JUNGLE 50K",
+            "km": "56",
+            "time": "1 MAY · 06:00"
+          },
+          {
+            "name": "SAT NIGHT RUN",
+            "km": "4",
+            "time": "1 MAY · 18:30"
+          },
+          {
+            "name": "MIST 20K",
+            "km": "26",
+            "time": "2 MAY · 05:00"
+          },
+          {
+            "name": "FLOWER 20K",
+            "km": "17",
+            "time": "2 MAY · 07:00"
+          }
+        ],
+        "zoneTh": "ตัวเมืองเบตง",
+        "zoneEn": "Betong town",
+        "zoneNoteTh": "จุดปล่อยตัวที่อุโมงค์กับเส้นชัยที่หอนาฬิกาห่างกันราว 300 ม. กลางเมืองเบตง พักในตัวเมืองเดินถึงทั้งสองจุด · แต่ละระยะแข่งคนละวัน จองคืนให้ตรงกับระยะที่ลง",
+        "zoneNoteEn": "The tunnel start and clock-tower finish are about 300 m apart in central Betong · a town stay is walkable to both · races run on different days, so book around yours",
+        "officialUrl": "https://amazean.utmb.world",
+        "finish": "Betong Clock Tower",
+        "finishLat": 5.77179,
+        "finishLng": 101.07155,
+        "dayLabel": "29 APR – 2 MAY 2027"
+      }
+    },
+    {
+      "slug": "tnf100-thailand",
+      "name": "The North Face 100 Thailand",
+      "sport": "trail",
+      "date": "2026-06-27",
+      "dateLabel": "TBA",
+      "city": "Saraburi",
+      "blurbTh": "เทรลระดับ ITRA / UTMB Index ของ The North Face · รอบล่าสุดจัดที่อุทยานแห่งชาติเจ็ดคด-โป่งก้อนเส้า สระบุรี รอบหน้ายังไม่ประกาศวัน",
+      "blurbEn": "The North Face's ITRA / UTMB Index trail race · last held at Chet Khot–Pong Kon Sao National Park, Saraburi · next edition not announced yet",
+      "source": "https://www.thenorthfacethailand.com/tnf100/",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "Chet Khot–Pong Kon Sao National Park",
+        "lat": 14.49382,
+        "lng": 101.16166,
+        "distances": [
+          {
+            "km": "101",
+            "time": null
+          },
+          {
+            "km": "50",
+            "time": null
+          },
+          {
+            "km": "25",
+            "time": null
+          },
+          {
+            "km": "15",
+            "time": null
+          }
+        ],
+        "zoneTh": "แก่งคอย / มวกเหล็ก",
+        "zoneEn": "Kaeng Khoi / Muak Lek",
+        "zoneNoteTh": "รอบล่าสุด (27–28 มิ.ย. 2026) จัดในอุทยานแห่งชาติเจ็ดคด-โป่งก้อนเส้า ผู้จัดยังไม่ระบุจุดปล่อยตัวในอุทยาน · รอประกาศรอบหน้า ซึ่งอาจย้ายสนามได้ (ก่อนหน้านี้เคยจัดที่ปากช่อง)",
+        "zoneNoteEn": "Last edition (27–28 Jun 2026) was held in Chet Khot–Pong Kon Sao National Park; the exact start inside the park was not published · the next edition may move (it used to be in Pak Chong)",
+        "officialUrl": "https://www.thenorthfacethailand.com/tnf100/",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "koh-chang-trail",
+      "name": "Koh Chang Trail",
+      "sport": "trail",
+      "date": "2026-09-27",
+      "dateLabel": "TBA",
+      "city": "Trat",
+      "blurbTh": "เทรลระดับ ITRA บนเกาะช้าง · สตาร์ทและเข้าเส้นชัยที่โรงเรียนบ้านบางเบ้า รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 27 ก.ย. 2026)",
+      "blurbEn": "An ITRA trail race on Koh Chang · start and finish at Ban Bang Bao School · next edition not announced yet (last held 27 Sep 2026)",
+      "source": "https://www.facebook.com/kohchangtrail",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "Ban Bang Bao School",
+        "lat": 11.97237,
+        "lng": 102.31275,
+        "distances": [
+          {
+            "km": "55",
+            "time": null
+          },
+          {
+            "km": "30",
+            "time": null
+          },
+          {
+            "km": "15",
+            "time": null
+          },
+          {
+            "km": "8",
+            "time": null
+          }
+        ],
+        "zoneTh": "บางเบ้า / ใต้เกาะช้าง",
+        "zoneEn": "Bang Bao / southern Koh Chang",
+        "zoneNoteTh": "จุดปล่อยตัวอยู่หมู่บ้านบางเบ้าทางใต้ของเกาะ พักบางเบ้าหรือหาดคลองโขงเดินทางสั้น ถ้าพักไวท์แซนด์ทางเหนือใช้เวลาขับราว 40 นาที · ต้องข้ามเรือเฟอร์รี่จากแหลมงอบ เผื่อเวลามาถึงก่อนวันแข่ง",
+        "zoneNoteEn": "The start is in Bang Bao village in the south of the island · Bang Bao or Khlong Kong stays are close; from White Sand Beach it is about a 40 min drive · the ferry from Laem Ngop means arriving the day before",
+        "officialUrl": "https://www.facebook.com/kohchangtrail",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "sattahip-triathlon",
+      "name": "Amazing Race Festival Sattahip Triathlon",
+      "sport": "tri",
+      "date": "2026-06-14",
+      "dateLabel": "TBA",
+      "city": "Chonburi",
+      "blurbTh": "ไตรกีฬาในเขตกองเรือยุทธการ สัตหีบ ททท. จัดร่วมกับกองทัพเรือ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 13–14 มิ.ย. 2026)",
+      "blurbEn": "A triathlon inside the Royal Thai Fleet base at Sattahip, run by TAT with the Navy · next edition not announced yet (last held 13–14 Jun 2026)",
+      "source": "https://www.amazingracefestival.com/",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "Dongtan Beach, Sattahip",
+        "lat": 12.667,
+        "lng": 100.9185,
+        "distances": [
+          {
+            "name": "Standard Triathlon",
+            "km": "1.5 / 40 / 10",
+            "time": null
+          },
+          {
+            "name": "Sprint Triathlon",
+            "km": "0.75 / 20 / 5",
+            "time": null
+          },
+          {
+            "name": "Sprint Duathlon",
+            "km": "5 / 20 / 2.5",
+            "time": null
+          }
+        ],
+        "zoneTh": "สัตหีบ / หาดนางรำ / บางเสร่",
+        "zoneEn": "Sattahip / Nang Ram / Bang Saray",
+        "zoneNoteTh": "สนามอยู่ในเขตกองเรือยุทธการที่หาดดงตาล พักในสัตหีบหรือบางเสร่ขับไม่ไกล เลือกที่พักที่เก็บจักรยานได้",
+        "zoneNoteEn": "The venue is Dongtan Beach inside the Royal Thai Fleet base · Sattahip or Bang Saray stays are a short drive; pick one that can store your bike",
+        "cityPage": "city-chonburi.html",
+        "officialUrl": "https://www.amazingracefestival.com/",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "dustman-gravel",
+      "name": "Dustman",
+      "sport": "bike",
+      "date": "2026-11-14",
+      "dateLabel": "TBA",
+      "city": "Kanchanaburi",
+      "blurbTh": "กราเวลสนามเดียวในเอเชียของ UCI Gravel World Series · สตาร์ทที่อุทยานประวัติศาสตร์เมืองสิงห์ รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 14 พ.ย. 2026)",
+      "blurbEn": "Asia's only UCI Gravel World Series round · starts at Muang Sing Historical Park · next edition not announced yet (last held 14 Nov 2026)",
+      "source": "https://ucigravelworldseries.com/en/dustman/",
+      "checkedOn": "2026-12-02",
+      "dateTba": true,
+      "detail": {
+        "start": "Muang Sing Historical Park",
+        "lat": 14.0388,
+        "lng": 99.2421,
+        "distances": [
+          {
+            "km": "130",
+            "time": null
+          },
+          {
+            "km": "90",
+            "time": null
+          }
+        ],
+        "zoneTh": "ไทรโยค / เมืองสิงห์ / ริมแควน้อย",
+        "zoneEn": "Sai Yok / Muang Sing / Khwae Noi river",
+        "zoneNoteTh": "สตาร์ทและเข้าเส้นชัยที่อุทยานประวัติศาสตร์เมืองสิงห์ ห่างตัวเมืองกาญจนบุรีราว 40 กม. พักรีสอร์ตริมแควน้อยแถวเมืองสิงห์ใกล้กว่า เลือกที่พักที่เก็บจักรยานได้",
+        "zoneNoteEn": "Start and finish at Muang Sing Historical Park, about 40 km from Kanchanaburi town · riverside resorts near Muang Sing are closer · pick one that can store your bike",
+        "officialUrl": "https://ucigravelworldseries.com/en/dustman/",
+        "dayLabel": "TBA"
+      }
+    },
+    {
+      "slug": "inthanon-challenge",
+      "name": "Inthanon Challenge",
+      "sport": "bike",
+      "date": "2027-02-07",
+      "dateLabel": "7 FEB 2027",
+      "city": "Chiang Mai",
+      "blurbTh": "ปั่นขึ้นดอยอินทนนท์ 48 กม. จัดมาแล้ว 17 ครั้ง · สตาร์ทกม. 0 อ.จอมทอง เข้าเส้นชัยยอดดอย",
+      "blurbEn": "A 48 km climb up Doi Inthanon, now in its 18th edition · starts at Km 0 in Chom Thong and finishes at the summit",
+      "source": "https://www.facebook.com/doiinthanonchallenge",
+      "checkedOn": "2026-12-02",
+      "detail": {
+        "start": "Km 0, Highway 1009, Chom Thong",
+        "lat": 18.4366,
+        "lng": 98.68,
+        "distances": [
+          {
+            "name": "Race",
+            "km": "48",
+            "time": null
+          },
+          {
+            "name": "Challenge",
+            "km": "48",
+            "time": null
+          },
+          {
+            "name": "Fun Ride",
+            "km": "21",
+            "time": null
+          }
+        ],
+        "zoneTh": "อ.จอมทอง",
+        "zoneEn": "Chom Thong",
+        "zoneNoteTh": "จุดสตาร์ทอยู่ปากทางขึ้นดอยในอำเภอจอมทอง พักจอมทองปั่นไปสตาร์ทได้ เส้นชัยอยู่ยอดดอยสูงกว่า 2,500 ม. วางแผนรถรับลงหรือฝากของไว้ขาลง · ฟันไรด์จบที่น้ำตกวชิรธาร",
+        "zoneNoteEn": "The start is at the foot of the mountain in Chom Thong · stay in town and ride to the start · the finish is on the 2,500 m summit, so plan a ride down or a bag drop · the fun ride ends at Wachirathan Waterfall",
+        "cityPage": "city-chiang-mai.html",
+        "officialUrl": "https://www.facebook.com/doiinthanonchallenge",
+        "finish": "Doi Inthanon summit",
+        "finishLat": 18.5885,
+        "finishLng": 98.4875,
+        "dayLabel": "7 FEB 2027"
+      }
     }
   ],
   "cities": [

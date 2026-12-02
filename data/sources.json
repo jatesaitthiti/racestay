@@ -296,7 +296,27 @@
     "chiang-mai-marathon": "https://www.chiangmaimarathon.com",
     "pattaya-marathon": "https://www.pattayamarathon.com",
     "ironman-703-bangsaen": "https://www.ironman.com/races/im703-bangsaen",
-    "chiang-mai-gran-fondo": "https://chiangmaigranfondo.com/"
+    "chiang-mai-gran-fondo": "https://chiangmaigranfondo.com/",
+    "bangsaen21": "https://bangsaen21.com/",
+    "bangsaen10": "https://bangsaen10.com/",
+    "chombueng-marathon": "https://www.facebook.com/chombuengmarathon",
+    "thai-sikh-run": "https://www.facebook.com/Thaisikhrun/",
+    "scenic-half-rayong": "https://scenicmarathon.com/event.html?event=RSMH",
+    "scenic-half-chanthaburi": "https://scenicmarathon.com/event.html?event=CSMH",
+    "songkhla-marathon": "https://songkhlamarathon.com",
+    "hatyai21": "https://hatyai21.com",
+    "scenic-half-krabi": "https://scenicmarathon.com/event.html?event=KSMH",
+    "scenic-half-pranburi": "https://scenicmarathon.com/event.html?event=PSMH",
+    "scenic-marathon-nakhon-phanom": "https://scenicmarathon.com/event.html?event=NSMH",
+    "nongkhai-marathon": "https://nkmarathon.com/",
+    "ultra-trail-chiang-mai": "https://www.facebook.com/UTCMThailand",
+    "akha-trail": "https://itra.run/Races/RaceDetails/AKHA.Trail.ESP.100/2027/122459",
+    "amazean-jungle-utmb": "https://amazean.utmb.world",
+    "tnf100-thailand": "https://www.thenorthfacethailand.com/tnf100/",
+    "koh-chang-trail": "https://www.facebook.com/kohchangtrail",
+    "sattahip-triathlon": "https://www.amazingracefestival.com/",
+    "dustman-gravel": "https://ucigravelworldseries.com/en/dustman/",
+    "inthanon-challenge": "https://www.facebook.com/doiinthanonchallenge"
   },
   "excluded": [
     {
@@ -315,9 +335,9 @@
     },
     {
       "name": "Chiang Dao 100 Ultra-Trail",
-      "checkedOn": "2026-10-22",
-      "reason": "Official Facebook page exists but details are behind the login wall; date/venue/distances only on non-official sources (likely 19–20 Dec 2026, Ban Mae Na School).",
-      "recheck": "official FB page / organizer email"
+      "checkedOn": "2026-12-02",
+      "reason": "ITRA lists 19–20 Dec 2026 and distances but names only 'Chiang Dao'; Ban Mae Na School appears only on an aggregator, official FB needs login.",
+      "recheck": "official FB page / ITRA race page"
     },
     {
       "name": "The North Face 100 Thailand (TNF100)",
@@ -327,8 +347,8 @@
     },
     {
       "name": "Bangkok Midnight Marathon",
-      "checkedOn": "2026-10-22",
-      "reason": "Official website offline; recent editions (Dec) reported only by news.",
+      "checkedOn": "2026-12-02",
+      "reason": "AIMS lists 20 Dec 2026, but the official FB shows no such edition, only 'Bangkok10' (10K, 14 Mar 2027, Giant Swing). Unclear if that is the same event.",
       "recheck": "https://www.facebook.com/BKKmidnightmarathon/"
     },
     {
@@ -336,6 +356,48 @@
       "checkedOn": "2026-10-22",
       "reason": "Not on the ASO L'Étape Series calendar for 2026–2027; event site returns 404. Last official edition 24 Nov 2024.",
       "recheck": "https://www.letapeseries.com/"
+    },
+    {
+      "name": "B-Quik Khao Yai Marathon",
+      "checkedOn": "2026-12-02",
+      "reason": "AIMS member; 9–10 Jan 2027 confirmed by AIMS, but no official source names the start venue (khaoyaimarathon.info down, FB login wall).",
+      "recheck": "https://khaoyaimarathon.info"
+    },
+    {
+      "name": "Thep Sadet Trail",
+      "checkedOn": "2026-12-02",
+      "reason": "ITRA (Doi Saket); venue only on aggregators; 2027 not announced.",
+      "recheck": "https://www.facebook.com/ThepSadetTrail"
+    },
+    {
+      "name": "LAMPANG100",
+      "checkedOn": "2026-12-02",
+      "reason": "ITRA names only Mueang Pan district; no organizer site; next date unknown.",
+      "recheck": "ITRA race page"
+    },
+    {
+      "name": "Phu Wiang Trail",
+      "checkedOn": "2026-12-02",
+      "reason": "ITRA lists 6–7 Feb 2027 at Wiang Kao but no start venue; Phu Wiang NP only on an aggregator; a calendar says 20 Feb.",
+      "recheck": "https://www.facebook.com/PHUWIANGUT"
+    },
+    {
+      "name": "Yala Marathon",
+      "checkedOn": "2026-12-02",
+      "reason": "Official site yalamarathon.run dead, FB login wall, not on AIMS, WA label not confirmed; venue only in news/PR.",
+      "recheck": "https://www.facebook.com/YalaMarathon/"
+    },
+    {
+      "name": "Mae Moh Half Marathon",
+      "checkedOn": "2026-12-02",
+      "reason": "WA Label + AIMS, but the only organizer page is on ThaiRun (not an allowed fact source).",
+      "recheck": "AIMS race page / organizer FB"
+    },
+    {
+      "name": "Spartan Super Chiang Rai (Singha Park)",
+      "checkedOn": "2026-12-02",
+      "reason": "12–13 Dec 2026, official th.spartan.com; obstacle race has no sport category on RaceStay yet (road|trail|tri|bike|hyrox). Owner to decide.",
+      "recheck": "https://th.spartan.com/en/races/chiangrai"
     }
   ],
   "followUps": [
@@ -382,6 +444,30 @@
     {
       "event": "ironman-703-bangsaen",
       "todo": "ironman.com shows date TBD (checked 2026-12-01). Watch for date and transition location."
+    },
+    {
+      "event": "songkhla-marathon",
+      "todo": "AIMS lists Sat 21 Aug 2027; organizer site still 2026 (main races were Sunday in 2026). Shown as TBA until the organizer confirms."
+    },
+    {
+      "event": "scenic-half-*",
+      "todo": "Scenic series 2027 times not published (2026 times not carried over, except Rayong 21.1K 04:30). Krabi date 11 Jul 2027 from organizer data; an earlier poster said 17–18 Jul."
+    },
+    {
+      "event": "ultra-trail-chiang-mai",
+      "todo": "Start known to village level (ITRA: Mueang Khong, Chiang Dao); exact building and KV16 only on regis.run. GT200/DD75 times unconfirmed."
+    },
+    {
+      "event": "akha-trail",
+      "todo": "All facts from ITRA excerpts (itra.run blocks fetches); no organizer site or FB found."
+    },
+    {
+      "event": "tnf100-thailand / koh-chang-trail / sattahip-triathlon",
+      "todo": "Start coordinates approximate (park centre / village point / fleet HQ node); recheck exact start when 2027 is announced."
+    },
+    {
+      "event": "inthanon-challenge",
+      "todo": "7 Feb 2027 from the organizer's registration page on ThaiMTB; start times 'SOON'."
     }
   ],
   "removedEvents": [
