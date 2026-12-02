@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "sattahip-triathlon",
+  "hotels": [
+    {
+      "name": "The Navy House Hotel",
+      "zoneTh": "สัตหีบ",
+      "zoneEn": "Sattahip",
+      "lat": 12.6676264,
+      "lng": 100.9203946,
+      "website": "https://www.thenavyhousehotel.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12310383506"
+    },
+    {
+      "name": "Poolto Pool Villa",
+      "zoneTh": "บางเสร่",
+      "zoneEn": "Bang Saray",
+      "lat": 12.7256519,
+      "lng": 100.9188066,
+      "website": "https://www.facebook.com/POOLTO1996/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13765516786"
+    }
+  ]
+}

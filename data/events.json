@@ -892,7 +892,9 @@
         "zoneNoteTh": "งานจัดในมหาวิทยาลัยราชภัฏหมู่บ้านจอมบึง อำเภอเล็ก ที่พักมีจำกัด จองล่วงหน้าหรือเผื่อพักในตัวเมืองราชบุรีแล้วขับมาตอนเช้า · ผู้จัดยังไม่ระบุจุดปล่อยตัวในมหาวิทยาลัยและเวลา",
         "zoneNoteEn": "The race is based at Muban Chombueng Rajabhat University in a small district with few rooms · book early, or stay in Ratchaburi town and drive in · exact start line and times not out yet",
         "officialUrl": "https://www.facebook.com/chombuengmarathon",
-        "dayLabel": "17 JAN 2027"
+        "dayLabel": "17 JAN 2027",
+        "finish": null,
+        "finishTbc": true
       }
     },
     {
@@ -930,7 +932,9 @@
         "zoneNoteEn": "The start is near MRT Sam Yot · stays in Phahurat, Chinatown or Rattanakosin are walkable · start times not announced yet",
         "cityPage": "city-bangkok.html",
         "officialUrl": "https://www.facebook.com/Thaisikhrun/",
-        "dayLabel": "31 JAN 2027"
+        "dayLabel": "31 JAN 2027",
+        "finish": null,
+        "finishTbc": true
       }
     },
     {

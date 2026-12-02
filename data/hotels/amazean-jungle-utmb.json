@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "amazean-jungle-utmb",
+  "hotels": [
+    {
+      "name": "Grand Mandarin Betong Hotel",
+      "zoneTh": "ตัวเมืองเบตง",
+      "zoneEn": "Betong town",
+      "lat": 5.7708832,
+      "lng": 101.0721638,
+      "website": "https://www.facebook.com/grandmandarinbetong",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12011917069"
+    },
+    {
+      "name": "Hlangkha Hostel & Coffee stand",
+      "zoneTh": "ตัวเมืองเบตง",
+      "zoneEn": "Betong town",
+      "lat": 5.7717788,
+      "lng": 101.0755622,
+      "website": "https://www.facebook.com/HlangkhaHostel",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13762465585"
+    }
+  ]
+}

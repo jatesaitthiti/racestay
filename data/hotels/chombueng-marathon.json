@@ -1,0 +1,18 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "chombueng-marathon",
+  "hotels": [
+    {
+      "name": "Sanita Cottage",
+      "zoneTh": "จอมบึง",
+      "zoneEn": "Chom Bueng",
+      "lat": 13.6160364,
+      "lng": 99.6015894,
+      "website": "https://www.facebook.com/Sanitacottage",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/14002662517"
+    }
+  ]
+}

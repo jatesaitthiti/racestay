@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "thai-sikh-run",
+  "hotels": [
+    {
+      "name": "Lub d Bangkok Chinatown",
+      "zoneTh": "วังบูรพา",
+      "zoneEn": "Wang Burapha",
+      "lat": 13.747312,
+      "lng": 100.503485,
+      "website": "https://lubd.com/bangkok-chinatown/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3096873601"
+    },
+    {
+      "name": "Grand China Bangkok",
+      "zoneTh": "เยาวราช",
+      "zoneEn": "Yaowarat",
+      "lat": 13.7429203,
+      "lng": 100.5070907,
+      "website": "https://www.grandchina.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/305102108"
+    },
+    {
+      "name": "Excel Hotel Bangkok",
+      "zoneTh": "สำราญราษฎร์",
+      "zoneEn": "Samran Rat",
+      "lat": 13.7539348,
+      "lng": 100.5026273,
+      "website": "https://excel-hotel.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1355673681"
+    }
+  ]
+}

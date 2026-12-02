@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "scenic-half-pranburi",
+  "hotels": [
+    {
+      "name": "Sheraton Hua Hin Pranburi Villas",
+      "zoneTh": "ปากน้ำปราณ",
+      "zoneEn": "Pak Nam Pran",
+      "lat": 12.386242,
+      "lng": 99.9967347,
+      "website": "https://www.marriott.com/en-us/hotels/hhqps-sheraton-hua-hin-pranburi-villas/overview/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1232134197"
+    },
+    {
+      "name": "Wyndham Hua Hin Pranburi Resort & Villas",
+      "zoneTh": "ปากน้ำปราณ",
+      "zoneEn": "Pak Nam Pran",
+      "lat": 12.3848816,
+      "lng": 99.9969856,
+      "website": "https://www.wyndhamhuahin.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1232134198"
+    }
+  ]
+}

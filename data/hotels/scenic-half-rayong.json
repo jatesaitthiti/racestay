@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "scenic-half-rayong",
+  "hotels": [
+    {
+      "name": "Classic Kameo Hotel, Rayong",
+      "zoneTh": "ตัวเมืองระยอง",
+      "zoneEn": "Rayong town",
+      "lat": 12.681183,
+      "lng": 101.2605115,
+      "website": "https://www.kameocollection.com/classickameo-rayong/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/2754557445"
+    },
+    {
+      "name": "Kantary Bay Hotel, Rayong",
+      "zoneTh": "หาดแสงจันทร์",
+      "zoneEn": "Saeng Chan Beach",
+      "lat": 12.6656693,
+      "lng": 101.2365238,
+      "website": "https://www.kantarybay-rayong.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1800709109"
+    }
+  ]
+}

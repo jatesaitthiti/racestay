@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "nongkhai-marathon",
+  "hotels": [
+    {
+      "name": "Nongkhai Resort",
+      "zoneTh": "ตัวเมืองหนองคาย",
+      "zoneEn": "Nong Khai town",
+      "lat": 17.8653696,
+      "lng": 102.731592,
+      "website": "https://www.facebook.com/NongkhaiResort/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4698375182"
+    },
+    {
+      "name": "HOP INN Nong Khai",
+      "zoneTh": "ตัวเมืองหนองคาย",
+      "zoneEn": "Nong Khai town",
+      "lat": 17.8778364,
+      "lng": 102.744037,
+      "website": "https://www.hopinnhotel.com/our-hotels/hop-inn-nong-khai",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3326552493"
+    }
+  ]
+}

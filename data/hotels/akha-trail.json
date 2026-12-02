@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "akha-trail",
+  "hotels": [
+    {
+      "name": "Khunnam Rimtarn Resort",
+      "zoneTh": "ขุนน้ำนางนอน",
+      "zoneEn": "Khun Nam Nang Non",
+      "lat": 20.36765,
+      "lng": 99.87924,
+      "website": "https://khunnamrimtarnresort.wixsite.com/khunnamrimtarnresort",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4853284024"
+    },
+    {
+      "name": "Maesai Orchid Hotel",
+      "zoneTh": "แม่สาย",
+      "zoneEn": "Mae Sai",
+      "lat": 20.32437,
+      "lng": 99.88114,
+      "website": "https://www.facebook.com/maesaiorchid/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/449294588"
+    },
+    {
+      "name": "Akha PhamiO",
+      "zoneTh": "เวียงพางคำ",
+      "zoneEn": "Wiang Phang Kham",
+      "lat": 20.40167,
+      "lng": 99.86305,
+      "website": "https://www.facebook.com/AkhaPamiO/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13701621704"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "songkhla-marathon",
+  "hotels": [
+    {
+      "name": "Glow Rattana Place Hotel",
+      "zoneTh": "บ่อยาง",
+      "zoneEn": "Bo Yang",
+      "lat": 7.2030083,
+      "lng": 100.593075,
+      "website": "https://www.facebook.com/people/Glow-Rattana-Place-Hotel/100063626558192",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/11903504870"
+    },
+    {
+      "name": "BP Samila Beach Hotel & Resort",
+      "zoneTh": "หาดสมิหลา",
+      "zoneEn": "Samila Beach",
+      "lat": 7.2139601,
+      "lng": 100.5961605,
+      "website": "https://www.bpsamilabeach.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/243245633"
+    }
+  ]
+}

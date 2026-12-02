@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "scenic-half-krabi",
+  "hotels": [
+    {
+      "name": "Anana Ecological Resort Krabi",
+      "zoneTh": "อ่าวนาง",
+      "zoneEn": "Ao Nang",
+      "lat": 8.0356006,
+      "lng": 98.8414458,
+      "website": "https://www.ananakrabi.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1219327916"
+    },
+    {
+      "name": "Ancora Y&W Boutique Hotel",
+      "zoneTh": "อ่าวนาง",
+      "zoneEn": "Ao Nang",
+      "lat": 8.041298,
+      "lng": 98.8380603,
+      "website": "https://ancoraaonang.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13411796537"
+    },
+    {
+      "name": "Aonang Fiore Resort",
+      "zoneTh": "อ่าวนาง",
+      "zoneEn": "Ao Nang",
+      "lat": 8.0413281,
+      "lng": 98.8357147,
+      "website": "https://www.aonangfiore.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/13551127901"
+    }
+  ]
+}

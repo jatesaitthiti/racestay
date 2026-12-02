@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "inthanon-challenge",
+  "hotels": [
+    {
+      "name": "Wildbeat Chiang Mai",
+      "zoneTh": "จอมทอง",
+      "zoneEn": "Chom Thong",
+      "lat": 18.44442,
+      "lng": 98.68188,
+      "website": "https://www.facebook.com/wildbeat.chiangmai/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/9740907117"
+    },
+    {
+      "name": "Ratchaphruek Hotel Chomtong",
+      "zoneTh": "ข่วงเปา จอมทอง",
+      "zoneEn": "Khuang Pao, Chom Thong",
+      "lat": 18.44925,
+      "lng": 98.67537,
+      "website": "https://www.facebook.com/Ratchaphruekheotel/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/2685135780"
+    },
+    {
+      "name": "Parinda Garden Resort",
+      "zoneTh": "สบเตี๊ยะ จอมทอง",
+      "zoneEn": "Sop Tia, Chom Thong",
+      "lat": 18.41432,
+      "lng": 98.70859,
+      "website": "https://www.facebook.com/Parindachiangmai/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/448938556"
+    }
+  ]
+}

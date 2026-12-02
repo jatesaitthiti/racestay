@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "tnf100-thailand",
+  "hotels": [
+    {
+      "name": "Patravana Resort Khao Yai",
+      "zoneTh": "พญาเย็น ปากช่อง",
+      "zoneEn": "Phaya Yen, Pak Chong",
+      "lat": 14.55972,
+      "lng": 101.25643,
+      "website": "https://www.patravana.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3637530293"
+    },
+    {
+      "name": "Tongta Homestay",
+      "zoneTh": "มวกเหล็ก",
+      "zoneEn": "Muak Lek",
+      "lat": 14.62107,
+      "lng": 101.17812,
+      "website": "https://www.facebook.com/tongtahomestay/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4550560344"
+    },
+    {
+      "name": "The Series Resort Khaoyai",
+      "zoneTh": "เขาใหญ่ ปากช่อง",
+      "zoneEn": "Khao Yai, Pak Chong",
+      "lat": 14.55964,
+      "lng": 101.30321,
+      "website": "https://www.theseriesresort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/6021716088"
+    }
+  ]
+}

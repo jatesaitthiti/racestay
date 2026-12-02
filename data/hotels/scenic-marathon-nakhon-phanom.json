@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "scenic-marathon-nakhon-phanom",
+  "hotels": [
+    {
+      "name": "Fortune Viewkhong Hotel Nakhon Phanom",
+      "zoneTh": "ริมโขง ตัวเมืองนครพนม",
+      "zoneEn": "Nakhon Phanom riverfront",
+      "lat": 17.3871694,
+      "lng": 104.7935178,
+      "website": "https://www.fortunehotelgroup.com/fortune-viewkhong-hotel-nakhon-phanom/en/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3476227945"
+    },
+    {
+      "name": "Fortune River View Hotel Nakhon Phanom",
+      "zoneTh": "ริมโขง ตัวเมืองนครพนม",
+      "zoneEn": "Nakhon Phanom riverfront",
+      "lat": 17.3824346,
+      "lng": 104.7941071,
+      "website": "https://www.fortunehotelgroup.com/fortune-riverview-hotel-nakhon-phanom/en/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/3476223547"
+    },
+    {
+      "name": "Siri Regent Hotel Nakhon Phanom",
+      "zoneTh": "ตัวเมืองนครพนม",
+      "zoneEn": "Nakhon Phanom town",
+      "lat": 17.375076,
+      "lng": 104.7940386,
+      "website": "https://www.facebook.com/siriregenthotel",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/12803454101"
+    }
+  ]
+}

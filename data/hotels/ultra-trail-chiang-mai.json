@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "ultra-trail-chiang-mai",
+  "hotels": [
+    {
+      "name": "Ban Phu Tawan",
+      "zoneTh": "เมืองคอง",
+      "zoneEn": "Mueang Khong",
+      "lat": 19.37712,
+      "lng": 98.71822,
+      "website": "https://www.facebook.com/munlika2525",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/5296700080"
+    },
+    {
+      "name": "Huean Mai Ngam @ Mueang Khong",
+      "zoneTh": "เมืองคอง",
+      "zoneEn": "Mueang Khong",
+      "lat": 19.37665,
+      "lng": 98.71897,
+      "website": "https://www.facebook.com/profile.php?id=100057309143917",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/7211385594"
+    },
+    {
+      "name": "Baan Suan Raem Duean",
+      "zoneTh": "เมืองคอง",
+      "zoneEn": "Mueang Khong",
+      "lat": 19.37373,
+      "lng": 98.72949,
+      "website": "https://sites.google.com/view/baansuanraemduean",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/4605033294"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "dustman-gravel",
+  "hotels": [
+    {
+      "name": "Kwainoyriverpark Resort",
+      "zoneTh": "ลุ่มสุ่ม ไทรโยค",
+      "zoneEn": "Lum Sum, Sai Yok",
+      "lat": 14.08967,
+      "lng": 99.18276,
+      "website": "https://www.facebook.com/kwainoyriverparkresort/",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/11180475137"
+    },
+    {
+      "name": "Saitharniyara Resort",
+      "zoneTh": "ลุ่มสุ่ม ไทรโยค",
+      "zoneEn": "Lum Sum, Sai Yok",
+      "lat": 14.09489,
+      "lng": 99.17288,
+      "website": "https://saitharniyararesort.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1834109332"
+    },
+    {
+      "name": "Banrimkwae Paerimnam Resort",
+      "zoneTh": "ลุ่มสุ่ม ไทรโยค",
+      "zoneEn": "Lum Sum, Sai Yok",
+      "lat": 14.10169,
+      "lng": 99.16609,
+      "website": "https://www.banrimkwae.com/en/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/1834101319"
+    }
+  ]
+}

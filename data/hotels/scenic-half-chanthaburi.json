@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "scenic-half-chanthaburi",
+  "hotels": [
+    {
+      "name": "Faasai Resort & Spa",
+      "zoneTh": "หาดคุ้งวิมาน",
+      "zoneEn": "Kung Wiman Beach",
+      "lat": 12.6097532,
+      "lng": 101.8754071,
+      "website": "https://www.faasai.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/386121127"
+    },
+    {
+      "name": "Chaolao Tosang Beach Hotel",
+      "zoneTh": "หาดเจ้าหลาว",
+      "zoneEn": "Chao Lao Beach",
+      "lat": 12.557317,
+      "lng": 101.9151078,
+      "website": "https://www.tosangbeach.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1467037972"
+    }
+  ]
+}

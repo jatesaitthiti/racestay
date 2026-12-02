@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "hatyai21",
+  "hotels": [
+    {
+      "name": "HOP INN Hat Yai",
+      "zoneTh": "ใกล้ ม.อ. หาดใหญ่",
+      "zoneEn": "Near PSU Hat Yai",
+      "lat": 7.0022513,
+      "lng": 100.4908697,
+      "website": "https://www.hopinnhotel.com/our-hotels/hop-inn-hat-yai",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/1467175656"
+    },
+    {
+      "name": "Crystal Hotel Hat Yai",
+      "zoneTh": "ถนนกาญจนวนิช",
+      "zoneEn": "Kanchanavanich Road",
+      "lat": 6.9916802,
+      "lng": 100.4852126,
+      "website": "https://www.crystalhotelhatyai.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/2485971307"
+    }
+  ]
+}

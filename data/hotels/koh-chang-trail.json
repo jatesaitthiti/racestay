@@ -1,0 +1,30 @@
+{
+  "_comment": "Team-curated hotels for this event page. Name and website from the hotel's official site; coordinates from OpenStreetMap. Facilities appear on the card only when the team has confirmed them by phone (status yes + checkedOn). Prices, ratings and availability come from Stay22 only.",
+  "event": "koh-chang-trail",
+  "hotels": [
+    {
+      "name": "Cliff Cottage",
+      "zoneTh": "บางเบ้า",
+      "zoneEn": "Bang Bao",
+      "lat": 11.96712,
+      "lng": 102.31006,
+      "website": "https://www.cliff-cottage.com/",
+      "source": "official website + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "way/395286356"
+    },
+    {
+      "name": "Secret Garden Family House",
+      "zoneTh": "บางเบ้า",
+      "zoneEn": "Bang Bao",
+      "lat": 11.97391,
+      "lng": 102.31943,
+      "website": "https://www.facebook.com/secretgardenfamilyhouse",
+      "source": "official Facebook page + OpenStreetMap",
+      "checkedOn": "2026-12-02",
+      "facilities": {},
+      "osm": "node/6789821552"
+    }
+  ]
+}
