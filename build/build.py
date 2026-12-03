@@ -80,10 +80,9 @@ def event_card(ev: dict) -> str:
     )
 
 
-def city_card(c: dict, i: int) -> str:
+def city_card(c: dict) -> str:
     return (
         f'        <a class="mqcity" href="{c["slug"]}.html">\n'
-        f'          <span class="ix">{i:02d}</span>\n'
         f'          <h3 data-th="{place_th(c["name"])}" data-en="{c["name"]}">{place_th(c["name"])}</h3>\n'
         f'          <div class="desc" data-th="{c["blurbTh"]}" data-en="{c["blurbEn"]}">{c["blurbTh"]}</div>\n'
         f'          <span class="go btn ghost" data-th="ดูเมือง" data-en="View city">ดูเมือง</span>\n'
@@ -211,7 +210,7 @@ def main() -> int:
 
     html = INDEX.read_text(encoding="utf-8")
     html = splice(html, EVENTS_START, EVENTS_END, marquee_body([event_card(e) for e in events]))
-    html = splice(html, CITIES_START, CITIES_END, marquee_body([city_card(c, i) for i, c in enumerate(cities, 1)]))
+    html = splice(html, CITIES_START, CITIES_END, marquee_body([city_card(c) for c in cities]))
     feat = featured_event(events, data.get("featureFrom", ""))
     html = splice(html, FEATURE_START, FEATURE_END, "\n" + feature_card(feat) + "\n")
     html = set_heading(html, "events", len(events))

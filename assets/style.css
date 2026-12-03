@@ -558,7 +558,7 @@ html[lang="th"] :is(.hero h1,.phero h1,.feature h2,.faqhead h2){line-height:1.35
 .tone-mint .sf .same{box-shadow:var(--ring-strong)}
 .band.tone-dark{background:var(--charcoal);color:var(--white)}
 .tone-dark :is(h2,h3){color:var(--white)}
-.tone-dark .seclabel :is(.num,.n),.tone-dark th,.tone-dark .mapfoot{color:var(--on-dark-muted)}
+.tone-dark th,.tone-dark .mapfoot{color:var(--on-dark-muted)}
 .tone-dark :is(th,td,.mapfoot){border-color:var(--charcoal-3)}
 .tone-dark a{color:var(--mint-pale)}
 .tone-dark :focus-visible{outline-color:var(--mint)}
@@ -566,11 +566,9 @@ html[lang="th"] :is(.hero h1,.phero h1,.feature h2,.faqhead h2){line-height:1.35
 /* every section head stacks the same way on every page: "02 · label" on its own line, the title below */
 .seclabel{display:block;border:0;padding:var(--space-56) 0 0}
 .seclabel + *{margin-top:var(--space-24) !important}
-.seclabel :is(.num,.n){font-size:12px;font-weight:600;line-height:1.5;letter-spacing:0;text-transform:none;color:var(--muted)}
-.seclabel .num{font-variant-numeric:tabular-nums}
-.seclabel .num::after{content:"·";margin:0 var(--space-6)}
-html[lang="en"] .seclabel .n{letter-spacing:.14em;text-transform:uppercase}
-.seclabel h2{margin-top:var(--space-6);text-wrap:balance}
+/* section heads show the heading only (owner 2026-12-03); .n stays in the markup because the race-page menu reads its data-th/data-en */
+.seclabel .n{display:none}
+.seclabel h2{margin-top:0;text-wrap:balance}
 @media(max-width:640px){
   .sec.banded{padding-bottom:var(--space-48)}
   .seclabel{padding-top:var(--space-40)}
@@ -791,8 +789,7 @@ h1,h2,h3{font-family:var(--disp)}
 .evcard[data-sport] .dbody .desc{color:var(--card-ink-2)}
 a.evcard[data-sport]:hover{box-shadow:var(--shadow-md)}
 
-/* ===== city cards: type only (no imagery) — index top, big name sits low, same square tile as before ===== */
-.mqcity .ix{font-size:12px;font-weight:600;line-height:1.5;color:var(--muted);font-variant-numeric:tabular-nums}
+/* ===== city cards: type only (no imagery) — big name sits low, same square tile as before ===== */
 .mqcity h3{font-size:clamp(26px,2.4vw,34px);font-weight:700;line-height:1.3;margin-top:auto}
 html[lang="th"] .mqcity h3{line-height:1.4}
 .mqcity .desc{-webkit-line-clamp:2}

@@ -23,7 +23,7 @@ HOTELS_DIR = ROOT / "data" / "hotels"
 # on-foot routes hotel -> venue, cached by build/fetch_walks.py (the build itself stays offline)
 WALKS = json.loads((ROOT / "data" / "walks.json").read_text(encoding="utf-8")).get("routes", {}) if (ROOT / "data" / "walks.json").exists() else {}
 WALK_MAX_S = 30 * 60  # past a 30-minute walk the card says "by road" and drops the walk strip
-CSS_V, JS_V = "105", "33"
+CSS_V, JS_V = "106", "33"
 STAY22_AID = "affiliateid"  # placeholder until the real Stay22 partner ID is issued
 
 # athlete facilities the team confirms by phone; a card shows only those confirmed "yes"
@@ -517,13 +517,13 @@ def render(ev, nav, foot):
 
 {panel}
 <div class="band tone-paper"><div class="in sec banded">
-  <div class="seclabel"><span class="num">01</span><span class="n" data-th="ทำไม" data-en="Why">ทำไม</span>{bi("h2", *H[0])}</div>
+  <div class="seclabel"><span class="n" data-th="ทำไม" data-en="Why">ทำไม</span>{bi("h2", *H[0])}</div>
   {bi("p", d.get("whyTh", WHY[kind][0]), d.get("whyEn", WHY[kind][1]), "lead")}
   <div class="callout"><span class="h" data-th="เคล็ดลับ" data-en="Insight · tip">เคล็ดลับ</span>{bi("span", d.get("tipTh", TIP[kind][0]), d.get("tipEn", TIP[kind][1]))}</div>
 </div></div>
 
 <div class="band tone-white"><div class="in sec banded">
-  <div class="seclabel"><span class="num">02</span><span class="n" data-th="ทุกระยะ" data-en="Distances">ทุกระยะ</span>{bi("h2", *H[1])}</div>
+  <div class="seclabel"><span class="n" data-th="ทุกระยะ" data-en="Distances">ทุกระยะ</span>{bi("h2", *H[1])}</div>
   <div class="table-wrap"><table>
     <tr><th data-th="ระยะ" data-en="Distance">ระยะ</th><th data-th="เวลาปล่อยตัว" data-en="Start time">เวลาปล่อยตัว</th><th data-th="{start_col}" data-en="Start">{start_col}</th><th data-th="เส้นชัย" data-en="Finish">เส้นชัย</th></tr>
 {rows}
@@ -531,11 +531,11 @@ def render(ev, nav, foot):
 {official}</div></div>
 
 <div class="band stay tone-mint"><div class="in sec banded">
-  <div class="seclabel"><span class="num">03</span><span class="n" data-th="ที่พัก" data-en="Stay">ที่พัก</span>{bi("h2", *H[2])}</div>
+  <div class="seclabel"><span class="n" data-th="ที่พัก" data-en="Stay">ที่พัก</span>{bi("h2", *H[2])}</div>
 {stay_html}</div></div>
 
 <div class="band tone-paper2"><div class="in sec banded">
-  <div class="seclabel"><span class="num">04</span><span class="n" data-th="การเดินทาง" data-en="Transit">การเดินทาง</span>{bi("h2", *H[3])}</div>
+  <div class="seclabel"><span class="n" data-th="การเดินทาง" data-en="Transit">การเดินทาง</span>{bi("h2", *H[3])}</div>
   <div class="table-wrap"><table>
     <tr><th data-th="วิธี" data-en="Option">วิธี</th><th data-th="รายละเอียด" data-en="Details">รายละเอียด</th><th data-th="เหมาะกับ" data-en="Best for">เหมาะกับ</th></tr>
     <tr>{bi("td", "เดินจากที่พัก", "Walk", "d")}{bi("td", "ชัวร์สุด ไม่ลุ้นจราจรหรือถนนปิด", "Surest — no traffic or closures")}{bi("td", "พักย่าน " + zone_th, zone_en + " stays")}</tr>
@@ -545,7 +545,7 @@ def render(ev, nav, foot):
 </div></div>
 
 <div class="band tone-dark"><div class="in sec banded">
-  <div class="seclabel"><span class="num">05</span><span class="n" data-th="ตารางแข่ง" data-en="Schedule">ตารางแข่ง</span>{bi("h2", *H[4])}</div>
+  <div class="seclabel"><span class="n" data-th="ตารางแข่ง" data-en="Schedule">ตารางแข่ง</span>{bi("h2", *H[4])}</div>
   <div class="table-wrap"><table>
     <tr><th data-th="ช่วง" data-en="When">ช่วง</th><th data-th="รายการ" data-en="What">รายการ</th><th data-th="คำแนะนำที่พัก" data-en="Stay tip">คำแนะนำที่พัก</th></tr>
 {sched}
@@ -553,7 +553,7 @@ def render(ev, nav, foot):
 </div></div>
 
 <div class="band tone-white"><div class="in sec banded" id="faq">
-  <div class="seclabel"><span class="num">06</span><span class="n" data-th="คำถามบ่อย" data-en="FAQ">คำถามบ่อย</span>{bi("h2", *H[5])}</div>
+  <div class="seclabel"><span class="n" data-th="คำถามบ่อย" data-en="FAQ">คำถามบ่อย</span>{bi("h2", *H[5])}</div>
   <div class="faq2" style="margin-top:16px">
     <details open>{bi("summary", "ควรจองที่พักกี่คืน?", "How many nights should I book?")}{bi("p", "อย่างน้อยคืนก่อนแข่ง (เผื่อรับบิบ) ถ้าวิ่งระยะไกลเผื่ออีกคืนหลังแข่งไว้พักฟื้น", "At least the night before (for BIB pickup); for long distances add a recovery night.")}</details>
     <details>{bi("summary", "ควรพักย่านไหน?", "Where should I stay?")}{bi("p", "แนะนำย่าน " + zone_th + " ที่เดินทางสะดวกถึง" + spot, "We recommend " + zone_en + " — easy to reach the start.")}</details>
