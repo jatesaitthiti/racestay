@@ -126,9 +126,10 @@ def set_heading(html: str, key: str, n: int) -> str:
     return html
 
 
-def featured_event(events):
-    """Home-page highlight: the soonest dated event flagged `featured`; else the soonest dated event."""
-    dated = [e for e in events if not e.get("dateTba") and e.get("detail")]
+def featured_event(events, start_from=""):
+    """Home-page highlight: the soonest dated event flagged `featured` on or after `featureFrom` (events.json);
+    else the soonest dated event on or after it."""
+    dated = [e for e in events if not e.get("dateTba") and e.get("detail") and e["date"] >= start_from]
     pool = [e for e in dated if e.get("featured")] or dated
     return min(pool, key=upcoming_days)
 
@@ -211,7 +212,7 @@ def main() -> int:
     html = INDEX.read_text(encoding="utf-8")
     html = splice(html, EVENTS_START, EVENTS_END, marquee_body([event_card(e) for e in events]))
     html = splice(html, CITIES_START, CITIES_END, marquee_body([city_card(c, i) for i, c in enumerate(cities, 1)]))
-    feat = featured_event(events)
+    feat = featured_event(events, data.get("featureFrom", ""))
     html = splice(html, FEATURE_START, FEATURE_END, "\n" + feature_card(feat) + "\n")
     html = set_heading(html, "events", len(events))
     html = set_heading(html, "cities", len(cities))

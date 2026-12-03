@@ -1,5 +1,6 @@
 {
   "_comment": "RaceStay single source of truth for events. Edit this file, then run: python3 build/build.py  — it regenerates the event grid on index.html. 'date' is ISO (YYYY-MM-DD) for future sorting; 'dateLabel' is what shows on the card (JS localizes month names to Thai at runtime). sport: road|trail|tri|bike|hyrox.",
+  "featureFrom": "2027-01-01",
   "events": [
     {
       "slug": "atm-2026",
