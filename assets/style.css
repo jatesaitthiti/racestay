@@ -558,7 +558,7 @@ html[lang="th"] :is(.hero h1,.phero h1,.feature h2,.faqhead h2){line-height:1.35
 .tone-mint .sf .same{box-shadow:var(--ring-strong)}
 .band.tone-dark{background:var(--charcoal);color:var(--white)}
 .tone-dark :is(h2,h3){color:var(--white)}
-.tone-dark th,.tone-dark .mapfoot{color:var(--on-dark-muted)}
+.tone-dark .seclabel .n,.tone-dark th,.tone-dark .mapfoot{color:var(--on-dark-muted)}
 .tone-dark :is(th,td,.mapfoot){border-color:var(--charcoal-3)}
 .tone-dark a{color:var(--mint-pale)}
 .tone-dark :focus-visible{outline-color:var(--mint)}
@@ -566,9 +566,10 @@ html[lang="th"] :is(.hero h1,.phero h1,.feature h2,.faqhead h2){line-height:1.35
 /* every section head stacks the same way on every page: "02 · label" on its own line, the title below */
 .seclabel{display:block;border:0;padding:var(--space-56) 0 0}
 .seclabel + *{margin-top:var(--space-24) !important}
-/* section heads show the heading only (owner 2026-12-03); .n stays in the markup because the race-page menu reads its data-th/data-en */
-.seclabel .n{display:none}
-.seclabel h2{margin-top:0;text-wrap:balance}
+/* section heads: small label + heading, no "01 ·" number (owner 2026-12-03) */
+.seclabel .n{display:block;font-size:12px;font-weight:600;line-height:1.5;letter-spacing:0;text-transform:none;color:var(--muted)}
+html[lang="en"] .seclabel .n{letter-spacing:.14em;text-transform:uppercase}
+.seclabel h2{margin-top:var(--space-6);text-wrap:balance}
 @media(max-width:640px){
   .sec.banded{padding-bottom:var(--space-48)}
   .seclabel{padding-top:var(--space-40)}
