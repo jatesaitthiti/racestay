@@ -17,6 +17,7 @@ import sys
 sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
 import event_pages
 import city_pages
+from rollover import roll_all
 from th_names import place_th
 from datetime import date
 from pathlib import Path
@@ -124,6 +125,7 @@ def set_heading(html: str, key: str, n: int) -> str:
 
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    data["events"] = roll_all(data["events"], TODAY)  # finished races show their next edition (or TBA)
     events = sorted(data["events"], key=upcoming_days)
     cities = data.get("cities", [])
 

@@ -122,6 +122,12 @@
         "officialUrl": "https://www.chiangmaimarathon.com",
         "finishLat": 18.8853696,
         "finishLng": 98.9553927
+      },
+      "next": {
+        "dateTba": true,
+        "blurbTh": "สตาร์ทที่ข่วงประตูท่าแพ ฟูลและฮาล์ฟวิ่งไปจบที่แม่ริม · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 20 ธ.ค. 2026)",
+        "blurbEn": "Starts at Tha Phae Gate, with the full and half finishing in Mae Rim · next edition not announced yet (last held 20 Dec 2026)",
+        "checkedOn": "2026-12-03"
       }
     },
     {
@@ -383,7 +389,14 @@
         ],
         "cityPage": "city-chiang-mai.html",
         "officialUrl": "https://chiangmai.utmb.world/"
-      }
+      },
+      "next": {
+        "dateTba": true,
+        "blurbTh": "เทรลซีรีส์ UTMB สองสุดสัปดาห์ ที่ดอยอินทนนท์และสวนเฉลิมพระเกียรติ อบจ.เชียงใหม่ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 27 พ.ย.–6 ธ.ค. 2026)",
+        "blurbEn": "A UTMB World Series event over two weekends at Doi Inthanon and Chiang Mai PAO Park · next edition not announced yet (last held 27 Nov–6 Dec 2026)",
+        "checkedOn": "2026-12-03"
+      },
+      "endDate": "2026-12-06"
     },
     {
       "slug": "laguna-phuket-triathlon",
@@ -534,6 +547,12 @@
         ],
         "cityPage": "city-chiang-mai.html",
         "officialUrl": "https://chiangmaigranfondo.com/"
+      },
+      "next": {
+        "dateTba": true,
+        "blurbTh": "ปั่น 4 ระยะ 25–120 กม. สตาร์ทที่สวนเฉลิมพระเกียรติ อบจ.เชียงใหม่ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 13 ธ.ค. 2026)",
+        "blurbEn": "Four routes from 25 to 120 km, starting at Chiang Mai PAO Park · next edition not announced yet (last held 13 Dec 2026)",
+        "checkedOn": "2026-12-03"
       }
     },
     {
@@ -821,6 +840,16 @@
         "cityPage": "city-chonburi.html",
         "officialUrl": "https://bangsaen21.com/",
         "dayLabel": "20 DEC 2026"
+      },
+      "next": {
+        "dateTba": true,
+        "blurbTh": "ฮาล์ฟมาราธอนระดับ World Athletics Platinum เลียบหาดบางแสน สตาร์ทหน้าโรงแรมบางแสนเฮอริเทจ · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด 20 ธ.ค. 2026)",
+        "blurbEn": "A World Athletics Platinum half marathon along Bang Saen beach, starting at Bangsaen Heritage Hotel · next edition not announced yet (last held 20 Dec 2026)",
+        "checkedOn": "2026-12-03",
+        "detail": {
+          "zoneNoteTh": "รอบล่าสุด (20 ธ.ค. 2026) ปล่อยตัวเป็นรอบตั้งแต่ 04:00 น. ที่ถนนเลียบหาดหน้าโรงแรมบางแสนเฮอริเทจ พักริมหาดในระยะเดินสะดวกที่สุด · รอผู้จัดประกาศวันรอบหน้า",
+          "zoneNoteEn": "Last edition (20 Dec 2026) started in waves from 04:00 on the beach road in front of Bangsaen Heritage Hotel, so a beachfront stay within walking distance works best · waiting for the next date"
+        }
       }
     },
     {
@@ -1221,6 +1250,41 @@
         "zoneNoteEn": "The start is on the Mekong riverfront in town · stays along Sunthon Wichit Road are walkable · the full starts at 3:30 AM",
         "officialUrl": "https://scenicmarathon.com/event.html?event=NSMH",
         "dayLabel": "12–13 DEC 2026"
+      },
+      "next": {
+        "date": "2027-12-12",
+        "dateLabel": "11–12 DEC 2027",
+        "checkedOn": "2026-12-03",
+        "source": "https://scenicmarathon.com/js/event-data.js",
+        "blurbTh": "มาราธอนริมแม่น้ำโขง นครพนม · ปี 2027 จัด 11–12 ธ.ค. สตาร์ทและเข้าเส้นชัยที่ลานแสงสิงแก้ว เวลาปล่อยตัวรอประกาศ",
+        "blurbEn": "A Mekong riverside marathon in Nakhon Phanom · 2027 runs 11–12 Dec, start and finish at Saeng Sing Kaeo Pier, start times to be announced",
+        "detail": {
+          "dayLabel": "11–12 DEC 2027",
+          "distances": [
+            {
+              "km": "42.195",
+              "time": null
+            },
+            {
+              "km": "21.1",
+              "time": null
+            },
+            {
+              "km": "10",
+              "time": null
+            },
+            {
+              "km": "5",
+              "time": null
+            },
+            {
+              "km": "3",
+              "time": null
+            }
+          ],
+          "zoneNoteTh": "จุดปล่อยตัวอยู่ริมโขงกลางเมือง พักริมถนนสุนทรวิจิตรเดินถึงได้ · เวลาปล่อยตัวปี 2027 รอประกาศ (ปี 2026 ฟูลปล่อยตัวตี 3 ครึ่ง)",
+          "zoneNoteEn": "The start is on the Mekong riverfront in town · stays along Sunthon Wichit Road are walkable · 2027 start times not out yet (in 2026 the full started at 3:30 AM)"
+        }
       }
     },
     {

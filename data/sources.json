@@ -422,18 +422,6 @@
       "todo": "2027 is 21 Nov (lagunaphukettri.com, 2026-12-01). Race-schedule page still shows 2026; start times set to TBA until the 2027 schedule is posted."
     },
     {
-      "event": "doi-inthanon-utmb",
-      "todo": "Running 27 Nov – 6 Dec 2026. After 6 Dec switch to dateTba unless chiangmai.utmb.world has announced 2027 (not on the UTMB calendar as of 2026-12-01). Do not confuse with 'Ultra Trail Chiang Mai' (8–10 Jan 2027, non-UTMB)."
-    },
-    {
-      "event": "chiang-mai-marathon",
-      "todo": "20 Dec 2026 confirmed. After race day, switch to dateTba until the 2027 date is out."
-    },
-    {
-      "event": "chiang-mai-gran-fondo",
-      "todo": "13 Dec 2026 confirmed. Finish point still not stated (route maps are images/GPX). After race day, switch to dateTba."
-    },
-    {
       "event": "buriram-marathon",
       "todo": "23 Jan 2027 confirmed; burirammarathon.com/start-finish/ still 'Coming Soon', so re-confirm the Chang Arena finish when published."
     },
@@ -468,6 +456,14 @@
     {
       "event": "inthanon-challenge",
       "todo": "7 Feb 2027 from the organizer's registration page on ThaiMTB; start times 'SOON'."
+    },
+    {
+      "event": "rollover",
+      "todo": "Finished events roll over at build time (build/rollover.py): a `next` block in events.json, else auto TBA. Dec 2026 events have `next` blocks: Nakhon Phanom -> 11–12 Dec 2027 (scenicmarathon.com/js/event-data.js); UTMB Chiang Mai, Gran Fondo, Bangsaen21, Chiang Mai Marathon -> TBA (checked 2026-12-03). Fill in their dates when announced."
+    },
+    {
+      "event": "chombueng-marathon",
+      "todo": "Owner decision 2026-12-03: show the 4 hotels with an official site/page; do not add OTA links to reach 5."
     }
   ],
   "removedEvents": [
