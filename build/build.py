@@ -33,6 +33,9 @@ SPORT_CODE = {"road": ("วิ่งถนน", "ROAD"), "trail": ("วิ่ง
 
 EVENTS_START, EVENTS_END = "<!-- EVENTS:START -->", "<!-- EVENTS:END -->"
 CITIES_START, CITIES_END = "<!-- CITIES:START -->", "<!-- CITIES:END -->"
+FEATURE_START, FEATURE_END = "<!-- FEATURE:START -->", "<!-- FEATURE:END -->"
+FEATURE_KIND = {"road": ("วิ่งถนน", "Road race"), "trail": ("วิ่งเทรล", "Trail race"), "tri": ("ไตรกีฬา", "Triathlon"),
+                "bike": ("จักรยาน", "Cycling"), "hyrox": ("ไฮรอกซ์", "HYROX")}
 
 
 def short_date(label: str) -> str:
@@ -123,6 +126,82 @@ def set_heading(html: str, key: str, n: int) -> str:
     return html
 
 
+def featured_event(events):
+    """Home-page highlight: the soonest dated event flagged `featured`; else the soonest dated event."""
+    dated = [e for e in events if not e.get("dateTba") and e.get("detail")]
+    pool = [e for e in dated if e.get("featured")] or dated
+    return min(pool, key=upcoming_days)
+
+
+def nearest_stay(ev):
+    """Nearest curated hotel to the start, as (th, en) text, from data/hotels and the cached walks."""
+    f = ROOT / "data" / "hotels" / f'{ev["slug"]}.json'
+    if not f.exists():
+        return None
+    data = json.loads(f.read_text(encoding="utf-8"))
+    hotels = data.get("hotels") or []
+    venue = data.get("near") or ev["detail"]
+    if not hotels:
+        return None
+    def far(h):
+        w = event_pages.walk(h, venue["lat"], venue["lng"])
+        return (w["m"], w["s"]) if w else (event_pages.metres(venue["lat"], venue["lng"], h["lat"], h["lng"]), None)
+    m, s = min((far(h) for h in hotels), key=lambda x: x[0])
+    d_th, d_en = event_pages.dist_text(m)
+    if s is not None and s <= event_pages.WALK_MAX_S:
+        mins = max(1, round(s / 60))
+        return f"{d_th} · เดิน {mins} นาที", f"{d_en} · {mins}-min walk"
+    return f"{d_th} ตามถนน", f"{d_en} by road"
+
+
+def first_start(ev):
+    """Earliest published start time, e.g. ('04:00', '04:00') or ('13 ธ.ค. · 03:30', '13 Dec · 03:30'); None if unpublished."""
+    best = None
+    for x in ev["detail"]["distances"]:
+        day, times = event_pages.parse(x.get("time"))
+        if not times:
+            continue
+        key = (event_pages.daymonths(day)[0] if day else (0, 0)), min(times, key=event_pages.mins)
+        k = (key[0], event_pages.mins(key[1]))
+        if best is None or k < best[0]:
+            best = (k, day, key[1])
+    if not best:
+        return None
+    _, day, t = best
+    if not day:
+        return t, t
+    d, mon = day.split(" ")
+    i = [m.upper() for m in event_pages.EN_MONTH].index(mon)
+    return f"{d} {event_pages.TH_MON[i]} · {t}", f"{d} {event_pages.EN_MONTH[i]} · {t}"
+
+
+def feature_card(ev):
+    d = ev["detail"]
+    k_th, k_en = FEATURE_KIND[ev["sport"]]
+    km = " / ".join(x["km"] for x in d["distances"])
+    start_th, start_en = place_th(d["start"]), d["start"]
+    rows = [("วันแข่ง", "Date", ev["dateLabel"], ev["dateLabel"]),
+            ("สถานที่", "Venue", start_th, start_en),
+            ("ระยะ", "Distances", f"{km} กม.", f"{km} km")]
+    near = nearest_stay(ev)
+    if near:
+        rows.append(("ที่พักใกล้สุด", "Nearest stay", near[0], near[1]))
+    fs = first_start(ev)
+    rows.append(("ปล่อยตัวแรก", "First start", fs[0], fs[1]) if fs else ("เวลาปล่อยตัว", "Start time", "รอยืนยัน", "TBA"))
+    def b(th, en):
+        return f'<b>{th}</b>' if th == en else f'<b data-th="{th}" data-en="{en}">{th}</b>'
+    rowx = "".join(f'      <div class="rowx"><span data-th="{lt}" data-en="{le}">{lt}</span>{b(vt, ve)}</div>\n' for lt, le, vt, ve in rows)
+    return (f'  <a class="feature" href="{ev["slug"]}.html">\n'
+            f'    <div class="fl">\n'
+            f'      <div class="k" data-th="งานเด่นประจำเดือน · {k_th}" data-en="Featured · {k_en}">งานเด่นประจำเดือน · {k_th}</div>\n'
+            f'      <h2>{ev["name"]}</h2>\n'
+            f'      <p data-th="{ev["blurbTh"]}" data-en="{ev["blurbEn"]}">{ev["blurbTh"]}</p>\n'
+            f'      <span class="btn on-dark" data-th="ดูรายละเอียดงาน →" data-en="View race details →">ดูรายละเอียดงาน →</span>\n'
+            f'    </div>\n'
+            f'    <div class="fr">\n{rowx}    </div>\n'
+            f'  </a>')
+
+
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     data["events"] = roll_all(data["events"], TODAY)  # finished races show their next edition (or TBA)
@@ -132,6 +211,8 @@ def main() -> int:
     html = INDEX.read_text(encoding="utf-8")
     html = splice(html, EVENTS_START, EVENTS_END, marquee_body([event_card(e) for e in events]))
     html = splice(html, CITIES_START, CITIES_END, marquee_body([city_card(c, i) for i, c in enumerate(cities, 1)]))
+    feat = featured_event(events)
+    html = splice(html, FEATURE_START, FEATURE_END, "\n" + feature_card(feat) + "\n")
     html = set_heading(html, "events", len(events))
     html = set_heading(html, "cities", len(cities))
 
@@ -142,6 +223,7 @@ def main() -> int:
         print(f"✓ city pages synced: {', '.join(synced)}")
     if made:
         print(f"✓ detail pages generated: {', '.join(made)}")
+    print(f"✓ featured: {feat['slug']}")
     print(f"✓ index.html rebuilt — {len(events)} events, {len(cities)} cities (marquees x2 copies)")
     return 0
 

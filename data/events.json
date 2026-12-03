@@ -72,7 +72,8 @@
         "officialUrl": "https://burirammarathon.com/",
         "finishLat": 14.9659154,
         "finishLng": 103.0948222
-      }
+      },
+      "featured": true
     },
     {
       "slug": "chiang-mai-marathon",
@@ -229,7 +230,8 @@
         "zoneNoteEn": "The venue is inside Laguna — stay in Laguna or around Bang Tao for a short walk or ride to the start",
         "cityPage": "city-phuket.html",
         "officialUrl": "https://phuketmarathon.com/"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "khonkaen-marathon",
@@ -396,7 +398,8 @@
         "blurbEn": "A UTMB World Series event over two weekends at Doi Inthanon and Chiang Mai PAO Park · next edition not announced yet (last held 27 Nov–6 Dec 2026)",
         "checkedOn": "2026-12-03"
       },
-      "endDate": "2026-12-06"
+      "endDate": "2026-12-06",
+      "featured": true
     },
     {
       "slug": "laguna-phuket-triathlon",
@@ -442,7 +445,8 @@
         "zoneNoteEn": "Swim start, transition and finish are all inside Laguna — stay in Laguna or Bang Tao to wheel your bike to check-in",
         "cityPage": "city-phuket.html",
         "officialUrl": "https://www.lagunaphukettri.com/"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "ironman-703-bangsaen",
@@ -606,7 +610,8 @@
         ],
         "cityPage": "city-bangkok.html",
         "officialUrl": "https://hyroxthailand.com/event/hyrox-bangkok/"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "bangkok-marathon",
@@ -672,7 +677,8 @@
         ],
         "cityPage": "city-bangkok.html",
         "officialUrl": "https://www.bkkmarathon.com/"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "bangsaen42-marathon",
@@ -765,7 +771,8 @@
         "cityPage": "city-nakhon-ratchasima.html",
         "officialUrl": "https://www.koratmarathon.com",
         "finishTbc": true
-      }
+      },
+      "featured": true
     },
     {
       "slug": "amazing-nan-marathon",
@@ -850,7 +857,8 @@
           "zoneNoteTh": "รอบล่าสุด (20 ธ.ค. 2026) ปล่อยตัวเป็นรอบตั้งแต่ 04:00 น. ที่ถนนเลียบหาดหน้าโรงแรมบางแสนเฮอริเทจ พักริมหาดในระยะเดินสะดวกที่สุด · รอผู้จัดประกาศวันรอบหน้า",
           "zoneNoteEn": "Last edition (20 Dec 2026) started in waves from 04:00 on the beach road in front of Bangsaen Heritage Hotel, so a beachfront stay within walking distance works best · waiting for the next date"
         }
-      }
+      },
+      "featured": true
     },
     {
       "slug": "bangsaen10",
@@ -1474,7 +1482,8 @@
         "finishLat": 5.77179,
         "finishLng": 101.07155,
         "dayLabel": "29 APR – 2 MAY 2027"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "tnf100-thailand",
