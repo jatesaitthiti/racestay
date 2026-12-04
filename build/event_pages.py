@@ -540,7 +540,6 @@ def render(ev, nav, foot):
 <div class="band stay tone-mint"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="ที่พัก" data-en="Stay">ที่พัก</span>{bi("h2", *H[2])}</div>
 {stay_html}</div></div>
-{train_html}
 <div class="band tone-paper2"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="การเดินทาง" data-en="Transit">การเดินทาง</span>{bi("h2", *H[3])}</div>
   <div class="table-wrap"><table>
@@ -550,6 +549,7 @@ def render(ev, nav, foot):
     <tr>{bi("td", "รถรับส่งของงาน", "Event shuttle", "d")}{bi("td", "เช็กประกาศผู้จัดว่ามีรถรับส่งหรือไม่", "Check the organizer’s notices for shuttles")}{bi("td", "คนไม่มีรถ", "No car")}</tr>
   </table></div>
 </div></div>
+{train_html}
 
 <div class="band tone-dark"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="ตารางแข่ง" data-en="Schedule">ตารางแข่ง</span>{bi("h2", *H[4])}</div>
