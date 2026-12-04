@@ -1,0 +1,35 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Nakhon Phanom",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1535732217",
+   "cat": "gym",
+   "name": "สนามกีฬา Sport complex มหาวิทยาลัยนครพนม",
+   "nameEn": "สนามกีฬา Sport complex มหาวิทยาลัยนครพนม",
+   "lat": 17.39826,
+   "lng": 104.72446,
+   "sport": "soccer;athletics;running;multi;fitness"
+  },
+  {
+   "osm": "way/1535738931",
+   "cat": "gym",
+   "name": "สนามกีฬาองค์การบริหารจังหวัดนครพนม",
+   "nameEn": "Nakhon Phanom Provincial Stadium",
+   "lat": 17.408638,
+   "lng": 104.776831,
+   "web": "https://www.nkpao.go.th",
+   "sport": "soccer;athletics;running;basketball;fitness;tennis;swimming;futsal"
+  },
+  {
+   "osm": "way/666150807",
+   "cat": "park",
+   "name": "สวนสาธารณะ สวนหลวง ร. 9",
+   "nameEn": "Suan Luang Rama IX Park",
+   "lat": 17.424267,
+   "lng": 104.770517,
+   "area": 176985
+  }
+ ]
+}

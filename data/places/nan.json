@@ -1,0 +1,122 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Nan",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/103767082",
+   "cat": "gym",
+   "name": "CM2 Gym",
+   "nameEn": "CM2 Gym",
+   "lat": 18.784166,
+   "lng": 100.767053
+  },
+  {
+   "osm": "way/455501215",
+   "cat": "gym",
+   "name": "Grow Fitness",
+   "nameEn": "Grow Fitness",
+   "lat": 18.789592,
+   "lng": 100.769838
+  },
+  {
+   "osm": "way/1541169147",
+   "cat": "gym",
+   "name": "สนามกีฬาจังหวัดน่าน",
+   "nameEn": "Nan Provincial Stadium",
+   "lat": 18.79247,
+   "lng": 100.775552,
+   "sport": "soccer;athletics;running;basketball;futsal;volleyball;multi;fitness"
+  },
+  {
+   "osm": "node/3513830212",
+   "cat": "park",
+   "name": "Ranger station at Nanthaburi National Park",
+   "nameEn": "Ranger station at Nanthaburi National Park",
+   "lat": 19.136915,
+   "lng": 100.641072,
+   "area": 0
+  },
+  {
+   "osm": "way/246667328",
+   "cat": "park",
+   "name": "ศูนย์บริการนักท่องเที่ยว",
+   "nameEn": "ศูนย์บริการนักท่องเที่ยว",
+   "lat": 18.775347,
+   "lng": 100.772208,
+   "area": 3046
+  },
+  {
+   "osm": "way/764035856",
+   "cat": "park",
+   "name": "สวนพักผ่อนบ้านกลางเวียง",
+   "nameEn": "สวนพักผ่อนบ้านกลางเวียง",
+   "lat": 18.575232,
+   "lng": 100.749847,
+   "area": 6776
+  },
+  {
+   "osm": "way/625324024",
+   "cat": "park",
+   "name": "สวนริมน้ำน่าน",
+   "nameEn": "สวนริมน้ำน่าน",
+   "lat": 18.567465,
+   "lng": 100.755942,
+   "area": 23472
+  },
+  {
+   "osm": "way/625324018",
+   "cat": "park",
+   "name": "สวนวัดบุญยืน",
+   "nameEn": "สวนวัดบุญยืน",
+   "lat": 18.571026,
+   "lng": 100.751555,
+   "area": 2731
+  },
+  {
+   "osm": "way/1511002433",
+   "cat": "park",
+   "name": "สวนสาธารณะตำบลนาปัง",
+   "nameEn": "สวนสาธารณะตำบลนาปัง",
+   "lat": 18.712519,
+   "lng": 100.778882,
+   "area": 44554
+  },
+  {
+   "osm": "way/246677200",
+   "cat": "park",
+   "name": "สวนสาธารณะศรีเมือง",
+   "nameEn": "Si Muang Park",
+   "lat": 18.776062,
+   "lng": 100.775443,
+   "area": 16230
+  },
+  {
+   "osm": "way/625324025",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 80 พรรษา",
+   "nameEn": "สวนเฉลิมพระเกียรติ 80 พรรษา",
+   "lat": 18.568906,
+   "lng": 100.755665,
+   "area": 24179
+  },
+  {
+   "osm": "way/512001559",
+   "cat": "track",
+   "name": "Nan Motocross Park",
+   "nameEn": "Nan Motocross Park",
+   "lat": 18.701704,
+   "lng": 100.743131,
+   "area": 8392
+  },
+  {
+   "osm": "way/103765678",
+   "cat": "track",
+   "name": "Sports Track",
+   "nameEn": "Sports Track",
+   "lat": 18.792557,
+   "lng": 100.775528,
+   "area": 14564
+  }
+ ]
+}

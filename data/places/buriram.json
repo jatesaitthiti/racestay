@@ -1,0 +1,126 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Buriram",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/5508153228",
+   "cat": "gym",
+   "name": "Sparta fitness",
+   "nameEn": "Sparta fitness",
+   "lat": 14.633287,
+   "lng": 102.808223
+  },
+  {
+   "osm": "way/1052534555",
+   "cat": "park",
+   "name": "Prasat Ban Bu",
+   "nameEn": "Prasat Ban Bu",
+   "lat": 14.534153,
+   "lng": 102.978887,
+   "area": 30201
+  },
+  {
+   "osm": "way/778098583",
+   "cat": "park",
+   "name": "Prasat Thamo",
+   "nameEn": "Prasat Thamo",
+   "lat": 14.454545,
+   "lng": 103.126688,
+   "area": 15724
+  },
+  {
+   "osm": "node/7097561224",
+   "cat": "park",
+   "name": "Public Park",
+   "nameEn": "Public Park",
+   "lat": 14.627415,
+   "lng": 103.190287,
+   "area": 0
+  },
+  {
+   "osm": "way/564766359",
+   "cat": "park",
+   "name": "ปราสาทบุรีรัมย์",
+   "nameEn": "Buriram Castle",
+   "lat": 14.966411,
+   "lng": 103.089846,
+   "area": 81035
+  },
+  {
+   "osm": "node/13100614372",
+   "cat": "park",
+   "name": "สวนนก",
+   "nameEn": "Bird Park",
+   "lat": 14.887199,
+   "lng": 103.079875,
+   "area": 0
+  },
+  {
+   "osm": "node/4567429351",
+   "cat": "park",
+   "name": "สวนลำนางรอง",
+   "nameEn": "Lam Nang Rong Park",
+   "lat": 14.298457,
+   "lng": 102.758017,
+   "area": 0
+  },
+  {
+   "osm": "way/1161339286",
+   "cat": "park",
+   "name": "สวนสาธารณะ นาโพธิ์",
+   "nameEn": "Napho Park",
+   "lat": 15.634859,
+   "lng": 102.956992,
+   "area": 98906
+  },
+  {
+   "osm": "relation/4555934",
+   "cat": "park",
+   "name": "สวนสาธารณะสระสำโรง",
+   "nameEn": "Sa Samrong Park",
+   "lat": 14.609703,
+   "lng": 103.077137,
+   "area": 3557
+  },
+  {
+   "osm": "way/46578266",
+   "cat": "park",
+   "name": "อุทยานประวัติศาสตร์ปราสาทหินเมืองต่ำ",
+   "nameEn": "Prasat Muang Tam",
+   "lat": 14.496666,
+   "lng": 102.982428,
+   "area": 102281
+  },
+  {
+   "osm": "way/352402589",
+   "cat": "park",
+   "name": "อุทยานประวัติศาสตร์พนมรุ้ง",
+   "nameEn": "Phanom Rung Historical Park",
+   "lat": 14.532359,
+   "lng": 102.943223,
+   "area": 213691
+  },
+  {
+   "osm": "way/1425317984",
+   "cat": "park",
+   "name": "อุทยานเรียนรู้เพ ลา เพลิน",
+   "nameEn": "Play La Ploen Flora Park",
+   "lat": 15.285994,
+   "lng": 103.003209,
+   "area": 937,
+   "web": "https://www.facebook.com/PlayLaPloen",
+   "hours": "Mo-Su 09:00-18:00"
+  },
+  {
+   "osm": "relation/9035214",
+   "cat": "track",
+   "name": "Sports Track & Pitch",
+   "nameEn": "Sports Track & Pitch",
+   "lat": 14.990224,
+   "lng": 103.097108,
+   "area": 21060,
+   "sport": "running"
+  }
+ ]
+}

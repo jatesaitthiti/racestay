@@ -1,0 +1,298 @@
+{
+ "_comment": "Ice bath / cold plunge / sauna / cryotherapy / recovery studios open to the public, found by team web research (official site, official social page or the venue's own Maps link). Facts only. Not phone-checked. Coordinates null when the venue publishes none.",
+ "checkedOn": "2026-12-04",
+ "provinces": {
+  "Bangkok": [
+   {
+    "name": "RECHILL Asok",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Asok, Sukhumvit Soi 27 (Watthana)",
+    "areaTh": "อโศก สุขุมวิท 27 (วัฒนา)",
+    "lat": 13.73668,
+    "lng": 100.56264,
+    "url": "https://www.rechill.co/asok",
+    "source": "https://www.rechill.co/asok"
+   },
+   {
+    "name": "RECHILL Thonglor",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Thonglor, Soi Thong Lo 15 (Watthana)",
+    "areaTh": "ทองหล่อ ซอยทองหล่อ 15 (วัฒนา)",
+    "lat": 13.73469,
+    "lng": 100.57899,
+    "url": "https://www.rechill.co/thonglor",
+    "source": "https://www.rechill.co/thonglor"
+   },
+   {
+    "name": "The Ice Bath Club - Bangkok",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Nana, JLK Tower, Sukhumvit Road (Khlong Toei Nuea, Watthana)",
+    "areaTh": "นานา อาคาร JLK Tower ถนนสุขุมวิท (คลองเตยเหนือ วัฒนา)",
+    "lat": 13.74089,
+    "lng": 100.55521,
+    "url": "https://www.theicebathclubs.com/thailand/clubs/nana",
+    "source": "https://www.theicebathclubs.com/thailand/clubs/nana"
+   },
+   {
+    "name": "°CRYO On Gaysorn Village",
+    "nameTh": null,
+    "type": [
+     "cryotherapy"
+    ],
+    "area": "Chit Lom, Gaysorn Village 3rd floor (Lumphini, Pathum Wan)",
+    "areaTh": "ชิดลม เกษรวิลเลจ ชั้น 3 (ลุมพินี ปทุมวัน)",
+    "lat": 13.74599,
+    "lng": 100.54086,
+    "url": "https://cryo-on.com/",
+    "source": "https://page.line.me/121vxpnm"
+   },
+   {
+    "name": "Fast & Fit",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "recovery_studio"
+    ],
+    "area": "Sukhumvit Soi 32, Thonglor (Khlong Tan, Khlong Toei)",
+    "areaTh": "สุขุมวิท 32 ทองหล่อ (คลองตัน คลองเตย)",
+    "lat": 13.72651,
+    "lng": 100.57498,
+    "url": "https://www.fastandfit.fitness/",
+    "source": "https://www.fastandfit.fitness/"
+   },
+   {
+    "name": "ARAH - Ice Bath & Sauna",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Sukhumvit 49 (Khlong Tan Nuea, Watthana)",
+    "areaTh": "สุขุมวิท 49 (คลองตันเหนือ วัฒนา)",
+    "lat": 13.73304,
+    "lng": 100.57743,
+    "url": "https://arah-wellness.com/",
+    "source": "https://arah-wellness.com/contact-us/"
+   }
+  ],
+  "Chiang Mai": [
+   {
+    "name": "CNX Sports Recovery",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "recovery_studio"
+    ],
+    "area": "Soi Inthanin, Mahidol Rd (Suthep, Mueang)",
+    "areaTh": "ซอยอินทนิล ถนนมหิดล (สุเทพ เมือง)",
+    "lat": 18.7783,
+    "lng": 98.9715,
+    "url": "https://cnxsportsrecovery.com/",
+    "source": "https://cnxsportsrecovery.com/"
+   },
+   {
+    "name": "Ferment Space",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Nam Phrae (Hang Dong)",
+    "areaTh": "น้ำแพร่ (หางดง)",
+    "lat": 18.70576,
+    "lng": 98.90248,
+    "url": "https://www.fermentspace.com/",
+    "source": "https://www.fermentspace.com/"
+   },
+   {
+    "name": "Baya Sauna & Ice Bath",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Nam Phrae (Hang Dong)",
+    "areaTh": "น้ำแพร่ (หางดง)",
+    "lat": null,
+    "lng": null,
+    "url": "https://www.bayachiangmai.com/",
+    "source": "https://www.bayachiangmai.com/"
+   },
+   {
+    "name": "Maa Wellness Retreat (Maa Yoga & Spa)",
+    "nameTh": null,
+    "type": [
+     "ice_bath"
+    ],
+    "area": "Nantaram Rd (Hai Ya, Mueang)",
+    "areaTh": "ถนนนันทาราม (หายยา เมือง)",
+    "lat": 18.77587,
+    "lng": 98.98545,
+    "url": "https://www.maawellnessretreat.com/ice-bath-chiang-mai",
+    "source": "https://www.maawellnessretreat.com/ice-bath-chiang-mai"
+   }
+  ],
+  "Phuket": [
+   {
+    "name": "Breathe Phuket",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Cherngtalay (Thalang)",
+    "areaTh": "เชิงทะเล (ถลาง)",
+    "lat": null,
+    "lng": null,
+    "url": "https://breathephuket.com/",
+    "source": "https://breathephuket.com/"
+   },
+   {
+    "name": "Renew Sauna & Ice Bath",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Bang Tao, Bandon-Cherngtalay Rd near Boat Avenue (Choeng Thale, Thalang)",
+    "areaTh": "บางเทา ถนนบ้านดอน-เชิงทะเล (เชิงทะเล ถลาง)",
+    "lat": null,
+    "lng": null,
+    "url": "https://www.renewthailand.com/",
+    "source": "https://www.renewthailand.com/"
+   },
+   {
+    "name": "DOPA Sauna & Wellness Club Phuket",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Soi Cherngtalay 6 (Choeng Thale, Thalang)",
+    "areaTh": "ซอยเชิงทะเล 6 (เชิงทะเล ถลาง)",
+    "lat": 7.98924,
+    "lng": 98.31113,
+    "url": "https://dopaphuket.com/",
+    "source": "https://dopaphuket.com/"
+   },
+   {
+    "name": "DIP on the Roof",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "South Patong, Prachanukroh Rd (Patong, Kathu)",
+    "areaTh": "ป่าตองใต้ ถนนประชานุเคราะห์ (ป่าตอง กะทู้)",
+    "lat": null,
+    "lng": null,
+    "url": "https://dipphuket.com/",
+    "source": "https://dipphuket.com/"
+   },
+   {
+    "name": "SOHO Wellness (SOHO Pool Club)",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Boat Lagoon Marina (Ko Kaeo, Mueang Phuket)",
+    "areaTh": "โบ๊ทลากูน มารีน่า (เกาะแก้ว เมืองภูเก็ต)",
+    "lat": 7.9633,
+    "lng": 98.3881,
+    "url": "https://sohophuket.com/",
+    "source": "https://sohophuket.com/"
+   }
+  ],
+  "Chonburi": [
+   {
+    "name": "Jomtien Sauna & Gym",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Jomtien (Nong Prue, Bang Lamung)",
+    "areaTh": "จอมเทียน (หนองปรือ บางละมุง)",
+    "lat": 12.88897,
+    "lng": 100.89013,
+    "url": "https://jomtiensaunagym.com/",
+    "source": "https://jomtiensaunagym.com/"
+   },
+   {
+    "name": "Hera Sauna Pattaya",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Thepprasit 5 (Nong Prue, Bang Lamung)",
+    "areaTh": "เทพประสิทธิ์ 5 (หนองปรือ บางละมุง)",
+    "lat": 12.9236,
+    "lng": 100.8825,
+    "url": "https://www.hera-sauna.com/",
+    "source": "https://www.hera-sauna.com/"
+   }
+  ],
+  "Khon Kaen": [],
+  "Buriram": [],
+  "Nakhon Ratchasima": [],
+  "Songkhla": [],
+  "Krabi": [],
+  "Rayong": [],
+  "Chiang Rai": [],
+  "Prachuap Khiri Khan": [
+   {
+    "name": "The Cottage Retreat sauna and ice cold bath Huahin",
+    "nameTh": null,
+    "type": [
+     "ice_bath",
+     "sauna",
+     "contrast"
+    ],
+    "area": "Hua Hin",
+    "areaTh": "หัวหิน",
+    "lat": 12.62375,
+    "lng": 99.94268,
+    "url": "http://www.cottageretreathuahin.com/",
+    "source": "http://www.cottageretreathuahin.com/"
+   }
+  ],
+  "Kanchanaburi": [],
+  "Ratchaburi": [],
+  "Chanthaburi": [],
+  "Trat": [],
+  "Saraburi": [],
+  "Nan": [],
+  "Nakhon Phanom": [],
+  "Nong Khai": [],
+  "Yala": []
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Krabi",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1127706919",
+   "cat": "gym",
+   "name": "Devarna Fitness",
+   "nameEn": "Devarna Fitness",
+   "lat": 8.052774,
+   "lng": 98.757129
+  },
+  {
+   "osm": "node/11419252169",
+   "cat": "gym",
+   "name": "Knockout Muaythai Boxing Gym",
+   "nameEn": "Knockout Muaythai Boxing Gym",
+   "lat": 8.038917,
+   "lng": 98.83327,
+   "sport": "Muaythai"
+  },
+  {
+   "osm": "node/6295587677",
+   "cat": "gym",
+   "name": "Limitless Club",
+   "nameEn": "Limitless Club",
+   "lat": 7.550434,
+   "lng": 99.044756,
+   "hours": "Mo-Su 07:00-22:00"
+  },
+  {
+   "osm": "node/7798574186",
+   "cat": "gym",
+   "name": "Muay Thai",
+   "nameEn": "Muay Thai",
+   "lat": 7.544668,
+   "lng": 99.046635
+  },
+  {
+   "osm": "node/4621500589",
+   "cat": "gym",
+   "name": "Super Fit",
+   "nameEn": "Super Fit",
+   "lat": 8.068822,
+   "lng": 98.913513
+  },
+  {
+   "osm": "node/4325313289",
+   "cat": "gym",
+   "name": "Tapear Gym",
+   "nameEn": "Tapear Gym",
+   "lat": 7.741226,
+   "lng": 98.777468
+  },
+  {
+   "osm": "node/6357734626",
+   "cat": "gym",
+   "name": "WM Fitness",
+   "nameEn": "WM Fitness",
+   "lat": 7.617606,
+   "lng": 99.032684,
+   "web": "https://lantagym.com/wmfitness.html",
+   "hours": "08:00-22:00",
+   "sport": "muay_thai"
+  },
+  {
+   "osm": "relation/19799568",
+   "cat": "gym",
+   "name": "สนามกีฬากลางกระบี่",
+   "nameEn": "Krabi Stadium",
+   "lat": 8.041301,
+   "lng": 98.851024,
+   "sport": "soccer;tennis;basketball;athletics;running;fitness;swimming;volleyball;table_tennis;skateboard;futsal;multi"
+  },
+  {
+   "osm": "node/4407198391",
+   "cat": "park",
+   "name": "Khaopra-Bangkhram Wildlife Sanctuary",
+   "nameEn": "Khaopra-Bangkhram Wildlife Sanctuary",
+   "lat": 7.921222,
+   "lng": 99.251334,
+   "area": 0
+  },
+  {
+   "osm": "way/658469750",
+   "cat": "park",
+   "name": "Pra Ae Public Health Park",
+   "nameEn": "Pra Ae Public Health Park",
+   "lat": 7.603098,
+   "lng": 99.034885,
+   "area": 63447
+  },
+  {
+   "osm": "way/278488815",
+   "cat": "park",
+   "name": "สวน ก.ไก่",
+   "nameEn": "Alphabet Park",
+   "lat": 8.054585,
+   "lng": 98.919195,
+   "area": 8850
+  },
+  {
+   "osm": "way/278488817",
+   "cat": "park",
+   "name": "สวนจ้าฟ้า",
+   "nameEn": "Chaofa Park",
+   "lat": 8.061567,
+   "lng": 98.919643,
+   "area": 47557
+  },
+  {
+   "osm": "node/6416929266",
+   "cat": "park",
+   "name": "สวนปาล์ม",
+   "nameEn": "สวนปาล์ม",
+   "lat": 8.04069,
+   "lng": 98.928846,
+   "area": 0
+  },
+  {
+   "osm": "node/2784775811",
+   "cat": "park",
+   "name": "สวนรุกขชาติเฉลิมพระเกียรติ",
+   "nameEn": "Khlongton plantation",
+   "lat": 8.017706,
+   "lng": 99.114871,
+   "area": 0
+  },
+  {
+   "osm": "way/787341843",
+   "cat": "park",
+   "name": "สวนสาธารณะตำบลคลองพน",
+   "nameEn": "สวนสาธารณะตำบลคลองพน",
+   "lat": 7.807812,
+   "lng": 99.195117,
+   "area": 36802
+  },
+  {
+   "osm": "way/278488824",
+   "cat": "park",
+   "name": "สวนสาธารณะธารา",
+   "nameEn": "Thara Park",
+   "lat": 8.051574,
+   "lng": 98.918212,
+   "area": 145088
+  },
+  {
+   "osm": "way/1226922461",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติอ่าวนาง",
+   "nameEn": "Ao Nang Chaloem Phrakiat Public Park",
+   "lat": 8.053873,
+   "lng": 98.800883,
+   "area": 218702
+  },
+  {
+   "osm": "node/4826387921",
+   "cat": "park",
+   "name": "เส้นทางศึกษาธรรมชาติ ป่าชุมชน ทุ่งหยีเพ็ง",
+   "nameEn": "Tung Yi Peng Natural Study & Eco Tourism Centre",
+   "lat": 7.595246,
+   "lng": 99.071443,
+   "area": 0
+  }
+ ]
+}

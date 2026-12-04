@@ -1,0 +1,2932 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Bangkok",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/11152911608",
+   "cat": "gym",
+   "name": "Absolute Studio",
+   "nameEn": "Absolute Studio",
+   "lat": 13.710269,
+   "lng": 100.542582,
+   "sport": "fitness;yoga;pilates"
+  },
+  {
+   "osm": "node/3836982938",
+   "cat": "gym",
+   "name": "Absolute Studio | Gaysorn Amarin",
+   "nameEn": "Absolute Studio | Gaysorn Amarin",
+   "lat": 13.743384,
+   "lng": 100.541491,
+   "sport": "fitness;yoga;pilates"
+  },
+  {
+   "osm": "node/14065967432",
+   "cat": "gym",
+   "name": "Any1",
+   "nameEn": "Any1",
+   "lat": 13.69333,
+   "lng": 100.422901
+  },
+  {
+   "osm": "node/3923480026",
+   "cat": "gym",
+   "name": "Anytime Fitness",
+   "nameEn": "Anytime Fitness",
+   "lat": 13.735693,
+   "lng": 100.56157,
+   "web": "https://www.anytimefitness.co.th/gyms/th-0014/khlong-toei-bangkok/"
+  },
+  {
+   "osm": "node/6145393675",
+   "cat": "gym",
+   "name": "Anytime fitness",
+   "nameEn": "Anytime fitness",
+   "lat": 13.734365,
+   "lng": 100.545534
+  },
+  {
+   "osm": "node/10684441834",
+   "cat": "gym",
+   "name": "Atha Lifestyle",
+   "nameEn": "Atha Lifestyle",
+   "lat": 13.724417,
+   "lng": 100.577335,
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1388736283",
+   "cat": "gym",
+   "name": "B.B. Garden",
+   "nameEn": "B.B. Garden",
+   "lat": 13.76427,
+   "lng": 100.562822
+  },
+  {
+   "osm": "node/5551786563",
+   "cat": "gym",
+   "name": "Bangkok Fight Lab",
+   "nameEn": "Bangkok Fight Lab",
+   "lat": 13.705109,
+   "lng": 100.597497
+  },
+  {
+   "osm": "node/11323335078",
+   "cat": "gym",
+   "name": "Celebrity Fitness",
+   "nameEn": "Celebrity Fitness",
+   "lat": 13.733689,
+   "lng": 100.528122,
+   "hours": "24/7",
+   "brand": "Celebrity Fitness"
+  },
+  {
+   "osm": "node/10291367404",
+   "cat": "gym",
+   "name": "Chetawan",
+   "nameEn": "Chetawan",
+   "lat": 13.820299,
+   "lng": 100.669516
+  },
+  {
+   "osm": "way/565659975",
+   "cat": "gym",
+   "name": "Climb Central Bangkok",
+   "nameEn": "Climb Central Bangkok",
+   "lat": 13.686231,
+   "lng": 100.420776,
+   "web": "https://climbcentral.co.th/",
+   "hours": "Mo-Fr 12:00-22:00; Sa-Su 10:00-21:00",
+   "sport": "climbing"
+  },
+  {
+   "osm": "node/12176456294",
+   "cat": "gym",
+   "name": "CrossFit Naga",
+   "nameEn": "CrossFit Naga",
+   "lat": 13.735946,
+   "lng": 100.578404,
+   "web": "https://naga.pushpress.com/landing/calendar",
+   "hours": "Mo-Fr 06:30-21:00; Sa-Su 08:30-15:00",
+   "sport": "crossfit;weightlifting"
+  },
+  {
+   "osm": "node/14330512828",
+   "cat": "gym",
+   "name": "DRIP Pilates and Wellness club - SILOM",
+   "nameEn": "DRIP Pilates and Wellness club - SILOM",
+   "lat": 13.727664,
+   "lng": 100.532528,
+   "hours": "08.00-20.00",
+   "sport": "pilates"
+  },
+  {
+   "osm": "node/10012590169",
+   "cat": "gym",
+   "name": "Danny's Gym",
+   "nameEn": "Danny's Gym",
+   "lat": 13.691789,
+   "lng": 100.639889,
+   "web": "https://www.facebook.com/dannysgymbkk",
+   "hours": "Mo-Fr 06:00-24:00; Sa,Su 10:00-22:00"
+  },
+  {
+   "osm": "node/4460800311",
+   "cat": "gym",
+   "name": "Dirty B Fitness",
+   "nameEn": "Dirty B Fitness",
+   "lat": 13.736626,
+   "lng": 100.561973
+  },
+  {
+   "osm": "node/11255369876",
+   "cat": "gym",
+   "name": "F45 Training",
+   "nameEn": "F45 Training",
+   "lat": 13.723913,
+   "lng": 100.528727,
+   "brand": "F45 Training"
+  },
+  {
+   "osm": "node/10770302392",
+   "cat": "gym",
+   "name": "Famous Fitness",
+   "nameEn": "Famous Fitness",
+   "lat": 13.705088,
+   "lng": 100.490767
+  },
+  {
+   "osm": "node/3860265982",
+   "cat": "gym",
+   "name": "Fitness First",
+   "nameEn": "Fitness First",
+   "lat": 13.737576,
+   "lng": 100.560489,
+   "hours": "Mo-Fr 06:00-22:00; Sa,Su 08:00-21:00",
+   "brand": "Fitness First",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/5213639422",
+   "cat": "gym",
+   "name": "Fitness First Platinum",
+   "nameEn": "Fitness First Platinum",
+   "lat": 13.725397,
+   "lng": 100.544415,
+   "hours": "Mo-Su 06:00-22:00",
+   "brand": "Fitness First"
+  },
+  {
+   "osm": "way/413132462",
+   "cat": "gym",
+   "name": "Fitness24Seven",
+   "nameEn": "Fitness24Seven",
+   "lat": 13.755857,
+   "lng": 100.571374,
+   "brand": "Fitness 24 Seven"
+  },
+  {
+   "osm": "node/12842608849",
+   "cat": "gym",
+   "name": "Flex Your Abilities",
+   "nameEn": "Flex Your Abilities",
+   "lat": 13.729072,
+   "lng": 100.564047,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/544289464",
+   "cat": "gym",
+   "name": "GETFiT Fitness",
+   "nameEn": "GETFiT Fitness",
+   "lat": 13.805264,
+   "lng": 100.596097,
+   "sport": "weightlifting;swimming"
+  },
+  {
+   "osm": "node/5999761740",
+   "cat": "gym",
+   "name": "Gymboree",
+   "nameEn": "Gymboree",
+   "lat": 13.701801,
+   "lng": 100.536993
+  },
+  {
+   "osm": "way/724020482",
+   "cat": "gym",
+   "name": "Heart Rate Fitness",
+   "nameEn": "Heart Rate Fitness",
+   "lat": 13.627857,
+   "lng": 100.505266,
+   "hours": "Mo-Su 07:00-23:00"
+  },
+  {
+   "osm": "node/13062855249",
+   "cat": "gym",
+   "name": "Inspire Fitness BKK",
+   "nameEn": "Inspire Fitness BKK",
+   "lat": 13.786144,
+   "lng": 100.396431,
+   "hours": "Mo-Fr 07:00-22:00; Sa,Su 08:00-21:00"
+  },
+  {
+   "osm": "node/12114145015",
+   "cat": "gym",
+   "name": "Iron Hive",
+   "nameEn": "Iron Hive",
+   "lat": 13.716278,
+   "lng": 100.58797,
+   "hours": "Mo-Fr 06:00-22:00; Sa-Sun 08:00-18:00",
+   "sport": "weightlifting;powerlifting;hyrox"
+  },
+  {
+   "osm": "node/9729668018",
+   "cat": "gym",
+   "name": "Jetts",
+   "nameEn": "Jetts",
+   "lat": 13.741666,
+   "lng": 100.511408
+  },
+  {
+   "osm": "node/6249253785",
+   "cat": "gym",
+   "name": "Jetts Fitness",
+   "nameEn": "Jetts Fitness",
+   "lat": 13.72447,
+   "lng": 100.529369,
+   "hours": "24/7",
+   "brand": "Jetts Fitness"
+  },
+  {
+   "osm": "node/4563386392",
+   "cat": "gym",
+   "name": "Jitti Gym (Muay Thai)",
+   "nameEn": "Jitti Gym (Muay Thai)",
+   "lat": 13.798846,
+   "lng": 100.573909
+  },
+  {
+   "osm": "node/13926398471",
+   "cat": "gym",
+   "name": "Live Fitness",
+   "nameEn": "Live Fitness",
+   "lat": 13.744209,
+   "lng": 100.514501
+  },
+  {
+   "osm": "node/5261602965",
+   "cat": "gym",
+   "name": "MUSCLE BEAT GYM",
+   "nameEn": "MUSCLE BEAT GYM",
+   "lat": 13.797488,
+   "lng": 100.595071,
+   "sport": "weightlifting"
+  },
+  {
+   "osm": "way/1352044856",
+   "cat": "gym",
+   "name": "Marrok",
+   "nameEn": "Marrok",
+   "lat": 13.679162,
+   "lng": 100.547672
+  },
+  {
+   "osm": "node/12181429828",
+   "cat": "gym",
+   "name": "Moony Gym",
+   "nameEn": "Moony Gym",
+   "lat": 13.775158,
+   "lng": 100.525222,
+   "hours": "Mo-Su 07:00-22:00"
+  },
+  {
+   "osm": "way/921158424",
+   "cat": "gym",
+   "name": "NOWs Fitness",
+   "nameEn": "NOWs Fitness",
+   "lat": 13.751793,
+   "lng": 100.795625
+  },
+  {
+   "osm": "node/4349285791",
+   "cat": "gym",
+   "name": "New moves",
+   "nameEn": "New moves",
+   "lat": 13.744085,
+   "lng": 100.541982
+  },
+  {
+   "osm": "node/4725964311",
+   "cat": "gym",
+   "name": "Nirvana Beyond Fitness",
+   "nameEn": "Nirvana Beyond Fitness",
+   "lat": 13.744913,
+   "lng": 100.617542
+  },
+  {
+   "osm": "node/13236796508",
+   "cat": "gym",
+   "name": "One Yoga Bangkok",
+   "nameEn": "One Yoga Bangkok",
+   "lat": 13.729194,
+   "lng": 100.57119,
+   "web": "https://oneyogabangkok.com/",
+   "hours": "24/7",
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1220064121",
+   "cat": "gym",
+   "name": "Origin Pilates",
+   "nameEn": "Origin Pilates",
+   "lat": 13.734536,
+   "lng": 100.539299,
+   "web": "https://originpilates.co.th",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/3836982952",
+   "cat": "gym",
+   "name": "P60 Urban Bootcamp",
+   "nameEn": "P60 Urban Bootcamp",
+   "lat": 13.743325,
+   "lng": 100.544001,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/11071636506",
+   "cat": "gym",
+   "name": "Peachlates",
+   "nameEn": "Peachlates",
+   "lat": 13.736731,
+   "lng": 100.522882,
+   "hours": "Mo-Su 07:00-21:00",
+   "sport": "pilates"
+  },
+  {
+   "osm": "node/4178906812",
+   "cat": "gym",
+   "name": "Pilates Station Bangkok",
+   "nameEn": "Pilates Station Bangkok",
+   "lat": 13.735604,
+   "lng": 100.562829,
+   "web": "https://www.pilatesstation.co.th/"
+  },
+  {
+   "osm": "node/10978718405",
+   "cat": "gym",
+   "name": "RJ Badminton Court",
+   "nameEn": "RJ Badminton Court",
+   "lat": 13.696911,
+   "lng": 100.529601
+  },
+  {
+   "osm": "node/11363584689",
+   "cat": "gym",
+   "name": "RSM Rajadamnern Singha Muay Thai Academy",
+   "nameEn": "RSM Rajadamnern Singha Muay Thai Academy",
+   "lat": 13.735647,
+   "lng": 100.562757,
+   "web": "https://www.facebook.com/RsmAcademy/",
+   "sport": "muay_thai;kickboxing"
+  },
+  {
+   "osm": "node/10294396481",
+   "cat": "gym",
+   "name": "Rinn Muaythai",
+   "nameEn": "Rinn Muaythai",
+   "lat": 13.816802,
+   "lng": 100.653307
+  },
+  {
+   "osm": "node/13920230452",
+   "cat": "gym",
+   "name": "Rocky Gym",
+   "nameEn": "Rocky Gym",
+   "lat": 13.749494,
+   "lng": 100.531473
+  },
+  {
+   "osm": "node/4782931322",
+   "cat": "gym",
+   "name": "Roynott Fitness Station",
+   "nameEn": "Roynott Fitness Station",
+   "lat": 13.757512,
+   "lng": 100.63483
+  },
+  {
+   "osm": "node/11655462269",
+   "cat": "gym",
+   "name": "Sandee Yoga",
+   "nameEn": "Sandee Yoga",
+   "lat": 13.764629,
+   "lng": 100.565673,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/6095706786",
+   "cat": "gym",
+   "name": "Sangmorakat Muaythai Academy",
+   "nameEn": "Sangmorakat Muay",
+   "lat": 13.75563,
+   "lng": 100.510063
+  },
+  {
+   "osm": "way/1532918710",
+   "cat": "gym",
+   "name": "Seththasiri Clubhouse",
+   "nameEn": "Seththasiri Clubhouse",
+   "lat": 13.919662,
+   "lng": 100.590279,
+   "sport": "swimming;fitness"
+  },
+  {
+   "osm": "node/13165000662",
+   "cat": "gym",
+   "name": "Spa by JW",
+   "nameEn": "Spa by JW",
+   "lat": 13.742214,
+   "lng": 100.552013,
+   "web": "https://www.marriott.com/en-us/hotels/bkkdt-jw-marriott-hotel-bangkok/overview/"
+  },
+  {
+   "osm": "way/733460316",
+   "cat": "gym",
+   "name": "Sports and Spa by Tararom",
+   "nameEn": "Sports and Spa by Tararom",
+   "lat": 13.805059,
+   "lng": 100.726574,
+   "web": "https://www.ssthailand.com/",
+   "hours": "Mo-Su 06:00-24:00"
+  },
+  {
+   "osm": "way/733462900",
+   "cat": "gym",
+   "name": "Sports and Spa by Tararom (Badminton Court)",
+   "nameEn": "Sports and Spa by Tararom (Badminton Court)",
+   "lat": 13.804407,
+   "lng": 100.72659,
+   "hours": "Mo-Su 06:00-24:00",
+   "sport": "badminton"
+  },
+  {
+   "osm": "way/641064123",
+   "cat": "gym",
+   "name": "TOT Gym.",
+   "nameEn": "TOT Gym.",
+   "lat": 13.884188,
+   "lng": 100.574646
+  },
+  {
+   "osm": "node/9918315437",
+   "cat": "gym",
+   "name": "The Little Gym",
+   "nameEn": "The Little Gym",
+   "lat": 13.726121,
+   "lng": 100.580153
+  },
+  {
+   "osm": "way/1037864046",
+   "cat": "gym",
+   "name": "Thonglor Crossfit",
+   "nameEn": "Thonglor Crossfit",
+   "lat": 13.730492,
+   "lng": 100.577308,
+   "hours": "Mo-Fri 06:00-21:00; Sa-Su 08:00-18:00",
+   "sport": "crossfit;wheightlifting"
+  },
+  {
+   "osm": "way/1364065309",
+   "cat": "gym",
+   "name": "UTCC Fitness Center",
+   "nameEn": "UTCC Fitness Center",
+   "lat": 13.778237,
+   "lng": 100.560033
+  },
+  {
+   "osm": "node/11414406910",
+   "cat": "gym",
+   "name": "Urban Fit",
+   "nameEn": "Urban Fit",
+   "lat": 13.725412,
+   "lng": 100.538765
+  },
+  {
+   "osm": "node/13957906221",
+   "cat": "gym",
+   "name": "Virgin Active",
+   "nameEn": "Virgin Active",
+   "lat": 13.746861,
+   "lng": 100.531626,
+   "web": "https://www.virginactive.co.th/locations/siam-discovery",
+   "brand": "Virgin Active",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/11009651985",
+   "cat": "gym",
+   "name": "WellFit Bon Marché",
+   "nameEn": "WellFit Bon Marché",
+   "lat": 13.838456,
+   "lng": 100.550881,
+   "hours": "Mo-Su 07:00-22:00",
+   "sport": "fitness;climbing;yoga"
+  },
+  {
+   "osm": "node/11147906783",
+   "cat": "gym",
+   "name": "YRC Yoga",
+   "nameEn": "YRC Yoga",
+   "lat": 13.73143,
+   "lng": 100.528192,
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1408375237",
+   "cat": "gym",
+   "name": "Yak Fitness",
+   "nameEn": "Yak Fitness",
+   "lat": 13.655499,
+   "lng": 100.648485
+  },
+  {
+   "osm": "node/14157155641",
+   "cat": "gym",
+   "name": "Yellow Gym หนองแขม",
+   "nameEn": "Yellow Gym หนองแขม",
+   "lat": 13.67708,
+   "lng": 100.345439,
+   "hours": "เปิด 24 hrs"
+  },
+  {
+   "osm": "node/10783470733",
+   "cat": "gym",
+   "name": "Yoga o'clock",
+   "nameEn": "Yoga o'clock",
+   "lat": 13.786675,
+   "lng": 100.570494,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/13016546680",
+   "cat": "gym",
+   "name": "ค่ายมวยลูกคลองตัน",
+   "nameEn": "LKT Muay Thai Gym",
+   "lat": 13.746058,
+   "lng": 100.599982,
+   "hours": "Mo-Sa 16:00-21:00",
+   "sport": "kickboxing"
+  },
+  {
+   "osm": "node/13164517501",
+   "cat": "gym",
+   "name": "ค่ายมวยไชยาบ้านช่างไทย สาขาพัฒนาการ๔๙",
+   "nameEn": "Muay Thai Chaiya : Baanchangthai Camp : Pattanakan 49 branch",
+   "lat": 13.736074,
+   "lng": 100.640357,
+   "web": "https://muaythaichaiya49.com/",
+   "sport": "kickboxing;muay_thai"
+  },
+  {
+   "osm": "way/1200583036",
+   "cat": "gym",
+   "name": "ดีเอ็นเอ ฟิตเนส คลับ",
+   "nameEn": "DNA FITNESS CLUB",
+   "lat": 13.694351,
+   "lng": 100.671932
+  },
+  {
+   "osm": "way/1292444784",
+   "cat": "gym",
+   "name": "ฟิตเนส24เซเว่น",
+   "nameEn": "Fitness24Seven",
+   "lat": 13.742055,
+   "lng": 100.552417
+  },
+  {
+   "osm": "way/1230259736",
+   "cat": "gym",
+   "name": "ฟิตเนสกลางแจ้ง",
+   "nameEn": "Outdoor Gym",
+   "lat": 13.749602,
+   "lng": 100.502436,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/706364322",
+   "cat": "gym",
+   "name": "ภัทราสปอร์ตคลับ",
+   "nameEn": "Phatthra Sport Club",
+   "lat": 13.698284,
+   "lng": 100.508606,
+   "web": "https://www.facebook.com/pattrasportsclub/"
+  },
+  {
+   "osm": "way/1341004620",
+   "cat": "gym",
+   "name": "ศูนย์กีฬาเฉลิมพระเกียรติ 84 พรรษา (บางบอน)",
+   "nameEn": "Chaloem Phrakiat 84th Anniversary Sports Center",
+   "lat": 13.644531,
+   "lng": 100.396757,
+   "sport": "soccer;basketball;swimming;running;athletics;fitness;multi;volleyball;futsal;yoga;table_tennis"
+  },
+  {
+   "osm": "way/361053372",
+   "cat": "gym",
+   "name": "อาคาร วช. 9 (โรงยิมจิตต์มิตรภาพ)",
+   "nameEn": "NRCT Building 9 (Sport Center)",
+   "lat": 13.845896,
+   "lng": 100.577499,
+   "sport": "badminton;fitness;table_tennis;Val"
+  },
+  {
+   "osm": "node/12618563653",
+   "cat": "gym",
+   "name": "โรงเรียนสุนีย์โยคะ",
+   "nameEn": "Sunee Yoga",
+   "lat": 13.775535,
+   "lng": 100.559305,
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1268299068",
+   "cat": "park",
+   "name": "39 Vadhana Pocket Park",
+   "nameEn": "39 Vadhana Pocket Park",
+   "lat": 13.74576,
+   "lng": 100.573118,
+   "area": 412
+  },
+  {
+   "osm": "node/5614482723",
+   "cat": "park",
+   "name": "Angoon's Garden",
+   "nameEn": "Angoon's Garden",
+   "lat": 13.7273,
+   "lng": 100.580341,
+   "area": 0
+  },
+  {
+   "osm": "way/555898386",
+   "cat": "park",
+   "name": "Anniversary Park at PNRU",
+   "nameEn": "Anniversary Park at PNRU",
+   "lat": 13.875045,
+   "lng": 100.590178,
+   "area": 12053
+  },
+  {
+   "osm": "way/733667798",
+   "cat": "park",
+   "name": "Bureerom Park 1",
+   "nameEn": "Bureerom Park 1",
+   "lat": 13.861437,
+   "lng": 100.68695,
+   "area": 8453,
+   "hours": "08:00-22:00"
+  },
+  {
+   "osm": "way/733668090",
+   "cat": "park",
+   "name": "Bureerom Park 2",
+   "nameEn": "Bureerom Park 2",
+   "lat": 13.86355,
+   "lng": 100.685063,
+   "area": 5784
+  },
+  {
+   "osm": "way/553313313",
+   "cat": "park",
+   "name": "Child Park",
+   "nameEn": "Child Park",
+   "lat": 13.937773,
+   "lng": 100.614148,
+   "area": 2126
+  },
+  {
+   "osm": "way/556475369",
+   "cat": "park",
+   "name": "DPU 3 Park",
+   "nameEn": "DPU 3 Park",
+   "lat": 13.871959,
+   "lng": 100.551672,
+   "area": 786
+  },
+  {
+   "osm": "way/605351819",
+   "cat": "park",
+   "name": "DPU Building 12 Park",
+   "nameEn": "DPU Building 12 Park",
+   "lat": 13.871095,
+   "lng": 100.552207,
+   "area": 1114
+  },
+  {
+   "osm": "way/555773901",
+   "cat": "park",
+   "name": "DPU Building 9 Park",
+   "nameEn": "DPU Building 9 Park",
+   "lat": 13.870606,
+   "lng": 100.552676,
+   "area": 6664
+  },
+  {
+   "osm": "relation/17896430",
+   "cat": "park",
+   "name": "DPU Park",
+   "nameEn": "DPU Park",
+   "lat": 13.870268,
+   "lng": 100.550375,
+   "area": 36414
+  },
+  {
+   "osm": "way/1194057184",
+   "cat": "park",
+   "name": "Elio ground park",
+   "nameEn": "Elio ground park",
+   "lat": 13.715438,
+   "lng": 100.46467,
+   "area": 1371
+  },
+  {
+   "osm": "way/824055204",
+   "cat": "park",
+   "name": "L Park",
+   "nameEn": "L Park",
+   "lat": 13.851477,
+   "lng": 100.693471,
+   "area": 868
+  },
+  {
+   "osm": "way/545388828",
+   "cat": "park",
+   "name": "LED Park",
+   "nameEn": "LED Park",
+   "lat": 13.778673,
+   "lng": 100.464773,
+   "area": 1225
+  },
+  {
+   "osm": "way/556023132",
+   "cat": "park",
+   "name": "LK2 PARK",
+   "nameEn": "LK2 PARK",
+   "lat": 13.861791,
+   "lng": 100.714975,
+   "area": 7252
+  },
+  {
+   "osm": "way/420044998",
+   "cat": "park",
+   "name": "Learning Garden",
+   "nameEn": "Learning Garden",
+   "lat": 13.650805,
+   "lng": 100.494877,
+   "area": 5730
+  },
+  {
+   "osm": "node/10776013381",
+   "cat": "park",
+   "name": "Lumpini Place",
+   "nameEn": "Lumpini Place",
+   "lat": 13.784886,
+   "lng": 100.460797,
+   "area": 0
+  },
+  {
+   "osm": "way/733913318",
+   "cat": "park",
+   "name": "Manorom 4",
+   "nameEn": "Manorom 4",
+   "lat": 13.863891,
+   "lng": 100.710207,
+   "area": 28816
+  },
+  {
+   "osm": "way/824056474",
+   "cat": "park",
+   "name": "Mini PARK MPC",
+   "nameEn": "Mini PARK MPC",
+   "lat": 13.876107,
+   "lng": 100.720847,
+   "area": 7503
+  },
+  {
+   "osm": "way/566923734",
+   "cat": "park",
+   "name": "Muang Thong Park",
+   "nameEn": "Muang Thong Park",
+   "lat": 13.730915,
+   "lng": 100.658588,
+   "area": 4029
+  },
+  {
+   "osm": "way/556003535",
+   "cat": "park",
+   "name": "Neoroscience's Park",
+   "nameEn": "Neoroscience's Park",
+   "lat": 13.769565,
+   "lng": 100.52742,
+   "area": 4461
+  },
+  {
+   "osm": "way/1157718336",
+   "cat": "park",
+   "name": "O2 Park",
+   "nameEn": "O2 Park",
+   "lat": 13.935627,
+   "lng": 100.588921,
+   "area": 4838
+  },
+  {
+   "osm": "way/555913269",
+   "cat": "park",
+   "name": "Orchid Park",
+   "nameEn": "Orchid Park",
+   "lat": 13.671141,
+   "lng": 100.504046,
+   "area": 26465
+  },
+  {
+   "osm": "way/824056159",
+   "cat": "park",
+   "name": "Pacha Park",
+   "nameEn": "Pacha Park",
+   "lat": 13.87118,
+   "lng": 100.720559,
+   "area": 9434
+  },
+  {
+   "osm": "way/556158016",
+   "cat": "park",
+   "name": "Park",
+   "nameEn": "Park",
+   "lat": 13.918722,
+   "lng": 100.637261,
+   "area": 842
+  },
+  {
+   "osm": "way/159378469",
+   "cat": "park",
+   "name": "Park @ Siam",
+   "nameEn": "Park @ Siam",
+   "lat": 13.74351,
+   "lng": 100.532377,
+   "area": 9943
+  },
+  {
+   "osm": "way/1271366547",
+   "cat": "park",
+   "name": "Park Nantawan krungtep kreetha",
+   "nameEn": "Park Nantawan krungtep kreetha",
+   "lat": 13.758205,
+   "lng": 100.691306,
+   "area": 12415
+  },
+  {
+   "osm": "node/9751175387",
+   "cat": "park",
+   "name": "Phuti Anun Park",
+   "nameEn": "Phuti Anun Park",
+   "lat": 13.663784,
+   "lng": 100.609925,
+   "area": 0
+  },
+  {
+   "osm": "way/556903940",
+   "cat": "park",
+   "name": "Plaza Lagoon",
+   "nameEn": "Plaza Lagoon",
+   "lat": 13.819293,
+   "lng": 100.593139,
+   "area": 9036
+  },
+  {
+   "osm": "node/14078411401",
+   "cat": "park",
+   "name": "Ploen Chit park",
+   "nameEn": "Ploen Chit park",
+   "lat": 13.732786,
+   "lng": 100.552145,
+   "area": 0
+  },
+  {
+   "osm": "node/5382326737",
+   "cat": "park",
+   "name": "Prachanukun Health Garden สวนสุขภาพ ประชานุกูล",
+   "nameEn": "Prachanukun Health Garden สวนสุขภาพ ประชานุกูล",
+   "lat": 13.830157,
+   "lng": 100.538337,
+   "area": 0
+  },
+  {
+   "osm": "way/556004748",
+   "cat": "park",
+   "name": "Prapassaro's Garden",
+   "nameEn": "Prapassaro's Garden",
+   "lat": 13.769016,
+   "lng": 100.526741,
+   "area": 2584
+  },
+  {
+   "osm": "way/558032110",
+   "cat": "park",
+   "name": "Rain Tree Park",
+   "nameEn": "Rain Tree Park",
+   "lat": 13.762157,
+   "lng": 100.592538,
+   "area": 1260
+  },
+  {
+   "osm": "way/554488562",
+   "cat": "park",
+   "name": "SCB park east",
+   "nameEn": "SCB park east",
+   "lat": 13.827811,
+   "lng": 100.565601,
+   "area": 13405
+  },
+  {
+   "osm": "way/554491612",
+   "cat": "park",
+   "name": "SCB park main",
+   "nameEn": "SCB park main",
+   "lat": 13.8278,
+   "lng": 100.564507,
+   "area": 3814
+  },
+  {
+   "osm": "way/554488566",
+   "cat": "park",
+   "name": "SCB park west",
+   "nameEn": "SCB park west",
+   "lat": 13.828567,
+   "lng": 100.564063,
+   "area": 6246
+  },
+  {
+   "osm": "node/9151148635",
+   "cat": "park",
+   "name": "SURF BONES",
+   "nameEn": "SURF BONES",
+   "lat": 13.718993,
+   "lng": 100.807998,
+   "area": 0
+  },
+  {
+   "osm": "way/556023131",
+   "cat": "park",
+   "name": "Safari World Mini Park",
+   "nameEn": "Safari World Mini Park",
+   "lat": 13.865392,
+   "lng": 100.706316,
+   "area": 26338
+  },
+  {
+   "osm": "way/1111751465",
+   "cat": "park",
+   "name": "Setthasiri Pattanakarn Park",
+   "nameEn": "Setthasiri Pattanakarn Park",
+   "lat": 13.71306,
+   "lng": 100.674101,
+   "area": 9719
+  },
+  {
+   "osm": "way/585587376",
+   "cat": "park",
+   "name": "Thaninthorn Park",
+   "nameEn": "Thaninthorn Park",
+   "lat": 13.938829,
+   "lng": 100.612403,
+   "area": 1456
+  },
+  {
+   "osm": "way/461373032",
+   "cat": "park",
+   "name": "The Complete Naratiwas Green Area",
+   "nameEn": "The Complete Naratiwas Green Area",
+   "lat": 13.703512,
+   "lng": 100.54016,
+   "area": 2028
+  },
+  {
+   "osm": "way/555778074",
+   "cat": "park",
+   "name": "The Three Birds Park",
+   "nameEn": "The Three Birds Park",
+   "lat": 13.870861,
+   "lng": 100.556022,
+   "area": 679
+  },
+  {
+   "osm": "way/199925834",
+   "cat": "park",
+   "name": "Town Square Park",
+   "nameEn": "Town Square Park",
+   "lat": 13.70417,
+   "lng": 100.502627,
+   "area": 2348
+  },
+  {
+   "osm": "way/32095973",
+   "cat": "park",
+   "name": "Water Bank รัชวิภา",
+   "nameEn": "Water Bank รัชวิภา",
+   "lat": 13.831026,
+   "lng": 100.558472,
+   "area": 45062
+  },
+  {
+   "osm": "way/199925833",
+   "cat": "park",
+   "name": "factory square",
+   "nameEn": "factory square",
+   "lat": 13.704646,
+   "lng": 100.503125,
+   "area": 1276
+  },
+  {
+   "osm": "way/720078900",
+   "cat": "park",
+   "name": "pocket park",
+   "nameEn": "pocket park",
+   "lat": 13.849034,
+   "lng": 100.579319,
+   "area": 1712
+  },
+  {
+   "osm": "way/1535149753",
+   "cat": "park",
+   "name": "win",
+   "nameEn": "win",
+   "lat": 13.820537,
+   "lng": 100.817431,
+   "area": 139
+  },
+  {
+   "osm": "node/6089234858",
+   "cat": "park",
+   "name": "ตาต้าเอง",
+   "nameEn": "ตาต้าเอง",
+   "lat": 13.77175,
+   "lng": 100.65413,
+   "area": 0
+  },
+  {
+   "osm": "way/151734004",
+   "cat": "park",
+   "name": "ถนอมมิตรปาร์ค",
+   "nameEn": "ถนอมมิตรปาร์ค",
+   "lat": 13.855339,
+   "lng": 100.644632,
+   "area": 42494
+  },
+  {
+   "osm": "node/7899101785",
+   "cat": "park",
+   "name": "ทางเข้าประตูด้านหลังของ Rama IX Park",
+   "nameEn": "Entrance to the back gate of Rama IX Park",
+   "lat": 13.688147,
+   "lng": 100.658125,
+   "area": 0
+  },
+  {
+   "osm": "way/733670886",
+   "cat": "park",
+   "name": "ปัญญาวิลเลจ",
+   "nameEn": "ปัญญาวิลเลจ",
+   "lat": 13.831109,
+   "lng": 100.675431,
+   "area": 19131
+  },
+  {
+   "osm": "way/25714940",
+   "cat": "park",
+   "name": "พระปฐมบรมราชานุสรณ์เฉลิมพระเกียรติ",
+   "nameEn": "พระปฐมบรมราชานุสรณ์เฉลิมพระเกียรติ",
+   "lat": 13.741174,
+   "lng": 100.498211,
+   "area": 12612
+  },
+  {
+   "osm": "way/1111750241",
+   "cat": "park",
+   "name": "พัฒนาภิรมย์",
+   "nameEn": "พัฒนาภิรมย์",
+   "lat": 13.716487,
+   "lng": 100.661248,
+   "area": 83844
+  },
+  {
+   "osm": "way/766507129",
+   "cat": "park",
+   "name": "ลานกีฬาพัฒน์",
+   "nameEn": "ลานกีฬาพัฒน์",
+   "lat": 13.775614,
+   "lng": 100.651435,
+   "area": 85248,
+   "hours": "06:00-21:00"
+  },
+  {
+   "osm": "way/556168060",
+   "cat": "park",
+   "name": "ลานกีฬาเคหะทุ่งสองห้อง",
+   "nameEn": "ลานกีฬาเคหะทุ่งสองห้อง",
+   "lat": 13.89961,
+   "lng": 100.588609,
+   "area": 6089
+  },
+  {
+   "osm": "way/37871875",
+   "cat": "park",
+   "name": "ลานจักรพงษ์",
+   "nameEn": "Chakrabongse Yard",
+   "lat": 13.736674,
+   "lng": 100.531752,
+   "area": 7198
+  },
+  {
+   "osm": "way/516308736",
+   "cat": "park",
+   "name": "ลานพระจอม",
+   "nameEn": "ลานพระจอม",
+   "lat": 13.730351,
+   "lng": 100.778689,
+   "area": 55701
+  },
+  {
+   "osm": "way/560594892",
+   "cat": "park",
+   "name": "ลานพลับพลามหาเจษฎาบดินทร์",
+   "nameEn": "Maha Chetsadabodin Pavilion Court",
+   "lat": 13.75556,
+   "lng": 100.50471,
+   "area": 7319
+  },
+  {
+   "osm": "way/1561697993",
+   "cat": "park",
+   "name": "ลานเฉลิมพระเกียรติ",
+   "nameEn": "Chalerm Prakiat Park",
+   "lat": 13.819829,
+   "lng": 100.515046,
+   "area": 3770
+  },
+  {
+   "osm": "way/1415092929",
+   "cat": "park",
+   "name": "ลานเสาธง",
+   "nameEn": "ลานเสาธง",
+   "lat": 13.714159,
+   "lng": 100.565483,
+   "area": 5675
+  },
+  {
+   "osm": "relation/18778306",
+   "cat": "park",
+   "name": "วงเวียนใหญ่",
+   "nameEn": "Wongwian Yai",
+   "lat": 13.726312,
+   "lng": 100.4931,
+   "area": 19122
+  },
+  {
+   "osm": "way/1328095238",
+   "cat": "park",
+   "name": "วัน แบงค็อก พาร์ค",
+   "nameEn": "One Bangkok Park",
+   "lat": 13.727055,
+   "lng": 100.547285,
+   "area": 14368
+  },
+  {
+   "osm": "way/1236287963",
+   "cat": "park",
+   "name": "ศูนย์เรียนรู้ป่าชายเลนบางขุนเทียน",
+   "nameEn": "ศูนย์เรียนรู้ป่าชายเลนบางขุนเทียน",
+   "lat": 13.496387,
+   "lng": 100.42441,
+   "area": 213286
+  },
+  {
+   "osm": "way/556070591",
+   "cat": "park",
+   "name": "สนามกีฬาเคหะชุมชนทุ่งสองห้อง 4",
+   "nameEn": "สนามกีฬาเคหะชุมชนทุ่งสองห้อง 4",
+   "lat": 13.900571,
+   "lng": 100.589145,
+   "area": 7525
+  },
+  {
+   "osm": "way/23630232",
+   "cat": "park",
+   "name": "สนามหลวง",
+   "nameEn": "Sanam Luang",
+   "lat": 13.755162,
+   "lng": 100.493069,
+   "area": 177909
+  },
+  {
+   "osm": "way/369561959",
+   "cat": "park",
+   "name": "สระเต่าตึกเมืองไทย-ภัทร",
+   "nameEn": "SaTaoTuk Muaeng Thai-Phat Park",
+   "lat": 13.78611,
+   "lng": 100.57553,
+   "area": 10672
+  },
+  {
+   "osm": "way/1366616012",
+   "cat": "park",
+   "name": "สวน 15 นาที @ ดินแดง",
+   "nameEn": "สวน 15 นาที @ ดินแดง",
+   "lat": 13.788098,
+   "lng": 100.561598,
+   "area": 7258
+  },
+  {
+   "osm": "relation/18565461",
+   "cat": "park",
+   "name": "สวน 15 นาที ยานนาวา",
+   "nameEn": "สวน 15 นาที ยานนาวา",
+   "lat": 13.679162,
+   "lng": 100.546654,
+   "area": 4422
+  },
+  {
+   "osm": "way/1333677836",
+   "cat": "park",
+   "name": "สวน 15 นาทียูเทิร์นเดินใจ",
+   "nameEn": "สวน 15 นาทียูเทิร์นเดินใจ",
+   "lat": 13.75398,
+   "lng": 100.459672,
+   "area": 24466
+  },
+  {
+   "osm": "way/93061578",
+   "cat": "park",
+   "name": "สวน 60 พรรษา สมเด็จพระนางเจ้าฯ พระบรมราชินีนาถ",
+   "nameEn": "Her Majesty the Queen's 60th Birthday Park",
+   "lat": 13.763429,
+   "lng": 100.73233,
+   "area": 164417,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park20.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/1292552495",
+   "cat": "park",
+   "name": "สวน City Sense",
+   "nameEn": "สวน City Sense",
+   "lat": 13.629582,
+   "lng": 100.473069,
+   "area": 7482
+  },
+  {
+   "osm": "way/1223411940",
+   "cat": "park",
+   "name": "สวน Park Thonglor Tower",
+   "nameEn": "สวน Park Thonglor Tower",
+   "lat": 13.736417,
+   "lng": 100.58251,
+   "area": 1486,
+   "hours": "sunrise-sunset"
+  },
+  {
+   "osm": "way/755664765",
+   "cat": "park",
+   "name": "สวน QR-code",
+   "nameEn": "สวน QR-code",
+   "lat": 13.737582,
+   "lng": 100.528525,
+   "area": 274
+  },
+  {
+   "osm": "way/558032617",
+   "cat": "park",
+   "name": "สวน รฟม.",
+   "nameEn": "MRT Park",
+   "lat": 13.7635,
+   "lng": 100.593018,
+   "area": 15006
+  },
+  {
+   "osm": "way/720078901",
+   "cat": "park",
+   "name": "สวน สมว",
+   "nameEn": "สวน สมว",
+   "lat": 13.848332,
+   "lng": 100.577646,
+   "area": 472,
+   "hours": "Mo-Fr 08:00-17:00"
+  },
+  {
+   "osm": "way/44372568",
+   "cat": "park",
+   "name": "สวน ๕๐ พรรษา มหาจักรีสิรินธร",
+   "nameEn": "Maha Chakri Sirindhorn's 50th Birthday Park",
+   "lat": 13.676446,
+   "lng": 100.677724,
+   "area": 56043,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park18.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/1550119252",
+   "cat": "park",
+   "name": "สวนกรุงธนบุรี",
+   "nameEn": "สวนกรุงธนบุรี",
+   "lat": 13.752284,
+   "lng": 100.483301,
+   "area": 772
+  },
+  {
+   "osm": "way/1270657191",
+   "cat": "park",
+   "name": "สวนกัลปพฤกษ์",
+   "nameEn": "Kanlapaphruek Park",
+   "lat": 13.713709,
+   "lng": 100.461259,
+   "area": 152337
+  },
+  {
+   "osm": "way/556505248",
+   "cat": "park",
+   "name": "สวนการเคหะชุมชนทุ่งสองห้อง",
+   "nameEn": "Thung Song Hong Community Housing Park",
+   "lat": 13.901937,
+   "lng": 100.57968,
+   "area": 21380
+  },
+  {
+   "osm": "relation/8271107",
+   "cat": "park",
+   "name": "สวนกีฬารามอินทรา",
+   "nameEn": "Ram Indra Sports Park",
+   "lat": 13.878625,
+   "lng": 100.61952,
+   "area": 125042,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park09.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/23486417",
+   "cat": "park",
+   "name": "สวนจตุจักร",
+   "nameEn": "Chatuchak Park",
+   "lat": 13.808074,
+   "lng": 100.555494,
+   "area": 1130892,
+   "web": "https://greener.bangkok.go.th/en/park/suan-chatuchak/",
+   "hours": "Mo-Su 04:30-22:00"
+  },
+  {
+   "osm": "way/469680390",
+   "cat": "park",
+   "name": "สวนจตุรทัศวรรษ",
+   "nameEn": "สวนจตุรทัศวรรษ",
+   "lat": 13.818013,
+   "lng": 100.562292,
+   "area": 4284
+  },
+  {
+   "osm": "way/1182846804",
+   "cat": "park",
+   "name": "สวนจากภูผาสู่มหานที",
+   "nameEn": "Chak Phupha Su Maha Nathee Park",
+   "lat": 13.805775,
+   "lng": 100.552569,
+   "area": 112586
+  },
+  {
+   "osm": "way/1202537831",
+   "cat": "park",
+   "name": "สวนจามจุรี 10",
+   "nameEn": "Chamchuri 10 Garden",
+   "lat": 13.742376,
+   "lng": 100.528944,
+   "area": 20101
+  },
+  {
+   "osm": "way/758315724",
+   "cat": "park",
+   "name": "สวนชุมชนปัฐวิกรณ์ 1",
+   "nameEn": "สวนชุมชนปัฐวิกรณ์ 1",
+   "lat": 13.813581,
+   "lng": 100.665558,
+   "area": 22997
+  },
+  {
+   "osm": "way/1232563398",
+   "cat": "park",
+   "name": "สวนชุมชนโชฎึก",
+   "nameEn": "Choduk Community Park",
+   "lat": 13.733895,
+   "lng": 100.51563,
+   "area": 1987,
+   "web": "https://wepark.co/parks/choduk-community",
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/1319847528",
+   "cat": "park",
+   "name": "สวนดินแดง 3",
+   "nameEn": "Dindaeng 3 Park",
+   "lat": 13.758454,
+   "lng": 100.55306,
+   "area": 12854
+  },
+  {
+   "osm": "way/1225006725",
+   "cat": "park",
+   "name": "สวนตระการเกษม",
+   "nameEn": "สวนตระการเกษม",
+   "lat": 13.701927,
+   "lng": 100.541885,
+   "area": 15500
+  },
+  {
+   "osm": "way/1532006933",
+   "cat": "park",
+   "name": "สวนทวีรักษ์",
+   "nameEn": "สวนทวีรักษ์",
+   "lat": 13.77708,
+   "lng": 100.359319,
+   "area": 15279
+  },
+  {
+   "osm": "relation/20313115",
+   "cat": "park",
+   "name": "สวนทวีวนารมย์",
+   "nameEn": "Thawiwanarom Park",
+   "lat": 13.74445,
+   "lng": 100.352472,
+   "area": 99762,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park19.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/26576748",
+   "cat": "park",
+   "name": "สวนธนบุรีรมย์",
+   "nameEn": "Thonburirom Park",
+   "lat": 13.652012,
+   "lng": 100.49146,
+   "area": 244662,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park16.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "relation/19257596",
+   "cat": "park",
+   "name": "สวนนวภิรมย์ร่มเกล้า",
+   "nameEn": "สวนนวภิรมย์ร่มเกล้า",
+   "lat": 13.755903,
+   "lng": 100.746424,
+   "area": 194985
+  },
+  {
+   "osm": "way/207441272",
+   "cat": "park",
+   "name": "สวนนวมินทร์ภิรมย์",
+   "nameEn": "Nawaminphirom Park",
+   "lat": 13.778839,
+   "lng": 100.651531,
+   "area": 1041476
+  },
+  {
+   "osm": "way/1552957093",
+   "cat": "park",
+   "name": "สวนนาคราภิรมย์",
+   "nameEn": "Nagaraphirom Park",
+   "lat": 13.74678,
+   "lng": 100.489913,
+   "area": 5627
+  },
+  {
+   "osm": "way/1333681587",
+   "cat": "park",
+   "name": "สวนน้ำตลิ่งชัน",
+   "nameEn": "สวนน้ำตลิ่งชัน",
+   "lat": 13.754819,
+   "lng": 100.426515,
+   "area": 26424
+  },
+  {
+   "osm": "way/552416593",
+   "cat": "park",
+   "name": "สวนน้ำพุสี่ชั้น ม.มหานคร",
+   "nameEn": "สวนน้ำพุสี่ชั้น ม.มหานคร",
+   "lat": 13.845325,
+   "lng": 100.856003,
+   "area": 913
+  },
+  {
+   "osm": "way/1448269862",
+   "cat": "park",
+   "name": "สวนบวรประชานันท์",
+   "nameEn": "สวนบวรประชานันท์",
+   "lat": 13.624669,
+   "lng": 100.450023,
+   "area": 29627
+  },
+  {
+   "osm": "way/1204504023",
+   "cat": "park",
+   "name": "สวนบางกอกใหญ่",
+   "nameEn": "Bangkok Yai Park",
+   "lat": 13.731536,
+   "lng": 100.478412,
+   "area": 7731
+  },
+  {
+   "osm": "way/544453596",
+   "cat": "park",
+   "name": "สวนบางกะปิภิรมย์",
+   "nameEn": "สวนบางกะปิภิรมย์",
+   "lat": 13.766637,
+   "lng": 100.647524,
+   "area": 2568
+  },
+  {
+   "osm": "way/545388135",
+   "cat": "park",
+   "name": "สวนบางขุนนนท์",
+   "nameEn": "สวนบางขุนนนท์",
+   "lat": 13.772803,
+   "lng": 100.469188,
+   "area": 99863
+  },
+  {
+   "osm": "way/1561657143",
+   "cat": "park",
+   "name": "สวนบางบอนสุขใจ",
+   "nameEn": "สวนบางบอนสุขใจ",
+   "lat": 13.634572,
+   "lng": 100.369175,
+   "area": 4518
+  },
+  {
+   "osm": "way/1370279246",
+   "cat": "park",
+   "name": "สวนบางแคภิรมย์",
+   "nameEn": "สวนบางแคภิรมย์",
+   "lat": 13.685869,
+   "lng": 100.386509,
+   "area": 189932
+  },
+  {
+   "osm": "relation/21083246",
+   "cat": "park",
+   "name": "สวนบึงกระเทียม",
+   "nameEn": "Bueng Krathiam Park",
+   "lat": 13.809544,
+   "lng": 100.710883,
+   "area": 585427
+  },
+  {
+   "osm": "way/1458423155",
+   "cat": "park",
+   "name": "สวนบึงน้ำลาดพร้าว 71",
+   "nameEn": "สวนบึงน้ำลาดพร้าว 71",
+   "lat": 13.818105,
+   "lng": 100.61208,
+   "area": 38309
+  },
+  {
+   "osm": "way/552484619",
+   "cat": "park",
+   "name": "สวนบ่อน้ำ ม.มหานคร",
+   "nameEn": "สวนบ่อน้ำ ม.มหานคร",
+   "lat": 13.844721,
+   "lng": 100.857007,
+   "area": 59502
+  },
+  {
+   "osm": "way/1500162593",
+   "cat": "park",
+   "name": "สวนบ่อฝรั่ง",
+   "nameEn": "สวนบ่อฝรั่ง",
+   "lat": 13.821776,
+   "lng": 100.541572,
+   "area": 10822
+  },
+  {
+   "osm": "way/555932084",
+   "cat": "park",
+   "name": "สวนปฏิบัติธรรม",
+   "nameEn": "สวนปฏิบัติธรรม",
+   "lat": 13.793644,
+   "lng": 100.669781,
+   "area": 19084
+  },
+  {
+   "osm": "way/536866176",
+   "cat": "park",
+   "name": "สวนปทุมวนานุรักษ์",
+   "nameEn": "Pathumwananurak Park",
+   "lat": 13.748678,
+   "lng": 100.538689,
+   "area": 76830
+  },
+  {
+   "osm": "way/259684791",
+   "cat": "park",
+   "name": "สวนปาล์ม มก. อาวุโส",
+   "nameEn": "สวนปาล์ม มก. อาวุโส",
+   "lat": 13.848258,
+   "lng": 100.566479,
+   "area": 4019
+  },
+  {
+   "osm": "way/1177703907",
+   "cat": "park",
+   "name": "สวนปิยะภิรมย์",
+   "nameEn": "Piyapirom Park",
+   "lat": 13.751206,
+   "lng": 100.64422,
+   "area": 36204
+  },
+  {
+   "osm": "way/464334691",
+   "cat": "park",
+   "name": "สวนป่า",
+   "nameEn": "สวนป่า",
+   "lat": 13.818307,
+   "lng": 100.561813,
+   "area": 4932
+  },
+  {
+   "osm": "way/543822670",
+   "cat": "park",
+   "name": "สวนป่าทางต่างระดับ พุทธมณฑลสาย 2",
+   "nameEn": "สวนป่าทางต่างระดับ พุทธมณฑลสาย 2",
+   "lat": 13.783445,
+   "lng": 100.39151,
+   "area": 164083
+  },
+  {
+   "osm": "way/169000944",
+   "cat": "park",
+   "name": "สวนป่าประชาชื่น",
+   "nameEn": "Prachachuen Forest Park",
+   "lat": 13.839572,
+   "lng": 100.542248,
+   "area": 6389
+  },
+  {
+   "osm": "way/169000950",
+   "cat": "park",
+   "name": "สวนป่าประชานิเวศน์",
+   "nameEn": "Pracha Niwet Nutures Garden",
+   "lat": 13.834811,
+   "lng": 100.549079,
+   "area": 15164
+  },
+  {
+   "osm": "way/643246598",
+   "cat": "park",
+   "name": "สวนป่าวิภาวดีรังสิต",
+   "nameEn": "Vibhavadi Rangsit Forest Park",
+   "lat": 13.771401,
+   "lng": 100.552895,
+   "area": 59100
+  },
+  {
+   "osm": "way/243742812",
+   "cat": "park",
+   "name": "สวนป่าเฉลิมพระเกียรติ",
+   "nameEn": "Chaloemprakiarti Forest Park",
+   "lat": 13.719854,
+   "lng": 100.509806,
+   "area": 42093
+  },
+  {
+   "osm": "way/864170465",
+   "cat": "park",
+   "name": "สวนป่าเบญจกิติ",
+   "nameEn": "Benchakitti Forest Park",
+   "lat": 13.729563,
+   "lng": 100.55461,
+   "area": 571362
+  },
+  {
+   "osm": "way/1348272590",
+   "cat": "park",
+   "name": "สวนป๋าเปรม",
+   "nameEn": "สวนป๋าเปรม",
+   "lat": 13.718374,
+   "lng": 100.558227,
+   "area": 1533
+  },
+  {
+   "osm": "way/167534432",
+   "cat": "park",
+   "name": "สวนพญาไทภิรมย์",
+   "nameEn": "สวนพญาไทภิรมย์",
+   "lat": 13.772043,
+   "lng": 100.532116,
+   "area": 46830
+  },
+  {
+   "osm": "way/1091752339",
+   "cat": "park",
+   "name": "สวนพบรัก",
+   "nameEn": "สวนพบรัก",
+   "lat": 13.732538,
+   "lng": 100.528925,
+   "area": 695
+  },
+  {
+   "osm": "way/207659121",
+   "cat": "park",
+   "name": "สวนพรรณภิรมย์",
+   "nameEn": "Phanphirom Park",
+   "lat": 13.751368,
+   "lng": 100.591737,
+   "area": 46738,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park23.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/59283338",
+   "cat": "park",
+   "name": "สวนพระนคร",
+   "nameEn": "Phra Nakhon Park",
+   "lat": 13.719208,
+   "lng": 100.781167,
+   "area": 88513,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park13.asp",
+   "hours": "Mo-Su 05:00-21:00"
+  },
+  {
+   "osm": "way/561406228",
+   "cat": "park",
+   "name": "สวนพระปิ่นเกล้า",
+   "nameEn": "Pra pin Klao Park",
+   "lat": 13.763133,
+   "lng": 100.490095,
+   "area": 11410
+  },
+  {
+   "osm": "way/1530981802",
+   "cat": "park",
+   "name": "สวนพระยาภิรมย์",
+   "nameEn": "Phraya Phirom Park",
+   "lat": 13.823233,
+   "lng": 100.756292,
+   "area": 90972
+  },
+  {
+   "osm": "way/1565596840",
+   "cat": "park",
+   "name": "สวนพิบูลย์เวศม์",
+   "nameEn": "Phibun Wet Park",
+   "lat": 13.72073,
+   "lng": 100.594735,
+   "area": 639
+  },
+  {
+   "osm": "way/428712702",
+   "cat": "park",
+   "name": "สวนพุทธรักษ์",
+   "nameEn": "สวนพุทธรักษ์",
+   "lat": 13.705537,
+   "lng": 100.361056,
+   "area": 5655
+  },
+  {
+   "osm": "way/157053144",
+   "cat": "park",
+   "name": "สวนภายในหมู่บ้านอารียาแมนดารินา",
+   "nameEn": "สวนภายในหมู่บ้านอารียาแมนดารินา",
+   "lat": 13.790907,
+   "lng": 100.588327,
+   "area": 501
+  },
+  {
+   "osm": "way/1418599437",
+   "cat": "park",
+   "name": "สวนภูติอนันต์",
+   "nameEn": "สวนภูติอนันต์",
+   "lat": 13.668789,
+   "lng": 100.590566,
+   "area": 60609
+  },
+  {
+   "osm": "way/1149939545",
+   "cat": "park",
+   "name": "สวนมุมพักใจ",
+   "nameEn": "สวนมุมพักใจ",
+   "lat": 13.724509,
+   "lng": 100.554642,
+   "area": 873
+  },
+  {
+   "osm": "relation/10904051",
+   "cat": "park",
+   "name": "สวนรมณีนาถ",
+   "nameEn": "Rommani Nat Park",
+   "lat": 13.748967,
+   "lng": 100.502579,
+   "area": 58098,
+   "web": "https://minpininteraction.com/bkk_static/park05.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/194796739",
+   "cat": "park",
+   "name": "สวนรมณีย์ทุ่งสีกัน",
+   "nameEn": "Rommani Thungsikan Park",
+   "lat": 13.92894,
+   "lng": 100.567721,
+   "area": 56836,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park10.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/641160571",
+   "cat": "park",
+   "name": "สวนรมย์ราชเทวี",
+   "nameEn": "สวนรมย์ราชเทวี",
+   "lat": 13.758693,
+   "lng": 100.544485,
+   "area": 43440
+  },
+  {
+   "osm": "way/259496902",
+   "cat": "park",
+   "name": "สวนรวมพรรณไม้เกียรติประวัติไทย",
+   "nameEn": "Thai Commemorative Garden",
+   "lat": 13.841456,
+   "lng": 100.573559,
+   "area": 103073
+  },
+  {
+   "osm": "way/555330135",
+   "cat": "park",
+   "name": "สวนรวมใจ",
+   "nameEn": "Ruam Jai Garden",
+   "lat": 13.737098,
+   "lng": 100.532441,
+   "area": 6347
+  },
+  {
+   "osm": "way/815065805",
+   "cat": "park",
+   "name": "สวนรักษ์ธรรมชาติ",
+   "nameEn": "สวนรักษ์ธรรมชาติ",
+   "lat": 13.87652,
+   "lng": 100.598084,
+   "area": 10593
+  },
+  {
+   "osm": "way/1082488140",
+   "cat": "park",
+   "name": "สวนรักแรกพบ",
+   "nameEn": "สวนรักแรกพบ",
+   "lat": 13.732673,
+   "lng": 100.528411,
+   "area": 849
+  },
+  {
+   "osm": "way/641160572",
+   "cat": "park",
+   "name": "สวนราชเทวีภิรมย์",
+   "nameEn": "สวนราชเทวีภิรมย์",
+   "lat": 13.757397,
+   "lng": 100.549307,
+   "area": 62148
+  },
+  {
+   "osm": "way/1080181408",
+   "cat": "park",
+   "name": "สวนริมสะพาน",
+   "nameEn": "สวนริมสะพาน",
+   "lat": 13.665522,
+   "lng": 100.459451,
+   "area": 856
+  },
+  {
+   "osm": "way/1333668162",
+   "cat": "park",
+   "name": "สวนร่มเกล้าชาวทาง",
+   "nameEn": "สวนร่มเกล้าชาวทาง",
+   "lat": 13.784115,
+   "lng": 100.410748,
+   "area": 25413
+  },
+  {
+   "osm": "way/1565100026",
+   "cat": "park",
+   "name": "สวนร่มเกล้าภิรมย์",
+   "nameEn": "สวนร่มเกล้าภิรมย์",
+   "lat": 13.771557,
+   "lng": 100.730553,
+   "area": 42370
+  },
+  {
+   "osm": "way/1429512178",
+   "cat": "park",
+   "name": "สวนร่มแมกไม้",
+   "nameEn": "สวนร่มแมกไม้",
+   "lat": 13.701343,
+   "lng": 100.542421,
+   "area": 10966
+  },
+  {
+   "osm": "way/1429512179",
+   "cat": "park",
+   "name": "สวนฤทัยสมาน",
+   "nameEn": "สวนฤทัยสมาน",
+   "lat": 13.699275,
+   "lng": 100.54116,
+   "area": 15552
+  },
+  {
+   "osm": "way/820534940",
+   "cat": "park",
+   "name": "สวนลอยฟ้าเจ้าพระยา",
+   "nameEn": "Chao Phraya Sky Park",
+   "lat": 13.738973,
+   "lng": 100.498497,
+   "area": 42042
+  },
+  {
+   "osm": "way/23483299",
+   "cat": "park",
+   "name": "สวนลุมพินี",
+   "nameEn": "Lumphini Park",
+   "lat": 13.730475,
+   "lng": 100.541651,
+   "area": 724239,
+   "hours": "04:30-22:00"
+  },
+  {
+   "osm": "way/554488567",
+   "cat": "park",
+   "name": "สวนวงเวียนซอย 24",
+   "nameEn": "สวนวงเวียนซอย 24",
+   "lat": 13.823265,
+   "lng": 100.569012,
+   "area": 5256
+  },
+  {
+   "osm": "relation/16112595",
+   "cat": "park",
+   "name": "สวนวงเวียนเล็ก",
+   "nameEn": "Wongwian Lek Park",
+   "lat": 13.734443,
+   "lng": 100.496179,
+   "area": 4370
+  },
+  {
+   "osm": "way/544298846",
+   "cat": "park",
+   "name": "สวนวงแหวนสุขสวัสดิ์",
+   "nameEn": "สวนวงแหวนสุขสวัสดิ์",
+   "lat": 13.663181,
+   "lng": 100.516544,
+   "area": 38975
+  },
+  {
+   "osm": "way/23487550",
+   "cat": "park",
+   "name": "สวนวชิรเบญจทัศ",
+   "nameEn": "Wachirabenchathat Park",
+   "lat": 13.81269,
+   "lng": 100.554243,
+   "area": 944534,
+   "web": "https://greener.bangkok.go.th/park/suan-wachirabenjathat-suan-rotfai/",
+   "hours": "04:30-21:00"
+  },
+  {
+   "osm": "way/92362832",
+   "cat": "park",
+   "name": "สวนวนธรรม",
+   "nameEn": "Wanadharm Park",
+   "lat": 13.682883,
+   "lng": 100.657002,
+   "area": 87351,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park17.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/707574625",
+   "cat": "park",
+   "name": "สวนวรุณาวัน",
+   "nameEn": "สวนวรุณาวัน",
+   "lat": 13.84748,
+   "lng": 100.56354,
+   "area": 79680
+  },
+  {
+   "osm": "way/557551792",
+   "cat": "park",
+   "name": "สวนวัชราภิรมย์",
+   "nameEn": "สวนวัชราภิรมย์",
+   "lat": 13.852042,
+   "lng": 100.639745,
+   "area": 133036,
+   "hours": "Mo-Sa 05:00-21:00"
+  },
+  {
+   "osm": "way/539591695",
+   "cat": "park",
+   "name": "สวนวัดหัวลำโพงรุกขนิเวศน์",
+   "nameEn": "Wat Hua Lamphong Rukkhaniwet Park",
+   "lat": 13.730933,
+   "lng": 100.530641,
+   "area": 2362,
+   "web": "https://wepark.co/parks/wat-hua-lamphong-rukkha-niwet"
+  },
+  {
+   "osm": "way/1486155044",
+   "cat": "park",
+   "name": "สวนวัดอาวุธฯ",
+   "nameEn": "สวนวัดอาวุธฯ",
+   "lat": 13.789426,
+   "lng": 100.506502,
+   "area": 6416
+  },
+  {
+   "osm": "way/543866367",
+   "cat": "park",
+   "name": "สวนวิชิตรนคร",
+   "nameEn": "สวนวิชิตรนคร",
+   "lat": 13.666899,
+   "lng": 100.461237,
+   "area": 1833
+  },
+  {
+   "osm": "way/1056673011",
+   "cat": "park",
+   "name": "สวนวิภาภิรมณ์",
+   "nameEn": "Vibhaphirom Park",
+   "lat": 13.800979,
+   "lng": 100.562,
+   "area": 4756,
+   "hours": "Mo-Su 05:30-19:00"
+  },
+  {
+   "osm": "way/1353397346",
+   "cat": "park",
+   "name": "สวนศิลาฤกษ์",
+   "nameEn": "สวนศิลาฤกษ์",
+   "lat": 13.671672,
+   "lng": 100.538625,
+   "area": 28366
+  },
+  {
+   "osm": "way/1485366490",
+   "cat": "park",
+   "name": "สวนสมเด็จพระธีรญาณมุนี",
+   "nameEn": "สวนสมเด็จพระธีรญาณมุนี",
+   "lat": 13.740141,
+   "lng": 100.503071,
+   "area": 1936
+  },
+  {
+   "osm": "way/23487332",
+   "cat": "park",
+   "name": "สวนสมเด็จพระนางเจ้าสิริกิติ์ฯ",
+   "nameEn": "Queen Sirikit Park",
+   "lat": 13.806859,
+   "lng": 100.551973,
+   "area": 674058,
+   "web": "https://greener.bangkok.go.th/en/park/suan-somdet-phranangchao-sirikit/",
+   "hours": "05:00-19:00"
+  },
+  {
+   "osm": "relation/11900048",
+   "cat": "park",
+   "name": "สวนสมเด็จพระปกเกล้าฯ",
+   "nameEn": "สวนสมเด็จพระปกเกล้าฯ",
+   "lat": 13.740555,
+   "lng": 100.499738,
+   "area": 39685
+  },
+  {
+   "osm": "way/559180284",
+   "cat": "park",
+   "name": "สวนสมเด็จย่า",
+   "nameEn": "สวนสมเด็จย่า",
+   "lat": 13.6451,
+   "lng": 100.421327,
+   "area": 14457
+  },
+  {
+   "osm": "way/1324046959",
+   "cat": "park",
+   "name": "สวนสมเด็จย่า 90",
+   "nameEn": "Somdet Ya 90 Park",
+   "lat": 13.775261,
+   "lng": 100.567985,
+   "area": 1195
+  },
+  {
+   "osm": "way/168687083",
+   "cat": "park",
+   "name": "สวนสมเด็จย่า ๘๔",
+   "nameEn": "Somdet Ya 84 Park",
+   "lat": 13.814586,
+   "lng": 100.560046,
+   "area": 15068
+  },
+  {
+   "osm": "way/210643846",
+   "cat": "park",
+   "name": "สวนสมเด็จสราญราษฎร์มณีรมย์",
+   "nameEn": "สวนสมเด็จสราญราษฎร์มณีรมย์",
+   "lat": 13.742806,
+   "lng": 100.590405,
+   "area": 24662
+  },
+  {
+   "osm": "way/23486019",
+   "cat": "park",
+   "name": "สวนสราญรมย์",
+   "nameEn": "Saranrom Park",
+   "lat": 13.748347,
+   "lng": 100.495219,
+   "area": 36826,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park03.asp",
+   "hours": "Mo-Su 04:00-21:00"
+  },
+  {
+   "osm": "way/198399091",
+   "cat": "park",
+   "name": "สวนสันติชัยปราการ",
+   "nameEn": "Santichaiprakan Park",
+   "lat": 13.764096,
+   "lng": 100.495485,
+   "area": 27618,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park21.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/947297055",
+   "cat": "park",
+   "name": "สวนสันติพร",
+   "nameEn": "สวนสันติพร",
+   "lat": 13.758458,
+   "lng": 100.495554,
+   "area": 7560
+  },
+  {
+   "osm": "way/99029135",
+   "cat": "park",
+   "name": "สวนสันติภาพ",
+   "nameEn": "Santi Phap Park",
+   "lat": 13.76161,
+   "lng": 100.540708,
+   "area": 93112,
+   "web": "https://greener.bangkok.go.th/park/suan-santipap/",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/953331202",
+   "cat": "park",
+   "name": "สวนสาธรณะหมู่บ้านนันทวันพระรามเก้า-อ่อนนุช",
+   "nameEn": "สวนสาธรณะหมู่บ้านนันทวันพระรามเก้า-อ่อนนุช",
+   "lat": 13.727184,
+   "lng": 100.706872,
+   "area": 6886
+  },
+  {
+   "osm": "way/543859013",
+   "cat": "park",
+   "name": "สวนสาธารณะ ซอยสินทวี",
+   "nameEn": "สวนสาธารณะ ซอยสินทวี",
+   "lat": 13.670189,
+   "lng": 100.459326,
+   "area": 5236
+  },
+  {
+   "osm": "way/1374667399",
+   "cat": "park",
+   "name": "สวนสาธารณะกรมประชาสัมพันธ์",
+   "nameEn": "สวนสาธารณะกรมประชาสัมพันธ์",
+   "lat": 13.782099,
+   "lng": 100.539883,
+   "area": 53282
+  },
+  {
+   "osm": "way/583512012",
+   "cat": "park",
+   "name": "สวนสาธารณะกองทัพอากาศ",
+   "nameEn": "สวนสาธารณะกองทัพอากาศ",
+   "lat": 13.908065,
+   "lng": 100.622594,
+   "area": 177969
+  },
+  {
+   "osm": "way/142576745",
+   "cat": "park",
+   "name": "สวนสาธารณะกัลปพฤกษ์",
+   "nameEn": "สวนสาธารณะกัลปพฤกษ์",
+   "lat": 13.683619,
+   "lng": 100.408692,
+   "area": 142931
+  },
+  {
+   "osm": "way/1003522890",
+   "cat": "park",
+   "name": "สวนสาธารณะคลองช่องนนทรี",
+   "nameEn": "Chong Nonsi Canal Park",
+   "lat": 13.72063,
+   "lng": 100.530882,
+   "area": 25798
+  },
+  {
+   "osm": "way/1185525874",
+   "cat": "park",
+   "name": "สวนสาธารณะคลองช่องนนทรี (เฟส 2)",
+   "nameEn": "Chong Nonsi Canal Park (Phase 2)",
+   "lat": 13.727285,
+   "lng": 100.527564,
+   "area": 21645
+  },
+  {
+   "osm": "way/555600650",
+   "cat": "park",
+   "name": "สวนสาธารณะบึงสีกัน",
+   "nameEn": "สวนสาธารณะบึงสีกัน",
+   "lat": 13.904854,
+   "lng": 100.561696,
+   "area": 109080
+  },
+  {
+   "osm": "way/733668540",
+   "cat": "park",
+   "name": "สวนสาธารณะประภาทรัพย์ 2",
+   "nameEn": "สวนสาธารณะประภาทรัพย์ 2",
+   "lat": 13.857819,
+   "lng": 100.687857,
+   "area": 1431
+  },
+  {
+   "osm": "way/560595626",
+   "cat": "park",
+   "name": "สวนสาธารณะป้อมมหากาฬ",
+   "nameEn": "Mahakan Fort Park",
+   "lat": 13.754837,
+   "lng": 100.505454,
+   "area": 20546,
+   "hours": "sunrise-sunset"
+  },
+  {
+   "osm": "relation/19482275",
+   "cat": "park",
+   "name": "สวนสาธารณะวงแหวน-พุทธมณฑล สาย 2",
+   "nameEn": "Wong Waen-Phutthamonthon Sai 2 Park",
+   "lat": 13.753303,
+   "lng": 100.400448,
+   "area": 526268
+  },
+  {
+   "osm": "way/557975106",
+   "cat": "park",
+   "name": "สวนสาธารณะวังทอง 1",
+   "nameEn": "Wang Thong 1 Park",
+   "lat": 13.789764,
+   "lng": 100.60867,
+   "area": 3151
+  },
+  {
+   "osm": "way/1377349132",
+   "cat": "park",
+   "name": "สวนสาธารณะวังทอง 2",
+   "nameEn": "Wang Thong 2 Park",
+   "lat": 13.791663,
+   "lng": 100.608969,
+   "area": 3151
+  },
+  {
+   "osm": "way/167534416",
+   "cat": "park",
+   "name": "สวนสาธารณะสวนเงิน",
+   "nameEn": "สวนสาธารณะสวนเงิน",
+   "lat": 13.770618,
+   "lng": 100.529759,
+   "area": 15977
+  },
+  {
+   "osm": "way/363719861",
+   "cat": "park",
+   "name": "สวนสาธารณะสะพานตากสิน",
+   "nameEn": "Saphan Taksin Pocket Park",
+   "lat": 13.718469,
+   "lng": 100.513963,
+   "area": 19839
+  },
+  {
+   "osm": "relation/19654089",
+   "cat": "park",
+   "name": "สวนสาธารณะสะพานพระราม 7",
+   "nameEn": "Rama VII Bridge Park",
+   "lat": 13.816412,
+   "lng": 100.515569,
+   "area": 81153
+  },
+  {
+   "osm": "way/555886241",
+   "cat": "park",
+   "name": "สวนสาธารณะหมู่บ้านซิเมนต์ไทย",
+   "nameEn": "สวนสาธารณะหมู่บ้านซิเมนต์ไทย",
+   "lat": 13.831762,
+   "lng": 100.544438,
+   "area": 23226
+  },
+  {
+   "osm": "way/198802034",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบ พระชนมพรรษา",
+   "nameEn": "Public Park in Commemoration of H.M. the King's 6th Cycle Birthday",
+   "lat": 13.685833,
+   "lng": 100.517829,
+   "area": 101369,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park15.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/1370480422",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติฯ บางบอน",
+   "nameEn": "สวนสาธารณะเฉลิมพระเกียรติฯ บางบอน",
+   "lat": 13.649993,
+   "lng": 100.396152,
+   "area": 347137,
+   "web": "https://greener.bangkok.go.th/park/suan-chaloem-phra-kian-phra-bat-somdet-phra-jao-yu-hua-phra-chonnam-phansa-7-rop/"
+  },
+  {
+   "osm": "way/336784958",
+   "cat": "park",
+   "name": "สวนสาธารณะเพชรกาญจนารมย์",
+   "nameEn": "สวนสาธารณะเพชรกาญจนารมย์",
+   "lat": 13.713026,
+   "lng": 100.40587,
+   "area": 62949
+  },
+  {
+   "osm": "way/1196400138",
+   "cat": "park",
+   "name": "สวนสานสาธารณะ",
+   "nameEn": "Sansatarana Park",
+   "lat": 13.736833,
+   "lng": 100.501894,
+   "area": 9141,
+   "web": "https://wepark.co/parks/sansatarana"
+  },
+  {
+   "osm": "way/1091752337",
+   "cat": "park",
+   "name": "สวนสามย่าน",
+   "nameEn": "สวนสามย่าน A",
+   "lat": 13.733026,
+   "lng": 100.52904,
+   "area": 1237
+  },
+  {
+   "osm": "node/6110949758",
+   "cat": "park",
+   "name": "สวนสุขภาพ",
+   "nameEn": "สวนสุขภาพ",
+   "lat": 13.651929,
+   "lng": 100.495717,
+   "area": 0
+  },
+  {
+   "osm": "way/485683457",
+   "cat": "park",
+   "name": "สวนสุขภาพ กกท.",
+   "nameEn": "SAT Health Park",
+   "lat": 13.756696,
+   "lng": 100.627285,
+   "area": 57237
+  },
+  {
+   "osm": "way/553449403",
+   "cat": "park",
+   "name": "สวนสุขภาพ ทอ.เฉลิมพระเกียรติ",
+   "nameEn": "สวนสุขภาพ ทอ.เฉลิมพระเกียรติ",
+   "lat": 13.927219,
+   "lng": 100.622706,
+   "area": 230999
+  },
+  {
+   "osm": "way/1189689545",
+   "cat": "park",
+   "name": "สวนสุขภาพ รฟม.",
+   "nameEn": "MRTA Health Park",
+   "lat": 13.758535,
+   "lng": 100.577425,
+   "area": 92679
+  },
+  {
+   "osm": "way/543808085",
+   "cat": "park",
+   "name": "สวนสุขภาพภูติอนันต์",
+   "nameEn": "Putianan Park",
+   "lat": 13.66374,
+   "lng": 100.609931,
+   "area": 11844
+  },
+  {
+   "osm": "way/1564862323",
+   "cat": "park",
+   "name": "สวนสุขภาพร่มเกล้า 1",
+   "nameEn": "Rom Klao Health Park 1",
+   "lat": 13.761028,
+   "lng": 100.72745,
+   "area": 15762
+  },
+  {
+   "osm": "way/1564862312",
+   "cat": "park",
+   "name": "สวนสุขภาพร่มเกล้า 2",
+   "nameEn": "Rom Klao Health Park 2",
+   "lat": 13.76027,
+   "lng": 100.726569,
+   "area": 12451
+  },
+  {
+   "osm": "way/1286295744",
+   "cat": "park",
+   "name": "สวนสุขภาพหัวหมาก",
+   "nameEn": "Hua Mak Health Park",
+   "lat": 13.741981,
+   "lng": 100.694044,
+   "area": 51593
+  },
+  {
+   "osm": "way/555016201",
+   "cat": "park",
+   "name": "สวนสุขภาพเฉลิมพระเกียรติ 80 พรรษา",
+   "nameEn": "Chaloem Phrakiat 80 Phansa Public Park",
+   "lat": 13.933561,
+   "lng": 100.567564,
+   "area": 11176
+  },
+  {
+   "osm": "way/191550091",
+   "cat": "park",
+   "name": "สวนหนองจอก",
+   "nameEn": "Nong Chok Park",
+   "lat": 13.852093,
+   "lng": 100.859266,
+   "area": 111992,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park14.asp",
+   "hours": "05:00-20:00"
+  },
+  {
+   "osm": "way/1561990033",
+   "cat": "park",
+   "name": "สวนหมู่บ้านรุ่งกิจวิลล่า 14",
+   "nameEn": "Rungkit Villa 14 Village Park",
+   "lat": 13.753448,
+   "lng": 100.743261,
+   "area": 1180
+  },
+  {
+   "osm": "way/563077860",
+   "cat": "park",
+   "name": "สวนหย่อม The circle",
+   "nameEn": "สวนหย่อม The circle",
+   "lat": 13.766905,
+   "lng": 100.444115,
+   "area": 1239
+  },
+  {
+   "osm": "way/823811329",
+   "cat": "park",
+   "name": "สวนหย่อม โนเบิล รีมิกซ์",
+   "nameEn": "Noble Remix Pocket Park",
+   "lat": 13.724842,
+   "lng": 100.57736,
+   "area": 1407
+  },
+  {
+   "osm": "way/1312398252",
+   "cat": "park",
+   "name": "สวนหย่อมคลองบางซื่อ",
+   "nameEn": "สวนหย่อมคลองบางซื่อ",
+   "lat": 13.798531,
+   "lng": 100.521549,
+   "area": 7943
+  },
+  {
+   "osm": "way/733669151",
+   "cat": "park",
+   "name": "สวนหย่อมนวมินเบญจม",
+   "nameEn": "สวนหย่อมนวมินเบญจม",
+   "lat": 13.891175,
+   "lng": 100.695231,
+   "area": 19789
+  },
+  {
+   "osm": "way/487320639",
+   "cat": "park",
+   "name": "สวนหย่อมพูนสิน",
+   "nameEn": "Poonsin Garden",
+   "lat": 13.770256,
+   "lng": 100.65659,
+   "area": 5010
+  },
+  {
+   "osm": "way/1291767822",
+   "cat": "park",
+   "name": "สวนหย่อมเดชา",
+   "nameEn": "Decha Park",
+   "lat": 13.759461,
+   "lng": 100.631597,
+   "area": 2720
+  },
+  {
+   "osm": "way/1420928166",
+   "cat": "park",
+   "name": "สวนหย่อมโรงเรียนโยธินบูรณะ",
+   "nameEn": "สวนหย่อมโรงเรียนโยธินบูรณะ",
+   "lat": 13.814054,
+   "lng": 100.519856,
+   "area": 929
+  },
+  {
+   "osm": "way/33042465",
+   "cat": "park",
+   "name": "สวนหลวง ร.๙",
+   "nameEn": "Suan Luang Rama IX",
+   "lat": 13.685092,
+   "lng": 100.663784,
+   "area": 1715437,
+   "web": "https://www.suanluangrama9.or.th/",
+   "hours": "05:00-19:00"
+  },
+  {
+   "osm": "way/203011799",
+   "cat": "park",
+   "name": "สวนหลวงพระราม 8",
+   "nameEn": "Suan Luang Rama VIII Park",
+   "lat": 13.768442,
+   "lng": 100.494838,
+   "area": 71423,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park24.asp",
+   "hours": "05:00-21:00"
+  },
+  {
+   "osm": "way/1490945088",
+   "cat": "park",
+   "name": "สวนอยู่เย็นเป็นสุข",
+   "nameEn": "Yuyen Pensook Park",
+   "lat": 13.841541,
+   "lng": 100.632266,
+   "area": 33925
+  },
+  {
+   "osm": "way/1431671086",
+   "cat": "park",
+   "name": "สวนอินทมระ",
+   "nameEn": "Inthamara Park",
+   "lat": 13.788998,
+   "lng": 100.557655,
+   "area": 469
+  },
+  {
+   "osm": "node/14134372585",
+   "cat": "park",
+   "name": "สวนอิ่มรักษ์",
+   "nameEn": "สวนอิ่มรักษ์",
+   "lat": 13.690273,
+   "lng": 100.509363,
+   "area": 0
+  },
+  {
+   "osm": "way/1429512180",
+   "cat": "park",
+   "name": "สวนเขตขวัญ",
+   "nameEn": "สวนเขตขวัญ",
+   "lat": 13.697267,
+   "lng": 100.544312,
+   "area": 6242
+  },
+  {
+   "osm": "way/1319867483",
+   "cat": "park",
+   "name": "สวนเคหะดินแดง 2",
+   "nameEn": "Kheha Dindaeng 2 Park",
+   "lat": 13.765197,
+   "lng": 100.554566,
+   "area": 7083
+  },
+  {
+   "osm": "way/1420930041",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกรียติ ร.10",
+   "nameEn": "สวนเฉลิมพระเกรียติ ร.10",
+   "lat": 13.843903,
+   "lng": 100.54654,
+   "area": 63
+  },
+  {
+   "osm": "node/6110941250",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ",
+   "nameEn": "สวนเฉลิมพระเกียรติ",
+   "lat": 13.650955,
+   "lng": 100.495759,
+   "area": 0
+  },
+  {
+   "osm": "way/1487708687",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 72 พรรษา",
+   "nameEn": "His Majesty The King's 72nd Birthday Anniversary Park",
+   "lat": 13.759977,
+   "lng": 100.487182,
+   "area": 21466
+  },
+  {
+   "osm": "way/283724937",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 80 พรรษา",
+   "nameEn": "Chaloem Phrakiat 80 Phansa Park",
+   "lat": 13.718521,
+   "lng": 100.542522,
+   "area": 66141,
+   "web": "https://greener.bangkok.go.th/park/suan-chaloem-phra-kian-80-phansa-phra-bat-somdet-phra-jao-yu-hua-sathorn/"
+  },
+  {
+   "osm": "way/733671495",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ ร.9",
+   "nameEn": "Chalermprakiat Ror Kao Park",
+   "lat": 13.813193,
+   "lng": 100.732286,
+   "area": 12453
+  },
+  {
+   "osm": "way/1244631352",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติสมเด็จย่า",
+   "nameEn": "Somdej Ya Chaloem Phrakiat Park",
+   "lat": 13.715855,
+   "lng": 100.555167,
+   "area": 25300
+  },
+  {
+   "osm": "way/1231698744",
+   "cat": "park",
+   "name": "สวนเฉลิมพัฒน์",
+   "nameEn": "Chaloem Pat Park",
+   "lat": 13.699545,
+   "lng": 100.674979,
+   "area": 7736
+  },
+  {
+   "osm": "relation/9377846",
+   "cat": "park",
+   "name": "สวนเฉลิมหล้า",
+   "nameEn": "สวนเฉลิมหล้า",
+   "lat": 13.750132,
+   "lng": 100.531698,
+   "area": 2631,
+   "hours": "05:30-19:00"
+  },
+  {
+   "osm": "way/1316235972",
+   "cat": "park",
+   "name": "สวนเทียนทะเลพัฒนาพฤกษาภิรมย์",
+   "nameEn": "สวนเทียนทะเลพัฒนาพฤกษาภิรมย์",
+   "lat": 13.618961,
+   "lng": 100.439528,
+   "area": 129241
+  },
+  {
+   "osm": "way/1306732424",
+   "cat": "park",
+   "name": "สวนเบญจกิติ",
+   "nameEn": "Benjakitti Park",
+   "lat": 13.729344,
+   "lng": 100.55866,
+   "area": 275520,
+   "web": "http://office.bangkok.go.th/publicpark/park25.asp",
+   "hours": "Mo-Su 04:30-22:00"
+  },
+  {
+   "osm": "way/1411094633",
+   "cat": "park",
+   "name": "สวนเปรมประชาวนารักษ์",
+   "nameEn": "Prem Pracha Vana Rak Park",
+   "lat": 13.856301,
+   "lng": 100.564605,
+   "area": 51599
+  },
+  {
+   "osm": "way/1346649822",
+   "cat": "park",
+   "name": "สวนเปรมพัฒน์",
+   "nameEn": "สวนเปรมพัฒน์",
+   "lat": 13.700202,
+   "lng": 100.545942,
+   "area": 2349
+  },
+  {
+   "osm": "way/1154797570",
+   "cat": "park",
+   "name": "สวนเพลินจิต",
+   "nameEn": "Phloen Chit Park",
+   "lat": 13.732784,
+   "lng": 100.551849,
+   "area": 526752,
+   "hours": "Mo-Su 05:00-22:00"
+  },
+  {
+   "osm": "way/1530955536",
+   "cat": "park",
+   "name": "สวนเลียบวารีภิรมย์",
+   "nameEn": "สวนเลียบวารีภิรมย์",
+   "lat": 13.848472,
+   "lng": 100.844098,
+   "area": 11999
+  },
+  {
+   "osm": "way/557709795",
+   "cat": "park",
+   "name": "สวนเสนา",
+   "nameEn": "Sena Park",
+   "lat": 13.828025,
+   "lng": 100.609149,
+   "area": 23324
+  },
+  {
+   "osm": "way/812777572",
+   "cat": "park",
+   "name": "สวนเสนาพาค",
+   "nameEn": "สวนเสนาพาค",
+   "lat": 13.834996,
+   "lng": 100.670505,
+   "area": 224252
+  },
+  {
+   "osm": "way/56297939",
+   "cat": "park",
+   "name": "สวนเสรีไทย",
+   "nameEn": "Seri Thai Park",
+   "lat": 13.7863,
+   "lng": 100.671253,
+   "area": 423814,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park04.asp",
+   "hours": "Mo-Su 05:00-21:00"
+  },
+  {
+   "osm": "way/555894528",
+   "cat": "park",
+   "name": "สวนและลานกีฬาอเนกประสงค์สินทวี",
+   "nameEn": "สวนและลานกีฬาอเนกประสงค์สินทวี",
+   "lat": 13.662921,
+   "lng": 100.459298,
+   "area": 2768
+  },
+  {
+   "osm": "way/1499254158",
+   "cat": "park",
+   "name": "สวนใต้ด่วนซอยอยู่ดี",
+   "nameEn": "สวนใต้ด่วนซอยอยู่ดี",
+   "lat": 13.704775,
+   "lng": 100.518079,
+   "area": 19148
+  },
+  {
+   "osm": "way/464334692",
+   "cat": "park",
+   "name": "สวนไม้ในวรรณคดี",
+   "nameEn": "สวนไม้ในวรรณคดี",
+   "lat": 13.81871,
+   "lng": 100.561588,
+   "area": 5400
+  },
+  {
+   "osm": "way/1161155519",
+   "cat": "park",
+   "name": "อุทกทาน",
+   "nameEn": "Utokatan",
+   "lat": 13.756301,
+   "lng": 100.49476,
+   "area": 4583
+  },
+  {
+   "osm": "way/443471833",
+   "cat": "park",
+   "name": "อุทยาน 100 ปี จุฬาลงกรณ์มหาวิทยาลัย",
+   "nameEn": "Chulalongkorn University Centennial Park",
+   "lat": 13.739626,
+   "lng": 100.523807,
+   "area": 67239
+  },
+  {
+   "osm": "way/259853577",
+   "cat": "park",
+   "name": "อุทยานพรรณไม้ในเพลงพระราชนิพนธ์ สมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี",
+   "nameEn": "อุทยานพรรณไม้ในเพลงพระราชนิพนธ์ สมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี",
+   "lat": 13.847324,
+   "lng": 100.564405,
+   "area": 9327
+  },
+  {
+   "osm": "way/37906413",
+   "cat": "park",
+   "name": "อุทยานเฉลิมพระเกียรติ รัชกาลที่ ๙",
+   "nameEn": "King Rama IX Memorial Park",
+   "lat": 13.761924,
+   "lng": 100.518426,
+   "area": 907477
+  },
+  {
+   "osm": "relation/16179381",
+   "cat": "park",
+   "name": "อุทยานเฉลิมพระเกียรติสมเด็จพระศรีนครินทราบรมราชชนนี",
+   "nameEn": "Princess Mother Memorial Park",
+   "lat": 13.736784,
+   "lng": 100.499531,
+   "area": 25442
+  },
+  {
+   "osm": "way/23487144",
+   "cat": "park",
+   "name": "อุทยานเบญจสิริ",
+   "nameEn": "Benchasiri Park",
+   "lat": 13.7305,
+   "lng": 100.56728,
+   "area": 83641,
+   "web": "http://203.155.220.217/office/ppdd/publicpark/thai/2011/park12.asp",
+   "hours": "04:30-22:00"
+  },
+  {
+   "osm": "way/97964930",
+   "cat": "park",
+   "name": "เซ็นทรัลปาร์คพระราม 2",
+   "nameEn": "Central Park Rama II",
+   "lat": 13.664885,
+   "lng": 100.435821,
+   "area": 50930
+  },
+  {
+   "osm": "way/1251724240",
+   "cat": "park",
+   "name": "เดอะ สแตรนด์ ปาร์ค",
+   "nameEn": "The Strand Park",
+   "lat": 13.724059,
+   "lng": 100.579666,
+   "area": 511
+  },
+  {
+   "osm": "way/448113019",
+   "cat": "park",
+   "name": "โครงการป่าในกรุง",
+   "nameEn": "Pa Nai Krung Park",
+   "lat": 13.691713,
+   "lng": 100.703071,
+   "area": 23313,
+   "hours": "Tu-Su 09:00-16:00"
+  },
+  {
+   "osm": "node/3568027505",
+   "cat": "park",
+   "name": "็ต้นไม้รูปหัวใจ",
+   "nameEn": "Heart-shaped Tree",
+   "lat": 13.752703,
+   "lng": 100.489817,
+   "area": 0
+  },
+  {
+   "osm": "way/1307015527",
+   "cat": "track",
+   "name": "Honda Test Track",
+   "nameEn": "Honda Test Track",
+   "lat": 13.776834,
+   "lng": 100.799776,
+   "area": 48453
+  },
+  {
+   "osm": "way/1391346672",
+   "cat": "track",
+   "name": "ลู่วิ่งเล็ก",
+   "nameEn": "ลู่วิ่งเล็ก",
+   "lat": 13.757936,
+   "lng": 100.624777,
+   "area": 4473,
+   "sport": "running"
+  },
+  {
+   "osm": "relation/21436652",
+   "cat": "track",
+   "name": "สนามกรีฑาว่องประชานุกูล",
+   "nameEn": "สนามกรีฑาว่องประชานุกูล",
+   "lat": 13.734167,
+   "lng": 100.37066,
+   "area": 18006,
+   "sport": "running"
+  }
+ ]
+}

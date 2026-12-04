@@ -1,0 +1,291 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Rayong",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/14343572118",
+   "cat": "gym",
+   "name": "Fitness",
+   "nameEn": "Fitness",
+   "lat": 13.00256,
+   "lng": 101.44193
+  },
+  {
+   "osm": "way/659656373",
+   "cat": "gym",
+   "name": "Gym",
+   "nameEn": "Gym",
+   "lat": 12.640834,
+   "lng": 101.475709
+  },
+  {
+   "osm": "way/1412247270",
+   "cat": "gym",
+   "name": "KVIS Gym",
+   "nameEn": "KVIS Gym",
+   "lat": 12.999794,
+   "lng": 101.448051,
+   "sport": "running;weightlifting;cycling;benchpress"
+  },
+  {
+   "osm": "node/13319276361",
+   "cat": "gym",
+   "name": "บัฟฟ่าโล่ยิม",
+   "nameEn": "BUFFALO GYM",
+   "lat": 12.618869,
+   "lng": 101.403346,
+   "hours": "Mo-Fr 07:00-21:30",
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/1558975888",
+   "cat": "gym",
+   "name": "ศูนย์ฟิตเนส สนามกีฬากลางบ้านฉาง",
+   "nameEn": "ศูนย์ฟิตเนส สนามกีฬากลางบ้านฉาง",
+   "lat": 12.715757,
+   "lng": 101.056268
+  },
+  {
+   "osm": "way/778635693",
+   "cat": "gym",
+   "name": "สนามกีฬากลางจังหวัดระยอง",
+   "nameEn": "Rayong Provincial Sports Stadium",
+   "lat": 12.681074,
+   "lng": 101.236403,
+   "sport": "soccer;basketball;swimming;athletics;running;fitness;badminton;futsal;volleyball;multi"
+  },
+  {
+   "osm": "way/1558975886",
+   "cat": "gym",
+   "name": "สนามกีฬากลางบ้านฉาง",
+   "nameEn": "Ban Chang Municipality Stadium",
+   "lat": 12.71616,
+   "lng": 101.056375,
+   "sport": "soccer;basketball;swimming;running;athletics;fitness;futsal;ฟิตเนส;multi"
+  },
+  {
+   "osm": "way/1153252957",
+   "cat": "gym",
+   "name": "สนามกีฬาอำเภอวังจันทร์",
+   "nameEn": "สนามกีฬาอำเภอวังจันทร์",
+   "lat": 12.929129,
+   "lng": 101.527655,
+   "sport": "soccer;futsal;basketball;running;athletics;badminton;fitness;multi"
+  },
+  {
+   "osm": "node/13929057826",
+   "cat": "park",
+   "name": "Empty park",
+   "nameEn": "Empty park",
+   "lat": 12.68609,
+   "lng": 101.257898,
+   "area": 0
+  },
+  {
+   "osm": "way/799468430",
+   "cat": "park",
+   "name": "Song pee nong Riverside Park",
+   "nameEn": "Song pee nong Riverside Park",
+   "lat": 12.669056,
+   "lng": 101.28776,
+   "area": 16584
+  },
+  {
+   "osm": "way/1215935120",
+   "cat": "park",
+   "name": "ต้นก้ามปูยักษ์",
+   "nameEn": "Ton Kampoo Yak",
+   "lat": 12.768253,
+   "lng": 101.327999,
+   "area": 2717
+  },
+  {
+   "osm": "node/13946726041",
+   "cat": "park",
+   "name": "ลานจักรยาน",
+   "nameEn": "ลานจักรยาน",
+   "lat": 12.705415,
+   "lng": 101.149776,
+   "area": 0
+  },
+  {
+   "osm": "way/1135458747",
+   "cat": "park",
+   "name": "สวนชุมชนอำเภอวังจันทร์",
+   "nameEn": "สวนชุมชนอำเภอวังจันทร์",
+   "lat": 12.934173,
+   "lng": 101.520139,
+   "area": 259536,
+   "hours": "sunrise-sunset"
+  },
+  {
+   "osm": "node/4597491689",
+   "cat": "park",
+   "name": "สวนพฤกษชาติ​โสภา​ พิพิธภัณฑ์เรือนไทย",
+   "nameEn": "Sobha Botanical Garden and Thai House Museum",
+   "lat": 12.640152,
+   "lng": 101.422059,
+   "area": 0
+  },
+  {
+   "osm": "node/13994131190",
+   "cat": "park",
+   "name": "สวนรัชมังคลาภิเษก",
+   "nameEn": "สวนรัชมังคลาภิเษก",
+   "lat": 12.663338,
+   "lng": 101.308259,
+   "area": 0,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/778627335",
+   "cat": "park",
+   "name": "สวนริมน้ำ",
+   "nameEn": "สวนริมน้ำ",
+   "lat": 12.677058,
+   "lng": 101.279155,
+   "area": 14634
+  },
+  {
+   "osm": "way/1582840195",
+   "cat": "park",
+   "name": "สวนละไม",
+   "nameEn": "Suan Lamai",
+   "lat": 12.992503,
+   "lng": 101.432991,
+   "area": 909836
+  },
+  {
+   "osm": "way/168875940",
+   "cat": "park",
+   "name": "สวนศรีเมือง",
+   "nameEn": "Si Mueang Park",
+   "lat": 12.675688,
+   "lng": 101.27568,
+   "area": 116062
+  },
+  {
+   "osm": "way/770225370",
+   "cat": "park",
+   "name": "สวนสาธารณะ ลานโลมา เทศบาลบ้านเพ",
+   "nameEn": "สวนสาธารณะ ลานโลมา เทศบาลบ้านเพ",
+   "lat": 12.629912,
+   "lng": 101.446859,
+   "area": 8719
+  },
+  {
+   "osm": "way/770225369",
+   "cat": "park",
+   "name": "สวนสาธารณะ สถานีรายงานบ้านเพ",
+   "nameEn": "สวนสาธารณะ สถานีรายงานบ้านเพ",
+   "lat": 12.616988,
+   "lng": 101.422949,
+   "area": 259866
+  },
+  {
+   "osm": "way/471411052",
+   "cat": "park",
+   "name": "สวนสาธารณะชุมแสง",
+   "nameEn": "สวนสาธารณะชุมแสง",
+   "lat": 12.936379,
+   "lng": 101.525462,
+   "area": 45278,
+   "hours": "sunrise-sunset"
+  },
+  {
+   "osm": "node/13994131189",
+   "cat": "park",
+   "name": "สวนสาธารณะตลาดผลไม้ตะพง",
+   "nameEn": "สวนสาธารณะตลาดผลไม้ตะพง",
+   "lat": 12.647063,
+   "lng": 101.349675,
+   "area": 0,
+   "hours": "24/7"
+  },
+  {
+   "osm": "node/13994131193",
+   "cat": "park",
+   "name": "สวนสาธารณะลานหินขาว",
+   "nameEn": "สวนสาธารณะลานหินขาว",
+   "lat": 12.610993,
+   "lng": 101.384923,
+   "area": 0,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/753797113",
+   "cat": "park",
+   "name": "สวนสาธารณะอำเภอแกลง",
+   "nameEn": "สวนสาธารณะอำเภอแกลง",
+   "lat": 12.796346,
+   "lng": 101.656916,
+   "area": 55341
+  },
+  {
+   "osm": "way/801837425",
+   "cat": "park",
+   "name": "สวนสาธารณะเทศบาลเมืองมาบตาพุด",
+   "nameEn": "สวนสาธารณะเทศบาลเมืองมาบตาพุด",
+   "lat": 12.730549,
+   "lng": 101.123685,
+   "area": 37830
+  },
+  {
+   "osm": "way/268845774",
+   "cat": "park",
+   "name": "สวนสาธารณะแหลมเจริญ",
+   "nameEn": "Laem Charoen Park",
+   "lat": 12.656964,
+   "lng": 101.275565,
+   "area": 12742
+  },
+  {
+   "osm": "way/768834214",
+   "cat": "park",
+   "name": "สวนสาธารณะโขดปอ ชุมชนเนินพระ",
+   "nameEn": "สวนสาธารณะโขดปอ ชุมชนเนินพระ",
+   "lat": 12.673473,
+   "lng": 101.245232,
+   "area": 140562
+  },
+  {
+   "osm": "node/13994131192",
+   "cat": "park",
+   "name": "สวนสุขภาพตำบลเชิงเนิน",
+   "nameEn": "สวนสุขภาพตำบลเชิงเนิน",
+   "lat": 12.700224,
+   "lng": 101.292816,
+   "area": 0,
+   "hours": "Mo-Su 07:00-20:00"
+  },
+  {
+   "osm": "node/13994131191",
+   "cat": "park",
+   "name": "สวนสุขภาพเชิงเนิน",
+   "nameEn": "สวนสุขภาพเชิงเนิน",
+   "lat": 12.663542,
+   "lng": 101.304617,
+   "area": 0,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/801838708",
+   "cat": "park",
+   "name": "สวนสุขภาพเทศบาลบ้านฉาง",
+   "nameEn": "Ban Chang Fitness Park",
+   "lat": 12.716737,
+   "lng": 101.057396,
+   "area": 16866
+  },
+  {
+   "osm": "way/562943033",
+   "cat": "park",
+   "name": "สวนสุขภาพแและสนามเด็กเล่น เทศบาลตำบลบ้านปลวกแดง",
+   "nameEn": "สวนสุขภาพแและสนามเด็กเล่น เทศบาลตำบลบ้านปลวกแดง",
+   "lat": 12.971415,
+   "lng": 101.215812,
+   "area": 24353
+  }
+ ]
+}

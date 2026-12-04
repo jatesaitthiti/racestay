@@ -1,0 +1,153 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Songkhla",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1293589927",
+   "cat": "gym",
+   "name": "สนามกีฬากลางเทศบาลเมืองสะเดา",
+   "nameEn": "Sadao Stadium",
+   "lat": 6.643163,
+   "lng": 100.42082,
+   "sport": "soccer;athletics;running;fitness;futsal;multi"
+  },
+  {
+   "osm": "node/4368927595",
+   "cat": "gym",
+   "name": "แฮปปี้แบตมินตัน",
+   "nameEn": "แฮปปี้แบตมินตัน",
+   "lat": 7.003873,
+   "lng": 100.487149
+  },
+  {
+   "osm": "way/1334522331",
+   "cat": "park",
+   "name": "Sangsri Small Park",
+   "nameEn": "Sangsri Small Park",
+   "lat": 7.011195,
+   "lng": 100.473913,
+   "area": 1290
+  },
+  {
+   "osm": "node/10861613510",
+   "cat": "park",
+   "name": "Sankalakhiri National Park",
+   "nameEn": "Sankalakhiri National Park",
+   "lat": 6.326056,
+   "lng": 100.923021,
+   "area": 0
+  },
+  {
+   "osm": "relation/4471334",
+   "cat": "park",
+   "name": "Sculpture Park",
+   "nameEn": "Sculpture Park",
+   "lat": 7.21292,
+   "lng": 100.588513,
+   "area": 76102
+  },
+  {
+   "osm": "node/4713521335",
+   "cat": "park",
+   "name": "คลองหินขาว",
+   "nameEn": "คลองหินขาว",
+   "lat": 6.635765,
+   "lng": 101.080899,
+   "area": 0
+  },
+  {
+   "osm": "node/10159163701",
+   "cat": "park",
+   "name": "บ้านไร่ทองคำ | BANRAITHONGKHAM",
+   "nameEn": "บ้านไร่ทองคำ | BANRAITHONGKHAM",
+   "lat": 7.077808,
+   "lng": 100.463843,
+   "area": 0,
+   "web": "https://fb.com/banraithongkham",
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/858795538",
+   "cat": "park",
+   "name": "ลานนกยูง",
+   "nameEn": "ลานนกยูง",
+   "lat": 7.007795,
+   "lng": 100.498638,
+   "area": 384
+  },
+  {
+   "osm": "way/1293578304",
+   "cat": "park",
+   "name": "สวนคลองเขาแก้ว",
+   "nameEn": "สวนคลองเขาแก้ว",
+   "lat": 6.680197,
+   "lng": 100.322509,
+   "area": 158064
+  },
+  {
+   "osm": "node/1662776329",
+   "cat": "park",
+   "name": "สวนประวัติศาสตร์ พลเอก เปรม ติณสูลานนท์ สงขลา",
+   "nameEn": "สวนประวัติศาสตร์ พลเอก เปรม ติณสูลานนท์ สงขลา",
+   "lat": 7.148051,
+   "lng": 100.562057,
+   "area": 0
+  },
+  {
+   "osm": "way/1550382928",
+   "cat": "park",
+   "name": "สวนสองทะเล",
+   "nameEn": "Song Thale Park",
+   "lat": 7.226756,
+   "lng": 100.577531,
+   "area": 488
+  },
+  {
+   "osm": "way/499047184",
+   "cat": "park",
+   "name": "สวนสาธารณะเทศบาลนครหาดใหญ่",
+   "nameEn": "Hat Yai City Municipality Park",
+   "lat": 7.042524,
+   "lng": 100.511679,
+   "area": 2298336
+  },
+  {
+   "osm": "way/1004608930",
+   "cat": "park",
+   "name": "สวนสาธารณะเมืองสงขลา",
+   "nameEn": "สวนสาธารณะเมืองสงขลา",
+   "lat": 7.210657,
+   "lng": 100.59807,
+   "area": 30410
+  },
+  {
+   "osm": "way/243244848",
+   "cat": "park",
+   "name": "สวนสาธารณะเมืองสงขลา​",
+   "nameEn": "Songkhla City Park",
+   "lat": 7.210726,
+   "lng": 100.597445,
+   "area": 260651,
+   "sport": "golf"
+  },
+  {
+   "osm": "way/557382297",
+   "cat": "park",
+   "name": "สวนหย่อมศรีภูวนาถ",
+   "nameEn": "สวนหย่อมศรีภูวนาถ",
+   "lat": 6.998585,
+   "lng": 100.477098,
+   "area": 1571
+  },
+  {
+   "osm": "way/991624754",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 80 พรรษา สงขลา",
+   "nameEn": "สวนเฉลิมพระเกียรติ 80 พรรษา สงขลา",
+   "lat": 7.21854,
+   "lng": 100.582,
+   "area": 14279
+  }
+ ]
+}

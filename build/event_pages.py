@@ -10,6 +10,7 @@ it, an event may list team-curated hotel cards from data/hotels/{slug}.json
 import html
 import json
 import math
+import places
 import re
 from datetime import date, timedelta
 from pathlib import Path
@@ -23,7 +24,7 @@ HOTELS_DIR = ROOT / "data" / "hotels"
 # on-foot routes hotel -> venue, cached by build/fetch_walks.py (the build itself stays offline)
 WALKS = json.loads((ROOT / "data" / "walks.json").read_text(encoding="utf-8")).get("routes", {}) if (ROOT / "data" / "walks.json").exists() else {}
 WALK_MAX_S = 30 * 60  # past a 30-minute walk the card says "by road" and drops the walk strip
-CSS_V, JS_V = "110", "35"
+CSS_V, JS_V = "111", "35"
 STAY22_AID = "affiliateid"  # placeholder until the real Stay22 partner ID is issued
 
 # athlete facilities the team confirms by phone; a card shows only those confirmed "yes"
@@ -503,6 +504,12 @@ def render(ev, nav, foot):
     panel = statpanel(ev, d, start, finish, same, finish_tbc, zone_th, zone_en, date_th)
     H = headlines(ev)
     stay_html = staycard(ev, d, start, finish, same, finish_tbc, sf_same, city)
+    lbl_en = {"tri": "transition", "hyrox": "venue"}.get(ev["sport"], "start")
+    train = places.race_section(city, d["lat"], d["lng"], spot, lbl_en) if d.get("lat") else ""
+    train_html = (f'\n<div class="band tone-white"><div class="in sec banded">\n'
+                  f'  <div class="seclabel"><span class="n" data-th="ซ้อมและฟื้นตัว" data-en="Train &amp; recover">ซ้อมและฟื้นตัว</span>'
+                  f'{bi("h2", f"ใกล้{spot}: ที่วิ่งเบา ฟิตเนส และที่ฟื้นตัว", f"Near the {lbl_en}: easy runs, gyms and recovery")}</div>\n'
+                  f'{train}</div></div>\n') if train else ""
     body = f"""<div class="band herodark"><div class="in"><div class="crumb"><a href="index.html" data-th="← งานกีฬาทั้งหมด" data-en="← All events">← งานกีฬาทั้งหมด</a></div></div></div>
 
 <div class="band herodark"><div class="in phero">
@@ -533,7 +540,7 @@ def render(ev, nav, foot):
 <div class="band stay tone-mint"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="ที่พัก" data-en="Stay">ที่พัก</span>{bi("h2", *H[2])}</div>
 {stay_html}</div></div>
-
+{train_html}
 <div class="band tone-paper2"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="การเดินทาง" data-en="Transit">การเดินทาง</span>{bi("h2", *H[3])}</div>
   <div class="table-wrap"><table>

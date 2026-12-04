@@ -1,0 +1,1059 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Chonburi",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1206787941",
+   "cat": "gym",
+   "name": "93 Muay Thai Gym",
+   "nameEn": "93 Muay Thai Gym",
+   "lat": 12.93053,
+   "lng": 100.89016
+  },
+  {
+   "osm": "node/3722703125",
+   "cat": "gym",
+   "name": "@ Fitness Centre",
+   "nameEn": "@ Fitness Centre",
+   "lat": 12.94584,
+   "lng": 100.888526
+  },
+  {
+   "osm": "node/4388578790",
+   "cat": "gym",
+   "name": "A+LifeFitness",
+   "nameEn": "A+LifeFitness",
+   "lat": 13.418003,
+   "lng": 100.99934,
+   "web": "https://www.facebook.com/APlusLifeFitness/",
+   "hours": "Mo-Fr 08:00-22:00; Sa,Su 08:00-21:00"
+  },
+  {
+   "osm": "way/1207107800",
+   "cat": "gym",
+   "name": "Adam's Fitness",
+   "nameEn": "Adam's Fitness",
+   "lat": 12.93229,
+   "lng": 100.894703,
+   "hours": "08:00-24:00"
+  },
+  {
+   "osm": "way/191886983",
+   "cat": "gym",
+   "name": "Ambassador City Sports Centre",
+   "nameEn": "Ambassador City Sports Centre",
+   "lat": 12.840094,
+   "lng": 100.909509,
+   "web": "http://www.ambassadorcityjomtien.com/health.php",
+   "hours": "Mo-Su 07:00-22:00",
+   "sport": "fitness;badminton;squash;tennis;table_tennis;swimming"
+  },
+  {
+   "osm": "node/3467542887",
+   "cat": "gym",
+   "name": "Apple Fitness",
+   "nameEn": "Apple Fitness",
+   "lat": 12.92583,
+   "lng": 100.872369,
+   "web": "http://www.pattayaapple.com"
+  },
+  {
+   "osm": "node/12069515998",
+   "cat": "gym",
+   "name": "Battle & Conquer Gym",
+   "nameEn": "Battle & Conquer Gym",
+   "lat": 12.914311,
+   "lng": 100.866558
+  },
+  {
+   "osm": "way/337151311",
+   "cat": "gym",
+   "name": "Castra Praetoria Gym & Fitness",
+   "nameEn": "Castra Praetoria Gym & Fitness",
+   "lat": 12.909237,
+   "lng": 100.917589,
+   "web": "http://www.thecastra.com/",
+   "hours": "Mo-Fr 07:00-21:00; Sa-Su 09:00-18:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/401376795",
+   "cat": "gym",
+   "name": "Chob Gym",
+   "nameEn": "Chob Gym",
+   "lat": 12.924338,
+   "lng": 100.933815,
+   "web": "https://www.facebook.com/ChobYim",
+   "hours": "10:00-21:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/3722669799",
+   "cat": "gym",
+   "name": "DFiT Fitness Centre",
+   "nameEn": "DFiT Fitness Centre",
+   "lat": 12.950609,
+   "lng": 100.885019,
+   "web": "https://www.facebook.com/DfitDusitThaniPattaya"
+  },
+  {
+   "osm": "node/3560283637",
+   "cat": "gym",
+   "name": "Euro Club",
+   "nameEn": "Euro Club",
+   "lat": 12.885205,
+   "lng": 100.912356,
+   "sport": "fitness;swimming;badminton"
+  },
+  {
+   "osm": "way/343750036",
+   "cat": "gym",
+   "name": "FITZ Club",
+   "nameEn": "FITZ Club",
+   "lat": 12.92234,
+   "lng": 100.864447,
+   "web": "https://www.royalwingsuites.com/leisure/fitz-club",
+   "sport": "fitness;table_tennis;squash;swimming"
+  },
+  {
+   "osm": "node/3450816427",
+   "cat": "gym",
+   "name": "Fairtex",
+   "nameEn": "Fairtex",
+   "lat": 12.951553,
+   "lng": 100.889882,
+   "web": "https://www.fairtexpattaya.com/",
+   "sport": "fitness;climbing;tennis;boxing;swimming;basketball"
+  },
+  {
+   "osm": "node/7858166218",
+   "cat": "gym",
+   "name": "Fitbok Health Club",
+   "nameEn": "Fitbok Health Club",
+   "lat": 13.33582,
+   "lng": 100.942527,
+   "hours": "Mo-Fr 07:00-22:00, Sa-Su 08:00-20:00",
+   "sport": "fitness;exercise;yoga;crossfit;dancing;weightlifting;running;bicycle"
+  },
+  {
+   "osm": "node/4187156228",
+   "cat": "gym",
+   "name": "Fitness First",
+   "nameEn": "Fitness First",
+   "lat": 13.33589,
+   "lng": 100.969518,
+   "web": "https://www.fitnessfirst.co.th/en-GB/clubs/centralplaza-chonburi/",
+   "brand": "Fitness First"
+  },
+  {
+   "osm": "node/3722675268",
+   "cat": "gym",
+   "name": "Fitness One",
+   "nameEn": "Fitness One",
+   "lat": 12.945769,
+   "lng": 100.886139,
+   "web": "http://www.a-onehotel.com/pattaya/fitness-gym.html",
+   "hours": "10:00-23:00"
+  },
+  {
+   "osm": "node/4189693857",
+   "cat": "gym",
+   "name": "Fitness7 Pattaya",
+   "nameEn": "Fitness7 Pattaya",
+   "lat": 12.929549,
+   "lng": 100.881627,
+   "web": "http://fitness7.co.th/"
+  },
+  {
+   "osm": "node/6848140680",
+   "cat": "gym",
+   "name": "Fly Art",
+   "nameEn": "Fly Art",
+   "lat": 13.34033,
+   "lng": 100.965081,
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1393204240",
+   "cat": "gym",
+   "name": "Gym",
+   "nameEn": "Gym",
+   "lat": 12.898606,
+   "lng": 100.880175,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/4076346478",
+   "cat": "gym",
+   "name": "Hansoo Gym",
+   "nameEn": "Hansoo Gym",
+   "lat": 12.946505,
+   "lng": 100.978716,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/1602068388",
+   "cat": "gym",
+   "name": "Hard Body Gym",
+   "nameEn": "Hard Body Gym",
+   "lat": 12.897508,
+   "lng": 100.869479,
+   "hours": "08:30-20:30",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/4209116865",
+   "cat": "gym",
+   "name": "Henry Fitness",
+   "nameEn": "Henry Fitness",
+   "lat": 12.923576,
+   "lng": 100.910755,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/323818997",
+   "cat": "gym",
+   "name": "Human Strong Gym",
+   "nameEn": "Human Strong Gym",
+   "lat": 12.914793,
+   "lng": 100.861047
+  },
+  {
+   "osm": "node/11178277205",
+   "cat": "gym",
+   "name": "Hypoxi",
+   "nameEn": "Hypoxi",
+   "lat": 12.936171,
+   "lng": 100.90365,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/3459047177",
+   "cat": "gym",
+   "name": "International Fitness Gym",
+   "nameEn": "International Fitness Gym",
+   "lat": 12.92582,
+   "lng": 100.884429,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/337151313",
+   "cat": "gym",
+   "name": "James Gym",
+   "nameEn": "James Gym",
+   "lat": 12.907218,
+   "lng": 100.906781,
+   "hours": "Mo-Su 07:00-00:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/11178277202",
+   "cat": "gym",
+   "name": "Jetts Fitness",
+   "nameEn": "Jetts Fitness",
+   "lat": 12.935997,
+   "lng": 100.903967,
+   "brand": "Jetts Fitness"
+  },
+  {
+   "osm": "node/3724596730",
+   "cat": "gym",
+   "name": "Life Fitness @ Centara Grand Mirage",
+   "nameEn": "Life Fitness @ Centara Grand Mirage",
+   "lat": 12.959406,
+   "lng": 100.885128
+  },
+  {
+   "osm": "node/3723577977",
+   "cat": "gym",
+   "name": "Mantra Pura Fitness",
+   "nameEn": "Mantra Pura Fitness",
+   "lat": 12.949243,
+   "lng": 100.896491
+  },
+  {
+   "osm": "way/1201737977",
+   "cat": "gym",
+   "name": "Max Gym & Fitness Pattaya",
+   "nameEn": "Max Gym & Fitness Pattaya",
+   "lat": 12.928278,
+   "lng": 100.890101
+  },
+  {
+   "osm": "node/13286849115",
+   "cat": "gym",
+   "name": "Maxi Fit",
+   "nameEn": "Maxi Fit",
+   "lat": 12.922575,
+   "lng": 100.911009
+  },
+  {
+   "osm": "way/322203175",
+   "cat": "gym",
+   "name": "PRS Fitness",
+   "nameEn": "PRS Fitness",
+   "lat": 12.917902,
+   "lng": 100.879131,
+   "web": "https://th-th.facebook.com/PRSfitness",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/1603325127",
+   "cat": "gym",
+   "name": "Paragon Gym",
+   "nameEn": "Paragon Gym",
+   "lat": 12.897843,
+   "lng": 100.873437,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/429287346",
+   "cat": "gym",
+   "name": "Pattaya Tennis International Club",
+   "nameEn": "Pattaya Tennis International Club",
+   "lat": 12.897438,
+   "lng": 100.949495,
+   "sport": "tennis;fitness"
+  },
+  {
+   "osm": "node/11219275404",
+   "cat": "gym",
+   "name": "Plus Sports Club",
+   "nameEn": "Plus Sports Club",
+   "lat": 12.929547,
+   "lng": 100.885978
+  },
+  {
+   "osm": "node/3254858024",
+   "cat": "gym",
+   "name": "Pure Pure Fitness",
+   "nameEn": "Pure Pure Fitness",
+   "lat": 12.917409,
+   "lng": 100.893236,
+   "web": "https://www.facebook.com/purepurefitness",
+   "hours": "07:30-24:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/6841600537",
+   "cat": "gym",
+   "name": "R1 Life",
+   "nameEn": "R1 Life",
+   "lat": 12.668781,
+   "lng": 100.915807
+  },
+  {
+   "osm": "node/1584471059",
+   "cat": "gym",
+   "name": "Refresh Fitness Club",
+   "nameEn": "Refresh Fitness Club",
+   "lat": 12.914551,
+   "lng": 100.87194,
+   "hours": "Mo-Sa 08:00-22:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/3631911279",
+   "cat": "gym",
+   "name": "Royal Garden Gym",
+   "nameEn": "Royal Garden Gym",
+   "lat": 12.929144,
+   "lng": 100.878254,
+   "sport": "fitness;tennis"
+  },
+  {
+   "osm": "node/6841600531",
+   "cat": "gym",
+   "name": "SAHARAT FINESS",
+   "nameEn": "SAHARAT FINESS",
+   "lat": 12.668481,
+   "lng": 100.91665
+  },
+  {
+   "osm": "node/4077862746",
+   "cat": "gym",
+   "name": "Sanit Sports Club",
+   "nameEn": "Sanit Sports Club",
+   "lat": 12.942702,
+   "lng": 100.973023,
+   "web": "http://sanitsportclub.com/",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/11080809405",
+   "cat": "gym",
+   "name": "Smart fitness Co.,LTD",
+   "nameEn": "Smart fitness Co.,LTD",
+   "lat": 12.910679,
+   "lng": 100.86387,
+   "hours": "Mo-Sa 09:00-18:00"
+  },
+  {
+   "osm": "node/11187620116",
+   "cat": "gym",
+   "name": "Sun Fitness",
+   "nameEn": "Sun Fitness",
+   "lat": 12.932533,
+   "lng": 100.886654
+  },
+  {
+   "osm": "way/307546387",
+   "cat": "gym",
+   "name": "Tenerife Sport Point",
+   "nameEn": "Tenerife Sport Point",
+   "lat": 12.90269,
+   "lng": 100.894127,
+   "web": "https://www.sportpoint.center/",
+   "sport": "fitness;swimming"
+  },
+  {
+   "osm": "node/11923141663",
+   "cat": "gym",
+   "name": "The Best Fitness",
+   "nameEn": "The Best Fitness",
+   "lat": 12.720314,
+   "lng": 100.887569
+  },
+  {
+   "osm": "way/1209969984",
+   "cat": "gym",
+   "name": "The Brick breaktobuild",
+   "nameEn": "The Brick breaktobuild",
+   "lat": 12.940837,
+   "lng": 100.891462
+  },
+  {
+   "osm": "node/417324409",
+   "cat": "gym",
+   "name": "Tony's Fitness",
+   "nameEn": "Tony's Fitness",
+   "lat": 12.92329,
+   "lng": 100.882527,
+   "web": "http://www.tonydisco.com/Fitness.html",
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/400963191",
+   "cat": "gym",
+   "name": "Universe Gym",
+   "nameEn": "Universe Gym",
+   "lat": 12.935039,
+   "lng": 100.899532,
+   "web": "https://www.universegympattaya.net/",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/3722713697",
+   "cat": "gym",
+   "name": "Z Fitness",
+   "nameEn": "Z Fitness",
+   "lat": 12.970601,
+   "lng": 100.895436,
+   "web": "http://www.thezignhotel.com/thezignhotel/spa_fitness/z-fitness/",
+   "hours": "07:00-23:00"
+  },
+  {
+   "osm": "node/6821276699",
+   "cat": "gym",
+   "name": "ซิตี้ยิม",
+   "nameEn": "City Gym",
+   "lat": 13.164386,
+   "lng": 100.932731
+  },
+  {
+   "osm": "node/9899720717",
+   "cat": "gym",
+   "name": "บ้านไร่ Badminton Bangsaen",
+   "nameEn": "บ้านไร่ Badminton Bangsaen",
+   "lat": 13.292401,
+   "lng": 100.922299
+  },
+  {
+   "osm": "way/1368909026",
+   "cat": "gym",
+   "name": "ผาแดงสปอร์ตคลับ",
+   "nameEn": "Pha Daeng sports club",
+   "lat": 13.140133,
+   "lng": 100.912463
+  },
+  {
+   "osm": "node/6672842785",
+   "cat": "gym",
+   "name": "พนัสยิม",
+   "nameEn": "พนัสยิม",
+   "lat": 13.450799,
+   "lng": 101.175671
+  },
+  {
+   "osm": "node/6694377932",
+   "cat": "gym",
+   "name": "ฟิตเนส สวนสาธารณะ แหลมฉบัง",
+   "nameEn": "ฟิตเนส สวนสาธารณะ แหลมฉบัง",
+   "lat": 13.084016,
+   "lng": 100.923391,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/756916772",
+   "cat": "gym",
+   "name": "ฟิตเนสไลฟ์สไตล์ ศรีราชานคร",
+   "nameEn": "Fitness Lifestyle SrirachaNakhon",
+   "lat": 13.168383,
+   "lng": 100.929686
+  },
+  {
+   "osm": "way/1322055915",
+   "cat": "gym",
+   "name": "ศูนย์กีฬาแห่งชาติภาคตะวันออก",
+   "nameEn": "ศูนย์กีฬาแห่งชาติภาคตะวันออก",
+   "lat": 12.888899,
+   "lng": 100.922919,
+   "sport": "soccer;basketball;athletics;running;fitness;swimming;table_tennis;tennis;futsal;volleyball;horse_racing;badminton;cycling;billiards;gymnastics;equestrian;softball;handball;yoga;chess;multi;baseball"
+  },
+  {
+   "osm": "way/412515679",
+   "cat": "gym",
+   "name": "ศูนย์พัฒนาส่งเสริมสุขภาพ เทศบาลเมืองศรีราชา",
+   "nameEn": "ศูนย์พัฒนาส่งเสริมสุขภาพ เทศบาลเมืองศรีราชา",
+   "lat": 13.173616,
+   "lng": 100.927559
+  },
+  {
+   "osm": "way/1292554653",
+   "cat": "gym",
+   "name": "สนามกีฬาเทศบาลเมืองแสนสุข",
+   "nameEn": "Saensuk Municipal Sport Center",
+   "lat": 13.301091,
+   "lng": 100.922688,
+   "sport": "soccer;basketball;athletics;running;fitness;swimming;multi"
+  },
+  {
+   "osm": "node/5412163624",
+   "cat": "gym",
+   "name": "ไทยเวคพาร์ค - พัทยา",
+   "nameEn": "THAI WAKE PARK - Pattaya",
+   "lat": 12.952668,
+   "lng": 100.95556,
+   "web": "https://www.thaiwakepark.com/",
+   "hours": "Mo-Su 09:00-22:30",
+   "sport": "wakeboarding;water_ski"
+  },
+  {
+   "osm": "node/13712957784",
+   "cat": "park",
+   "name": "BAAN MAE pool villa",
+   "nameEn": "BAAN MAE pool villa",
+   "lat": 12.717581,
+   "lng": 100.980548,
+   "area": 0,
+   "web": "https://www.facebook.com/messages/t/61575126123290/"
+  },
+  {
+   "osm": "way/205723687",
+   "cat": "park",
+   "name": "Ban Plai",
+   "nameEn": "Ban Plai",
+   "lat": 12.919285,
+   "lng": 100.932711,
+   "area": 37893
+  },
+  {
+   "osm": "way/756277970",
+   "cat": "park",
+   "name": "Banbung park",
+   "nameEn": "Banbung park",
+   "lat": 13.317304,
+   "lng": 101.10377,
+   "area": 27483
+  },
+  {
+   "osm": "way/753197298",
+   "cat": "park",
+   "name": "Banglamung park",
+   "nameEn": "Banglamung park",
+   "lat": 13.045039,
+   "lng": 100.929377,
+   "area": 16609
+  },
+  {
+   "osm": "way/821496876",
+   "cat": "park",
+   "name": "Casalunar Paradiso Park",
+   "nameEn": "Casalunar Paradiso Park",
+   "lat": 13.250603,
+   "lng": 100.930295,
+   "area": 23822
+  },
+  {
+   "osm": "way/558970678",
+   "cat": "park",
+   "name": "Exercise Amusement park",
+   "nameEn": "Exercise Amusement park",
+   "lat": 13.118466,
+   "lng": 100.912068,
+   "area": 30608
+  },
+  {
+   "osm": "way/185954100",
+   "cat": "park",
+   "name": "Health Park",
+   "nameEn": "Health Park",
+   "lat": 12.9222,
+   "lng": 100.936799,
+   "area": 34298
+  },
+  {
+   "osm": "way/196497139",
+   "cat": "park",
+   "name": "Khao Mai kaeo Park",
+   "nameEn": "Khao Mai kaeo Park",
+   "lat": 12.958831,
+   "lng": 101.038574,
+   "area": 13292
+  },
+  {
+   "osm": "way/976830934",
+   "cat": "park",
+   "name": "Maneerin Park",
+   "nameEn": "Maneerin Park",
+   "lat": 13.269567,
+   "lng": 100.959241,
+   "area": 5746
+  },
+  {
+   "osm": "way/976831772",
+   "cat": "park",
+   "name": "Maneerin park",
+   "nameEn": "Maneerin park",
+   "lat": 13.270251,
+   "lng": 100.962011,
+   "area": 3528
+  },
+  {
+   "osm": "way/180802925",
+   "cat": "park",
+   "name": "Phornprapha Botanic Garden",
+   "nameEn": "Phornprapha Botanic Garden",
+   "lat": 12.919431,
+   "lng": 100.987091,
+   "area": 12429
+  },
+  {
+   "osm": "way/753197093",
+   "cat": "park",
+   "name": "Taksin nation park",
+   "nameEn": "Taksin nation park",
+   "lat": 13.046005,
+   "lng": 100.928175,
+   "area": 23447
+  },
+  {
+   "osm": "node/10790760978",
+   "cat": "park",
+   "name": "WinsVideo",
+   "nameEn": "WinsVideo",
+   "lat": 13.509605,
+   "lng": 101.231982,
+   "area": 0
+  },
+  {
+   "osm": "way/1107299893",
+   "cat": "park",
+   "name": "recreation ground",
+   "nameEn": "recreation ground",
+   "lat": 13.302767,
+   "lng": 100.913164,
+   "area": 669
+  },
+  {
+   "osm": "node/7500434348",
+   "cat": "park",
+   "name": "บ้านสวนบุญ",
+   "nameEn": "บ้านสวนบุญ",
+   "lat": 12.800767,
+   "lng": 100.969787,
+   "area": 0
+  },
+  {
+   "osm": "way/40443539",
+   "cat": "park",
+   "name": "พระจุฑาธุชราชฐาน",
+   "nameEn": "Phra Chudadhuj Palace",
+   "lat": 13.14909,
+   "lng": 100.818436,
+   "area": 129676
+  },
+  {
+   "osm": "way/1507795471",
+   "cat": "park",
+   "name": "พระราชานุสาวรีย์สมเด็จพระศรีสวรินทิราบรมราชเทวี พระพันวัสสาอัยยิกาเจ้า",
+   "nameEn": "พระราชานุสาวรีย์สมเด็จพระศรีสวรินทิราบรมราชเทวี พระพันวัสสาอัยยิกาเจ้า",
+   "lat": 13.162325,
+   "lng": 100.917915,
+   "area": 5951
+  },
+  {
+   "osm": "node/12843444585",
+   "cat": "park",
+   "name": "ริมอ่างเก็บน้ำ บางพระ",
+   "nameEn": "ริมอ่างเก็บน้ำ บางพระ",
+   "lat": 13.226266,
+   "lng": 100.972365,
+   "area": 0
+  },
+  {
+   "osm": "way/479830042",
+   "cat": "park",
+   "name": "ลานคนเมือง สวนสาธารณะจังหวัดชลบุรี",
+   "nameEn": "Chon Buri Khon Muang Public Park",
+   "lat": 13.332274,
+   "lng": 100.947871,
+   "area": 64635
+  },
+  {
+   "osm": "way/1563895372",
+   "cat": "park",
+   "name": "ลานเฉลิมพระเกียรติ",
+   "nameEn": "ลานเฉลิมพระเกียรติ",
+   "lat": 13.359791,
+   "lng": 100.984392,
+   "area": 9826
+  },
+  {
+   "osm": "way/754473900",
+   "cat": "park",
+   "name": "สวน 50 ปี เทา-ทอง",
+   "nameEn": "สวน 50 ปี เทา-ทอง",
+   "lat": 13.280666,
+   "lng": 100.926692,
+   "area": 6687
+  },
+  {
+   "osm": "way/479666633",
+   "cat": "park",
+   "name": "สวนตำหนักน้ำ",
+   "nameEn": "Suan Tamnaknam",
+   "lat": 13.364027,
+   "lng": 100.978464,
+   "area": 76017
+  },
+  {
+   "osm": "way/479832896",
+   "cat": "park",
+   "name": "สวนท่านนารถ",
+   "nameEn": "Suan Than Nat",
+   "lat": 13.337927,
+   "lng": 100.96435,
+   "area": 53810
+  },
+  {
+   "osm": "way/753886651",
+   "cat": "park",
+   "name": "สวนนันทนาการ",
+   "nameEn": "สวนนันทนาการ",
+   "lat": 13.275421,
+   "lng": 100.927608,
+   "area": 101400
+  },
+  {
+   "osm": "way/708033347",
+   "cat": "park",
+   "name": "สวนพระพรหม เครือสหพัฒน์",
+   "nameEn": "สวนพระพรหม เครือสหพัฒน์",
+   "lat": 13.099883,
+   "lng": 100.966803,
+   "area": 32091
+  },
+  {
+   "osm": "node/14234237774",
+   "cat": "park",
+   "name": "สวนลูกแก้ว",
+   "nameEn": "SuanLookkaew",
+   "lat": 13.206617,
+   "lng": 101.028589,
+   "area": 0,
+   "hours": "Mo-Fr 09.00-16.00"
+  },
+  {
+   "osm": "way/761759788",
+   "cat": "park",
+   "name": "สวนสาธารณะ",
+   "nameEn": "สวนสาธารณะ",
+   "lat": 13.167777,
+   "lng": 100.92593,
+   "area": 9668
+  },
+  {
+   "osm": "way/734409371",
+   "cat": "park",
+   "name": "สวนสาธารณะ ชุมพลทหารเรือ",
+   "nameEn": "สวนสาธารณะ ชุมพลทหารเรือ",
+   "lat": 12.75844,
+   "lng": 100.87958,
+   "area": 14411
+  },
+  {
+   "osm": "way/734168059",
+   "cat": "park",
+   "name": "สวนสาธารณะ นาวิกโยธิน",
+   "nameEn": "สวนสาธารณะ นาวิกโยธิน",
+   "lat": 12.674073,
+   "lng": 100.888658,
+   "area": 48867
+  },
+  {
+   "osm": "way/732640790",
+   "cat": "park",
+   "name": "สวนสาธารณะ เทศบาลตำบลเสม็ด",
+   "nameEn": "สวนสาธารณะ เทศบาลตำบลเสม็ด",
+   "lat": 13.332285,
+   "lng": 100.954355,
+   "area": 5170
+  },
+  {
+   "osm": "way/734168587",
+   "cat": "park",
+   "name": "สวนสาธารณะชุมชนบางเสร่",
+   "nameEn": "Bang Saray community park",
+   "lat": 12.766088,
+   "lng": 100.894279,
+   "area": 43487
+  },
+  {
+   "osm": "way/115752729",
+   "cat": "park",
+   "name": "สวนสาธารณะพนัสนิคม",
+   "nameEn": "สวนสาธารณะพนัสนิคม",
+   "lat": 13.445463,
+   "lng": 101.178428,
+   "area": 60227
+  },
+  {
+   "osm": "way/367065568",
+   "cat": "park",
+   "name": "สวนสาธารณะลานโพธิ์",
+   "nameEn": "Lan Pho Park",
+   "lat": 12.973886,
+   "lng": 100.905544,
+   "area": 24672,
+   "hours": "Mo-Su 04:00-22:00"
+  },
+  {
+   "osm": "way/734099599",
+   "cat": "park",
+   "name": "สวนสาธารณะหนองตะเคียน",
+   "nameEn": "สวนสาธารณะหนองตะเคียน",
+   "lat": 12.668595,
+   "lng": 100.89883,
+   "area": 426755,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/1340213451",
+   "cat": "park",
+   "name": "สวนสาธารณะหนองโพรง",
+   "nameEn": "Nong Phrong Park",
+   "lat": 12.884577,
+   "lng": 100.887035,
+   "area": 18117
+  },
+  {
+   "osm": "way/276509808",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ ร.9",
+   "nameEn": "สวนสาธารณะเฉลิมพระเกียรติ ร.9",
+   "lat": 13.337246,
+   "lng": 100.95657,
+   "area": 175341,
+   "hours": "Mo-Su 06:00-20:00"
+  },
+  {
+   "osm": "way/734167491",
+   "cat": "park",
+   "name": "สวนสาธารณะเพชรเกล็ดแก้ว",
+   "nameEn": "สวนสาธารณะเพชรเกล็ดแก้ว",
+   "lat": 12.753637,
+   "lng": 100.863804,
+   "area": 193207
+  },
+  {
+   "osm": "way/338453011",
+   "cat": "park",
+   "name": "สวนสาธารณะเพื่อส่งเสริมการท่องเที่ยวหาดบางแสนล่าง (หาดวอนนภา)",
+   "nameEn": "Bang Saen Lower Beach Public Park",
+   "lat": 13.270187,
+   "lng": 100.922697,
+   "area": 23522
+  },
+  {
+   "osm": "way/146735310",
+   "cat": "park",
+   "name": "สวนสาธารณะเมืองพัทยา",
+   "nameEn": "Pattaya City Park",
+   "lat": 12.886143,
+   "lng": 100.922078,
+   "area": 61605
+  },
+  {
+   "osm": "way/479861041",
+   "cat": "park",
+   "name": "สวนสุขภาพ",
+   "nameEn": "สวนสุขภาพ",
+   "lat": 13.208452,
+   "lng": 100.934981,
+   "area": 60971
+  },
+  {
+   "osm": "way/296528242",
+   "cat": "park",
+   "name": "สวนสุรศักดิ์มนตรี",
+   "nameEn": "Surasak Montri Public Park",
+   "lat": 13.171069,
+   "lng": 100.925308,
+   "area": 99060
+  },
+  {
+   "osm": "way/329818676",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ",
+   "nameEn": "Chaloem Phra Kiat Park",
+   "lat": 12.915854,
+   "lng": 100.868756,
+   "area": 330124
+  },
+  {
+   "osm": "way/762204186",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ ร.๙",
+   "nameEn": "Chaloem Prakiarti Rama 9 Park",
+   "lat": 13.362651,
+   "lng": 100.984107,
+   "area": 27062,
+   "hours": "24/7"
+  },
+  {
+   "osm": "relation/7088463",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติราชินี 60 พรรษา",
+   "nameEn": "Chaloem Phra Kiat Rachini Park",
+   "lat": 13.343336,
+   "lng": 100.948238,
+   "area": 62100
+  },
+  {
+   "osm": "way/1510458427",
+   "cat": "park",
+   "name": "สวนเซียนซือ",
+   "nameEn": "สวนเซียนซือ",
+   "lat": 13.311265,
+   "lng": 101.113575,
+   "area": 1321
+  },
+  {
+   "osm": "way/761763286",
+   "cat": "park",
+   "name": "สวนเทศบาลเมืองศรีราชา",
+   "nameEn": "สวนเทศบาลเมืองศรีราชา",
+   "lat": 13.163599,
+   "lng": 100.921618,
+   "area": 15533
+  },
+  {
+   "osm": "way/734099600",
+   "cat": "park",
+   "name": "สวนแฮปปี้",
+   "nameEn": "สวนแฮปปี้",
+   "lat": 12.660913,
+   "lng": 100.91977,
+   "area": 245830
+  },
+  {
+   "osm": "node/14235653737",
+   "cat": "park",
+   "name": "สวนไดโนเสาร์พัทยา",
+   "nameEn": "Pattaya​ Dinosaur Kingdom",
+   "lat": 12.961847,
+   "lng": 100.909565,
+   "area": 0,
+   "hours": "Mo-Su 09:00 - 18:00"
+  },
+  {
+   "osm": "way/1464356191",
+   "cat": "park",
+   "name": "หอบังคับการพัฒนาแหลมฉบัง",
+   "nameEn": "Laem Chabang Development Control Tower",
+   "lat": 13.071154,
+   "lng": 100.907294,
+   "area": 327423
+  },
+  {
+   "osm": "way/132472326",
+   "cat": "park",
+   "name": "อุทยานสามก๊ก",
+   "nameEn": "The Three Kingdoms Dream Park",
+   "lat": 12.905076,
+   "lng": 100.976416,
+   "area": 62191,
+   "web": "http://www.3kingdomspark.com/"
+  },
+  {
+   "osm": "way/147402683",
+   "cat": "park",
+   "name": "อุทยานหินล้านปี",
+   "nameEn": "Million Year Stone Park",
+   "lat": 12.958522,
+   "lng": 100.940697,
+   "area": 58196,
+   "web": "https://www.thaistonepark.org/garden-stone-park.html"
+  },
+  {
+   "osm": "way/329818674",
+   "cat": "park",
+   "name": "เขาพระตำหนัก",
+   "nameEn": "เขาพระตำหนัก",
+   "lat": 12.924071,
+   "lng": 100.865827,
+   "area": 1067675
+  },
+  {
+   "osm": "node/12729262729",
+   "cat": "park",
+   "name": "เขาแหลมฉบัง",
+   "nameEn": "เขาแหลมฉบัง",
+   "lat": 13.077409,
+   "lng": 100.874011,
+   "area": 0,
+   "hours": "08:00-20:00"
+  },
+  {
+   "osm": "way/186101999",
+   "cat": "track",
+   "name": "Bike Lane MX Track",
+   "nameEn": "Bike Lane MX Track",
+   "lat": 12.912294,
+   "lng": 100.943314,
+   "area": 12101,
+   "sport": "motocross"
+  },
+  {
+   "osm": "node/3396790796",
+   "cat": "track",
+   "name": "Darkside MX Pattaya",
+   "nameEn": "Darkside MX Pattaya",
+   "lat": 12.941821,
+   "lng": 100.997258,
+   "area": 0,
+   "sport": "motocross"
+  },
+  {
+   "osm": "way/153954731",
+   "cat": "track",
+   "name": "สนามกีฬาเทศบาลเมืองศรีราชา",
+   "nameEn": "สนามกีฬาเทศบาลเมืองศรีราชา",
+   "lat": 13.172244,
+   "lng": 100.927936,
+   "area": 16778
+  }
+ ]
+}

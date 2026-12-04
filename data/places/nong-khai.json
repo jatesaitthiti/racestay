@@ -1,0 +1,52 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Nong Khai",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1535716203",
+   "cat": "gym",
+   "name": "สนามกีฬาหนองคาย",
+   "nameEn": "สนามกีฬาหนองคาย",
+   "lat": 17.865211,
+   "lng": 102.738497,
+   "sport": "soccer;multi;running;athletics;futsal;badminton;swimming;basketball;fitness;volleyball"
+  },
+  {
+   "osm": "node/13246869298",
+   "cat": "park",
+   "name": "พุทธอุทยานนานาชาติ จังหวัดหนองคาย",
+   "nameEn": "International Buddhist Park",
+   "lat": 18.156048,
+   "lng": 103.138479,
+   "area": 0
+  },
+  {
+   "osm": "way/1550374604",
+   "cat": "park",
+   "name": "สวนสาธารณะ ตำบลหนองหลวง",
+   "nameEn": "Nong Luang Subdistrict Public Park",
+   "lat": 18.027569,
+   "lng": 103.263413,
+   "area": 312171
+  },
+  {
+   "osm": "way/476935069",
+   "cat": "park",
+   "name": "สวนสาธารณะหนองถิ่น",
+   "nameEn": "Nong Thin Public Park",
+   "lat": 17.876235,
+   "lng": 102.724846,
+   "area": 469116
+  },
+  {
+   "osm": "node/10239592729",
+   "cat": "park",
+   "name": "สวนสาธารณะหายโศก",
+   "nameEn": "สวนสาธารณะหายโศก",
+   "lat": 17.882458,
+   "lng": 102.742667,
+   "area": 0
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Prachuap Khiri Khan",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/394241051",
+   "cat": "gym",
+   "name": "Body Fit 88",
+   "nameEn": "Body Fit 88",
+   "lat": 12.561889,
+   "lng": 99.957645
+  },
+  {
+   "osm": "way/431541144",
+   "cat": "gym",
+   "name": "Fitness",
+   "nameEn": "Fitness",
+   "lat": 12.275199,
+   "lng": 99.971483,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/394243812",
+   "cat": "gym",
+   "name": "Fitness & Spa",
+   "nameEn": "Fitness & Spa",
+   "lat": 12.555349,
+   "lng": 99.950357
+  },
+  {
+   "osm": "node/9534664617",
+   "cat": "gym",
+   "name": "King of Muay Thai",
+   "nameEn": "King of Muay Thai",
+   "lat": 12.55387,
+   "lng": 99.954978,
+   "hours": "Mo-Sa 08:00-12:00"
+  },
+  {
+   "osm": "node/13521434673",
+   "cat": "gym",
+   "name": "NW Fitness",
+   "nameEn": "NW Fitness",
+   "lat": 12.244166,
+   "lng": 99.980675,
+   "web": "https://www.nwfitness.net"
+  },
+  {
+   "osm": "node/5504245025",
+   "cat": "gym",
+   "name": "PumpUp",
+   "nameEn": "PumpUp",
+   "lat": 12.561515,
+   "lng": 99.952715
+  },
+  {
+   "osm": "way/410550875",
+   "cat": "gym",
+   "name": "The FitNet Club",
+   "nameEn": "The FitNet Club",
+   "lat": 12.537465,
+   "lng": 99.958149,
+   "sport": "fitness;swimming"
+  },
+  {
+   "osm": "node/5334954933",
+   "cat": "park",
+   "name": "Crystal Island (เกาะแก้ว) Ökologischer Park",
+   "nameEn": "Crystal Island (เกาะแก้ว) Ökologischer Park",
+   "lat": 11.577582,
+   "lng": 99.666804,
+   "area": 0
+  },
+  {
+   "osm": "node/2641014450",
+   "cat": "park",
+   "name": "The Princess Mother Memorial Park  District, Ranong Province Thailand",
+   "nameEn": "The Princess Mother Memorial Park  District, Ranong Province Thailand",
+   "lat": 11.609649,
+   "lng": 99.68554,
+   "area": 0
+  },
+  {
+   "osm": "node/4303854840",
+   "cat": "park",
+   "name": "ชมช้างป่า และ กระทิง อุทยานแห่งชาติกุยบุรี",
+   "nameEn": "Kui Buri National Park Wildlife Watching",
+   "lat": 12.13884,
+   "lng": 99.646436,
+   "area": 0,
+   "hours": "14:00-18:00"
+  },
+  {
+   "osm": "way/1560422811",
+   "cat": "park",
+   "name": "ที่สาธารณะบ้านอ่าวคั่นกระได",
+   "nameEn": "ที่สาธารณะบ้านอ่าวคั่นกระได",
+   "lat": 11.863367,
+   "lng": 99.813647,
+   "area": 11157
+  },
+  {
+   "osm": "node/6032531403",
+   "cat": "park",
+   "name": "น้ำตกเขาล้าน อุทยานแห่งชาติน้ำตกห้วยยาง",
+   "nameEn": "Hua Yang Waterfall National Park (Kao Lan Waterfall)",
+   "lat": 11.597534,
+   "lng": 99.558419,
+   "area": 0
+  },
+  {
+   "osm": "relation/20440133",
+   "cat": "park",
+   "name": "วนอุทยานปราณบุรี",
+   "nameEn": "Pran Buri Forest Park",
+   "lat": 12.414812,
+   "lng": 99.987907,
+   "area": 868860
+  },
+  {
+   "osm": "way/1560422823",
+   "cat": "park",
+   "name": "สวนที่พักริมทางรัชมังคลาภิเษก",
+   "nameEn": "Ratchamangkhala Phisek Park",
+   "lat": 11.747058,
+   "lng": 99.75675,
+   "area": 56134
+  },
+  {
+   "osm": "node/2415640456",
+   "cat": "park",
+   "name": "สวนสาธารณะ โผน กิ่งเพชร",
+   "nameEn": "Pone Kingpetch Park",
+   "lat": 12.567671,
+   "lng": 99.95688,
+   "area": 0
+  },
+  {
+   "osm": "way/1469829753",
+   "cat": "park",
+   "name": "สวนสาธารณะรวมใจเกาะหลัก",
+   "nameEn": "Ruam Jai Ko Lak Park",
+   "lat": 11.817315,
+   "lng": 99.789853,
+   "area": 87172
+  },
+  {
+   "osm": "way/821635337",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ ร.9",
+   "nameEn": "King Rama 9 Park",
+   "lat": 11.813342,
+   "lng": 99.798424,
+   "area": 27255
+  },
+  {
+   "osm": "way/978655319",
+   "cat": "park",
+   "name": "สวนหลวงราชินี (๑๙ ไร่)",
+   "nameEn": "Hua Hin Queen´s Park (19 Rai)",
+   "lat": 12.60117,
+   "lng": 99.954651,
+   "area": 18986
+  },
+  {
+   "osm": "node/2641014453",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติสมเด็จย่า อำเภอ ทับสะแก จังหวัด ประจวบคีรีขันธ์ ไทย",
+   "nameEn": "สวนเฉลิมพระเกียรติสมเด็จย่า อำเภอ ทับสะแก จังหวัด ประจวบคีรีขันธ์ ไทย",
+   "lat": 11.611646,
+   "lng": 99.687197,
+   "area": 0
+  },
+  {
+   "osm": "way/249344335",
+   "cat": "park",
+   "name": "อำเภอเมืองประจวบคีรีขันธ์ จังหวัด ประจวบคีรีขันธ์ ไทย",
+   "nameEn": "King Mongkut Memorial Park of Science and Technology",
+   "lat": 11.718774,
+   "lng": 99.757444,
+   "area": 1048073,
+   "web": "http://www.waghor.go.th/",
+   "hours": "Mo-Fr 09:00-16:00"
+  },
+  {
+   "osm": "node/14270505717",
+   "cat": "park",
+   "name": "อุทยานประวัติศาสตร์ กองบิน 5",
+   "nameEn": "Wing 5 Air Base Historical Park",
+   "lat": 11.786775,
+   "lng": 99.811037,
+   "area": 0,
+   "hours": "Sa-Su 08:00-15:00"
+  },
+  {
+   "osm": "way/398660726",
+   "cat": "park",
+   "name": "อุทยานราชภักดิ์",
+   "nameEn": "Rajabhakti Park",
+   "lat": 12.501601,
+   "lng": 99.965166,
+   "area": 554999
+  },
+  {
+   "osm": "relation/15480765",
+   "cat": "track",
+   "name": "สามอ่าว สเตเดียม",
+   "nameEn": "Sam Ao Stadium",
+   "lat": 11.817439,
+   "lng": 99.788527,
+   "area": 22650,
+   "sport": "running"
+  }
+ ]
+}

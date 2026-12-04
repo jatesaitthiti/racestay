@@ -1,0 +1,412 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Chiang Rai",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1061692929",
+   "cat": "gym",
+   "name": "COMBO 4 Fitness",
+   "nameEn": "COMBO 4 Fitness",
+   "lat": 19.902238,
+   "lng": 99.820286,
+   "web": "https://www.facebook.com/COMBO4FITNESS"
+  },
+  {
+   "osm": "way/964471981",
+   "cat": "gym",
+   "name": "Gorilla Gym",
+   "nameEn": "Gorilla Gym",
+   "lat": 19.906942,
+   "lng": 99.83517,
+   "hours": "Mo-Fr 07:00-21:00"
+  },
+  {
+   "osm": "way/760181683",
+   "cat": "gym",
+   "name": "Iron Cans Fitness",
+   "nameEn": "Iron Cans Fitness",
+   "lat": 19.69279,
+   "lng": 100.167102
+  },
+  {
+   "osm": "node/7931699285",
+   "cat": "gym",
+   "name": "Museflower Retreat and Spa",
+   "nameEn": "Museflower Retreat and Spa",
+   "lat": 19.828757,
+   "lng": 99.948995,
+   "web": "https://musefloweretreat.com"
+  },
+  {
+   "osm": "node/4434661296",
+   "cat": "gym",
+   "name": "Pro Gym",
+   "nameEn": "Pro Gym",
+   "lat": 19.900668,
+   "lng": 99.837895
+  },
+  {
+   "osm": "way/959984408",
+   "cat": "gym",
+   "name": "Woody sexy Gym",
+   "nameEn": "Woody sexy Gym",
+   "lat": 19.914057,
+   "lng": 99.828336
+  },
+  {
+   "osm": "way/960685102",
+   "cat": "gym",
+   "name": "ดิ อันเดอร์ด็อก ยิมมวยไทย",
+   "nameEn": "The Underdog Muay Thai Gym",
+   "lat": 19.907845,
+   "lng": 99.824072
+  },
+  {
+   "osm": "way/1542806527",
+   "cat": "gym",
+   "name": "สนามกีฬากลางอำเภอเชียงแสน",
+   "nameEn": "Chiang Saen Central Sports Complex",
+   "lat": 20.279939,
+   "lng": 100.078426,
+   "sport": "soccer;basketball;fitness;athletics;running;swimming;table_tennis;futsal;tennis;volleyball;badminton;boules"
+  },
+  {
+   "osm": "way/549948904",
+   "cat": "gym",
+   "name": "สนามกีฬาบ้านเทอดไทย",
+   "nameEn": "Ban Thoet Thai Stadium",
+   "lat": 20.244464,
+   "lng": 99.662684,
+   "sport": "soccer;basketball;athletics;running;fitness"
+  },
+  {
+   "osm": "way/960771459",
+   "cat": "gym",
+   "name": "เทรน สเตชั่น เลดี้ ยิม",
+   "nameEn": "Train Station Lady Gym",
+   "lat": 19.907952,
+   "lng": 99.824608
+  },
+  {
+   "osm": "node/13830136801",
+   "cat": "park",
+   "name": "Parking Makao Coffee",
+   "nameEn": "Parking Makao Coffee",
+   "lat": 19.940168,
+   "lng": 99.835538,
+   "area": 0
+  },
+  {
+   "osm": "way/964921438",
+   "cat": "park",
+   "name": "ข่วงศึกษาวิถีชีวิตวัฒนธรรมล้านนาและอาเซียน",
+   "nameEn": "Lanna & Asean Culture Plaza",
+   "lat": 19.926355,
+   "lng": 99.86796,
+   "area": 18804
+  },
+  {
+   "osm": "way/1546189874",
+   "cat": "park",
+   "name": "นสล.",
+   "nameEn": "นสล.",
+   "lat": 19.621236,
+   "lng": 99.971345,
+   "area": 30642
+  },
+  {
+   "osm": "node/2148549048",
+   "cat": "park",
+   "name": "ลานกีฬาอเนกประสงค์",
+   "nameEn": "ลานกีฬาอเนกประสงค์",
+   "lat": 20.160332,
+   "lng": 99.863859,
+   "area": 0
+  },
+  {
+   "osm": "node/8778209184",
+   "cat": "park",
+   "name": "สถานีเพาะชำกล้าไม้จังหวัดเชียงราย",
+   "nameEn": "สถานีเพาะชำกล้าไม้จังหวัดเชียงราย",
+   "lat": 20.248076,
+   "lng": 99.83307,
+   "area": 0,
+   "hours": "Mo-Fr 08:30-16:00"
+  },
+  {
+   "osm": "way/630417147",
+   "cat": "park",
+   "name": "สนาม รร บ้านสัน",
+   "nameEn": "สนาม รร บ้านสัน",
+   "lat": 19.319349,
+   "lng": 99.520741,
+   "area": 11926
+  },
+  {
+   "osm": "way/371063627",
+   "cat": "park",
+   "name": "สวนชาน้ำมันพืชน้ำมัน",
+   "nameEn": "สวนชาน้ำมันพืชน้ำมัน",
+   "lat": 20.420063,
+   "lng": 99.881718,
+   "area": 151251
+  },
+  {
+   "osm": "way/1085548309",
+   "cat": "park",
+   "name": "สวนชุมชน",
+   "nameEn": "สวนชุมชน",
+   "lat": 19.914188,
+   "lng": 99.839592,
+   "area": 1214
+  },
+  {
+   "osm": "way/342465614",
+   "cat": "park",
+   "name": "สวนตุง",
+   "nameEn": "Suan Tung",
+   "lat": 19.908357,
+   "lng": 99.834653,
+   "area": 14805
+  },
+  {
+   "osm": "way/761999486",
+   "cat": "park",
+   "name": "สวนบ้านสัน",
+   "nameEn": "สวนบ้านสัน",
+   "lat": 19.319252,
+   "lng": 99.515738,
+   "area": 4675
+  },
+  {
+   "osm": "way/1233195697",
+   "cat": "park",
+   "name": "สวนพญาเถบ",
+   "nameEn": "สวนพญาเถบ",
+   "lat": 19.819154,
+   "lng": 99.952909,
+   "area": 9090
+  },
+  {
+   "osm": "way/547708062",
+   "cat": "park",
+   "name": "สวนรุกขชาติแม่ฟ้าหลวงดอยช้างมูบ",
+   "nameEn": "Doi Chang Mub Mae Fa Luang Arboretum",
+   "lat": 20.332296,
+   "lng": 99.814631,
+   "area": 656271
+  },
+  {
+   "osm": "node/13607264101",
+   "cat": "park",
+   "name": "สวนสมเด็จย่า",
+   "nameEn": "Somdet Ya Park",
+   "lat": 19.976963,
+   "lng": 99.846945,
+   "area": 0
+  },
+  {
+   "osm": "way/1127653545",
+   "cat": "park",
+   "name": "สวนสยามรวมใจ",
+   "nameEn": "Siam Ruamchai Square",
+   "lat": 19.907782,
+   "lng": 99.841428,
+   "area": 1268
+  },
+  {
+   "osm": "way/543871762",
+   "cat": "park",
+   "name": "สวนสาธารณะ หนองหลวง",
+   "nameEn": "Suan Satharana Nong Luang",
+   "lat": 19.848959,
+   "lng": 99.942958,
+   "area": 64468
+  },
+  {
+   "osm": "way/543872967",
+   "cat": "park",
+   "name": "สวนสาธารณะ เกาะลอย",
+   "nameEn": "Ko Loi Park",
+   "lat": 19.918371,
+   "lng": 99.83766,
+   "area": 62003
+  },
+  {
+   "osm": "way/1254815337",
+   "cat": "park",
+   "name": "สวนสาธารณะน้ำพุร้อนทุ่งเทวี",
+   "nameEn": "สวนสาธารณะน้ำพุร้อนทุ่งเทวี",
+   "lat": 19.321525,
+   "lng": 99.497304,
+   "area": 35472
+  },
+  {
+   "osm": "way/371215802",
+   "cat": "park",
+   "name": "สวนสาธารณะพรหมมหาราช",
+   "nameEn": "Prom Maharat Public Park",
+   "lat": 20.42846,
+   "lng": 99.880769,
+   "area": 30145
+  },
+  {
+   "osm": "way/964497469",
+   "cat": "park",
+   "name": "สวนสาธารณะริมกก",
+   "nameEn": "Kok Riverside Park",
+   "lat": 19.924061,
+   "lng": 99.854059,
+   "area": 897852
+  },
+  {
+   "osm": "way/1249926056",
+   "cat": "park",
+   "name": "สวนสาธารณะหนองน้ำใส",
+   "nameEn": "สวนสาธารณะหนองน้ำใส",
+   "lat": 19.371474,
+   "lng": 99.479967,
+   "area": 215679
+  },
+  {
+   "osm": "way/1232990100",
+   "cat": "park",
+   "name": "สวนสาธารณะหนองมโนราห์",
+   "nameEn": "Nong Manora Park",
+   "lat": 20.216686,
+   "lng": 99.954888,
+   "area": 417648
+  },
+  {
+   "osm": "way/410746805",
+   "cat": "park",
+   "name": "สวนสาธารณะเกาะแม่ฟ้าฯ",
+   "nameEn": "Koh Mae Fah Park",
+   "lat": 19.921477,
+   "lng": 99.824749,
+   "area": 120549,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/968950271",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ",
+   "nameEn": "Chaloem Phrakiat Park",
+   "lat": 19.921144,
+   "lng": 99.81602,
+   "area": 89395
+  },
+  {
+   "osm": "way/315436118",
+   "cat": "park",
+   "name": "สวนหนองปึ๋ง",
+   "nameEn": "Nong Bueng Park",
+   "lat": 19.886099,
+   "lng": 99.802701,
+   "area": 9620
+  },
+  {
+   "osm": "way/630418088",
+   "cat": "park",
+   "name": "สวนเกษตร",
+   "nameEn": "สวนเกษตร",
+   "lat": 19.319763,
+   "lng": 99.520137,
+   "area": 3897
+  },
+  {
+   "osm": "way/765579201",
+   "cat": "park",
+   "name": "สวนเทิดพระเกียรติ 90 ปีสมเด็จพระศรีนครินทร์",
+   "nameEn": "Princess Mother 90th Anniversary Park",
+   "lat": 19.915354,
+   "lng": 99.831662,
+   "area": 25705
+  },
+  {
+   "osm": "way/222740812",
+   "cat": "park",
+   "name": "สวนแม่ฟ้าหลวง",
+   "nameEn": "Mae Fah Luang Garden and Royal Villa",
+   "lat": 20.288849,
+   "lng": 99.809675,
+   "area": 203308
+  },
+  {
+   "osm": "way/316043567",
+   "cat": "park",
+   "name": "สวนไม้งามริมกก",
+   "nameEn": "Garden Of Reeds",
+   "lat": 19.925419,
+   "lng": 99.864352,
+   "area": 56199
+  },
+  {
+   "osm": "way/325727411",
+   "cat": "park",
+   "name": "สิงห์ปาร์ค",
+   "nameEn": "Singha Park",
+   "lat": 19.86007,
+   "lng": 99.734488,
+   "area": 3724196
+  },
+  {
+   "osm": "way/407667392",
+   "cat": "park",
+   "name": "หนองปึ๋ง",
+   "nameEn": "Nong Bueng",
+   "lat": 19.884719,
+   "lng": 99.804704,
+   "area": 30402
+  },
+  {
+   "osm": "way/384155064",
+   "cat": "park",
+   "name": "อุทยานศิลปะวัฒนธรรมแม่ฟ้าหลวง",
+   "nameEn": "Mae Fah Luang Art and Culture Park",
+   "lat": 19.904471,
+   "lng": 99.795126,
+   "area": 307896,
+   "web": "https://www.maefahluang.org/mae-fah-luang-art-and-cultural-park/",
+   "hours": "Tu-Su 08:30-16:30"
+  },
+  {
+   "osm": "way/1546190134",
+   "cat": "park",
+   "name": "แปลงสาธารณะมีข้อพิพาทย์",
+   "nameEn": "แปลงสาธารณะมีข้อพิพาทย์",
+   "lat": 19.622256,
+   "lng": 99.971258,
+   "area": 13342
+  },
+  {
+   "osm": "node/13439931619",
+   "cat": "park",
+   "name": "ไร่วิสา ปั้นตังค์ ก๋างเวียง",
+   "nameEn": "ไร่วิสา ปั้นตังค์ ก๋างเวียง",
+   "lat": 19.212427,
+   "lng": 99.530578,
+   "area": 0
+  },
+  {
+   "osm": "way/106107975",
+   "cat": "track",
+   "name": "Sports Track",
+   "nameEn": "Sports Track",
+   "lat": 19.578037,
+   "lng": 99.744437,
+   "area": 25244
+  },
+  {
+   "osm": "relation/15059218",
+   "cat": "track",
+   "name": "ลู่วิ่งสามัคคี",
+   "nameEn": "Samakkhi Running Track",
+   "lat": 19.905883,
+   "lng": 99.826686,
+   "area": 16609,
+   "sport": "running"
+  }
+ ]
+}

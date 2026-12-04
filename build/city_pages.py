@@ -2,6 +2,7 @@
 
 - Each city-*.html page: the "01 / Events" grid is rebuilt from the events whose
   city maps to that page (soonest first).
+- Each city-*.html page: the train & recover lists between <!-- PLACES --> markers (build/places.py).
 - cities.html: each city card's "N events" tag and event-name list are rebuilt.
 A city's page is derived from its name: "Nakhon Ratchasima" -> city-nakhon-ratchasima.html.
 Events in a city without a page (e.g. Nan) are simply not listed on a city page.
@@ -11,6 +12,7 @@ import re
 from pathlib import Path
 
 from th_names import place_th
+import places
 
 ROOT = Path(__file__).resolve().parent.parent
 SPORT = {"road": ("วิ่งถนน", "Road"), "trail": ("วิ่งเทรล", "Trail"), "tri": ("ไตรกีฬา", "Triathlon"),
@@ -58,6 +60,15 @@ def sync(events, sort_key):
         evs = by_page.get(page.name, [])
         body = ("\n\n" + "\n\n".join(card(x) for x in evs) + "\n") if evs else "\n"
         new = h[:g] + body + h[end:]
+        # train & recover lists (parks, gyms, recovery) between the PLACES markers
+        if "<!-- PLACES:START -->" in new:
+            city = next((x["city"] for x in events if city_page(x["city"]) == page.name), None) or \
+                page.stem[5:].replace("-", " ").title()
+            venues = [(x["detail"]["lat"], x["detail"]["lng"]) for x in events
+                      if city_page(x["city"]) == page.name and x.get("detail", {}).get("lat")]
+            sec = places.city_section(city, place_th(city), venues)
+            a = new.index("<!-- PLACES:START -->") + len("<!-- PLACES:START -->")
+            new = new[:a] + ("\n" + sec if sec else "") + new[new.index("<!-- PLACES:END -->"):]
         if new != h:
             page.write_text(new, encoding="utf-8")
             changed.append(page.name)

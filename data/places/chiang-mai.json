@@ -1,0 +1,1214 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Chiang Mai",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1106554068",
+   "cat": "gym",
+   "name": "ABSolute Gym",
+   "nameEn": "ABSolute Gym",
+   "lat": 18.793201,
+   "lng": 98.976932
+  },
+  {
+   "osm": "way/407112222",
+   "cat": "gym",
+   "name": "Body and Mind Healing",
+   "nameEn": "Body and Mind Healing",
+   "lat": 18.781896,
+   "lng": 98.982767,
+   "web": "https://bodyandmindhealing.org/",
+   "hours": "09:00-16:00",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/13392625201",
+   "cat": "gym",
+   "name": "Boon Lanna Muay Thay Boxing Camp",
+   "nameEn": "Boon Lanna Muay Thay Boxing Camp",
+   "lat": 18.714795,
+   "lng": 98.9979,
+   "web": "https://www.lanna-muaythai.com/",
+   "hours": "Mo-Sa 07:00-19:00"
+  },
+  {
+   "osm": "way/1113305906",
+   "cat": "gym",
+   "name": "CNX Boxing",
+   "nameEn": "CNX Boxing",
+   "lat": 18.819017,
+   "lng": 99.020514
+  },
+  {
+   "osm": "way/544954946",
+   "cat": "gym",
+   "name": "CNX Gym",
+   "nameEn": "CNX Gym",
+   "lat": 18.819015,
+   "lng": 99.020362
+  },
+  {
+   "osm": "node/4932233521",
+   "cat": "gym",
+   "name": "Chiang Mai F.C. Academy",
+   "nameEn": "Chiang Mai F.C. Academy",
+   "lat": 18.765618,
+   "lng": 98.973554
+  },
+  {
+   "osm": "node/4617577292",
+   "cat": "gym",
+   "name": "Chiang Mai Table Tennis Club",
+   "nameEn": "Chiang Mai Table Tennis Club",
+   "lat": 18.800263,
+   "lng": 98.988507
+  },
+  {
+   "osm": "node/5009181282",
+   "cat": "gym",
+   "name": "CrossFit Chiang Mai (CFCNX)",
+   "nameEn": "CrossFit Chiang Mai (CFCNX)",
+   "lat": 18.816067,
+   "lng": 98.980585,
+   "hours": "Mo-Fr 06:30-19:00, Sa 08:00-12:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/742755531",
+   "cat": "gym",
+   "name": "D Day Gym",
+   "nameEn": "D Day Gym",
+   "lat": 18.890081,
+   "lng": 98.954698
+  },
+  {
+   "osm": "node/3416985808",
+   "cat": "gym",
+   "name": "Duangtawan Lifestyle Centre",
+   "nameEn": "Duangtawan Lifestyle Centre",
+   "lat": 18.783853,
+   "lng": 98.998932,
+   "hours": "Mo-Su 06:00-22:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/3419871302",
+   "cat": "gym",
+   "name": "Exclusive Fitness Training",
+   "nameEn": "Exclusive Fitness Training",
+   "lat": 18.800268,
+   "lng": 98.997117,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/2632210802",
+   "cat": "gym",
+   "name": "Fit Function",
+   "nameEn": "Fit Function",
+   "lat": 18.791621,
+   "lng": 98.97033
+  },
+  {
+   "osm": "way/474173674",
+   "cat": "gym",
+   "name": "Fitness Center",
+   "nameEn": "Fitness Center",
+   "lat": 18.735781,
+   "lng": 99.080673
+  },
+  {
+   "osm": "node/3283544623",
+   "cat": "gym",
+   "name": "Fitness Thailand",
+   "nameEn": "Fitness Thailand",
+   "lat": 18.796671,
+   "lng": 98.980945,
+   "hours": "Mo-Fr 08:00-22:00; Su 16:00-21:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/4333483391",
+   "cat": "gym",
+   "name": "Freedom Yoga",
+   "nameEn": "Freedom Yoga",
+   "lat": 18.786686,
+   "lng": 98.997825
+  },
+  {
+   "osm": "node/10801495606",
+   "cat": "gym",
+   "name": "GYMkruoor",
+   "nameEn": "GYMkruoor",
+   "lat": 18.793407,
+   "lng": 98.982608
+  },
+  {
+   "osm": "way/202149024",
+   "cat": "gym",
+   "name": "Go gym",
+   "nameEn": "Go gym",
+   "lat": 18.810317,
+   "lng": 98.979872,
+   "web": "https://www.facebook.com/GOGYMCHIANGMAI/",
+   "hours": "Mo-Sa 09:00-24:00, Sun 10:00-24:00",
+   "sport": "fitness;muay_thai;rings;bars;calisthenics"
+  },
+  {
+   "osm": "node/4301381598",
+   "cat": "gym",
+   "name": "Happy Green Studio",
+   "nameEn": "Happy Green Studio",
+   "lat": 18.755268,
+   "lng": 98.994317,
+   "sport": "yoga;fitness"
+  },
+  {
+   "osm": "node/12311208026",
+   "cat": "gym",
+   "name": "Harris Fitness Center",
+   "nameEn": "Harris Fitness Center",
+   "lat": 18.794797,
+   "lng": 98.975718
+  },
+  {
+   "osm": "node/9430506618",
+   "cat": "gym",
+   "name": "Heavy Hit Boxing Gym",
+   "nameEn": "Heavy Hit Boxing",
+   "lat": 18.783759,
+   "lng": 98.957263,
+   "hours": "Mo-Sa 08:00-19:30",
+   "sport": "muay_thai;boxing"
+  },
+  {
+   "osm": "node/3304475321",
+   "cat": "gym",
+   "name": "Hillside Fitness",
+   "nameEn": "Hillside Fitness",
+   "lat": 18.800558,
+   "lng": 98.970809,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/3168268450",
+   "cat": "gym",
+   "name": "Home Fitness",
+   "nameEn": "Home Fitness",
+   "lat": 18.804603,
+   "lng": 99.024917,
+   "hours": "Mo-Fr 08:00-22:00; Su 16:00-21:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/13253265273",
+   "cat": "gym",
+   "name": "Income Gym",
+   "nameEn": "Income Gym",
+   "lat": 18.795156,
+   "lng": 98.989591
+  },
+  {
+   "osm": "node/12543091904",
+   "cat": "gym",
+   "name": "Indoor Outdoor Aerobic",
+   "nameEn": "Indoor Outdoor Aerobic",
+   "lat": 18.799661,
+   "lng": 98.989835,
+   "hours": "Su-Th 17:30-18:30"
+  },
+  {
+   "osm": "node/6142715340",
+   "cat": "gym",
+   "name": "Kids Yoga Garden",
+   "nameEn": "Kids Yoga Garden",
+   "lat": 18.756708,
+   "lng": 98.993731,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/4497798295",
+   "cat": "gym",
+   "name": "Lanna Muay Thai",
+   "nameEn": "Lanna Muay Thai",
+   "lat": 18.809394,
+   "lng": 98.959788,
+   "sport": "boxing"
+  },
+  {
+   "osm": "node/3168260767",
+   "cat": "gym",
+   "name": "Maxx Professional Fitness",
+   "nameEn": "Maxx Professional Fitness",
+   "lat": 18.801946,
+   "lng": 98.9674,
+   "hours": "10:00-22:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/765950854",
+   "cat": "gym",
+   "name": "Mayan Gym",
+   "nameEn": "Mayan Gym",
+   "lat": 18.809728,
+   "lng": 98.967279,
+   "hours": "Mo-Su 07:00-00:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/12530836201",
+   "cat": "gym",
+   "name": "Muscular Lair",
+   "nameEn": "Muscular Lair",
+   "lat": 18.808487,
+   "lng": 98.97741
+  },
+  {
+   "osm": "node/13429913201",
+   "cat": "gym",
+   "name": "Outside sports equipment",
+   "nameEn": "Outside sports equipment",
+   "lat": 18.821523,
+   "lng": 99.025932,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/659294962",
+   "cat": "gym",
+   "name": "Playground Innovative Fitness",
+   "nameEn": "Playground Innovative Fitness",
+   "lat": 18.789896,
+   "lng": 98.963223,
+   "web": "https://playgroundchiangmai.com/",
+   "hours": "09:00-21:00"
+  },
+  {
+   "osm": "node/13990142167",
+   "cat": "gym",
+   "name": "Pump Fitness 2.0",
+   "nameEn": "Pump Fitness 2.0",
+   "lat": 18.781586,
+   "lng": 98.985858
+  },
+  {
+   "osm": "node/10067776661",
+   "cat": "gym",
+   "name": "Ruamchok Fitness",
+   "nameEn": "Ruamchok Fitness",
+   "lat": 18.825286,
+   "lng": 99.011746
+  },
+  {
+   "osm": "node/13388087101",
+   "cat": "gym",
+   "name": "Rush Fitness",
+   "nameEn": "Rush Fitness",
+   "lat": 18.766729,
+   "lng": 98.987724,
+   "hours": "Mo-Su 06:30-22:30"
+  },
+  {
+   "osm": "node/12520810901",
+   "cat": "gym",
+   "name": "Smart TaeKwonDo Gym",
+   "nameEn": "TaeKwonDo Gym",
+   "lat": 18.799826,
+   "lng": 98.987988
+  },
+  {
+   "osm": "way/961380714",
+   "cat": "gym",
+   "name": "Speed Gym",
+   "nameEn": "Speed Gym",
+   "lat": 18.772061,
+   "lng": 98.951758
+  },
+  {
+   "osm": "node/11936184293",
+   "cat": "gym",
+   "name": "Sting Hive Muay Thai Gym",
+   "nameEn": "Sting Hive Muay Thai Gym",
+   "lat": 18.795034,
+   "lng": 98.978878,
+   "hours": "Mo-Su 09:00-20:00",
+   "sport": "martial_arts"
+  },
+  {
+   "osm": "way/1238028762",
+   "cat": "gym",
+   "name": "Suan Sati",
+   "nameEn": "Suan Sati",
+   "lat": 18.591705,
+   "lng": 98.808863,
+   "web": "https://www.suansati.com",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/5038026622",
+   "cat": "gym",
+   "name": "Team quest Thailand",
+   "nameEn": "Team quest Thailand",
+   "lat": 18.764705,
+   "lng": 98.978002
+  },
+  {
+   "osm": "way/488582156",
+   "cat": "gym",
+   "name": "Thanaporn Sports Club",
+   "nameEn": "Thanaporn Sports Club",
+   "lat": 18.842758,
+   "lng": 99.01146
+  },
+  {
+   "osm": "node/10128035418",
+   "cat": "gym",
+   "name": "The Camp Muay Thai Resort & Academy",
+   "nameEn": "The Camp Muay Thai Resort & Academy",
+   "lat": 18.736872,
+   "lng": 98.935502,
+   "web": "https://www.thecamp-chiangmai.com/"
+  },
+  {
+   "osm": "node/6465929626",
+   "cat": "gym",
+   "name": "The Nine Fitness",
+   "nameEn": "The Nine Fitness",
+   "lat": 18.735141,
+   "lng": 98.954329
+  },
+  {
+   "osm": "node/10799568505",
+   "cat": "gym",
+   "name": "Training box fitness center",
+   "nameEn": "Training box fitness center",
+   "lat": 18.80531,
+   "lng": 99.024796,
+   "hours": "Mo-Sa 08:00-20:00"
+  },
+  {
+   "osm": "node/9281934917",
+   "cat": "gym",
+   "name": "Wildcat Muay Thai",
+   "nameEn": "Wildcat Muay Thai",
+   "lat": 18.762314,
+   "lng": 98.948886,
+   "hours": "Mo-Sa 08:00-20:00",
+   "sport": "muay_thai"
+  },
+  {
+   "osm": "node/11533438001",
+   "cat": "gym",
+   "name": "Yoga In The Park",
+   "nameEn": "Yoga In The Park",
+   "lat": 18.782238,
+   "lng": 98.980233,
+   "web": "https://web.facebook.com/groups/289951174859604",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11915089171",
+   "cat": "gym",
+   "name": "Yoga Rang Nok",
+   "nameEn": "Yoga Rang Nok",
+   "lat": 18.802481,
+   "lng": 98.976256,
+   "hours": "Mo-Tu, Th 17:00-18:30"
+  },
+  {
+   "osm": "way/1118511457",
+   "cat": "gym",
+   "name": "Yuu Yoga Renewal Wellness",
+   "nameEn": "Yuu Yoga Renewal Wellness",
+   "lat": 18.823605,
+   "lng": 98.962386,
+   "web": "https://yuuyogaandwellness.com",
+   "hours": "Mo-Sun 09:00-18:00",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/14360370169",
+   "cat": "gym",
+   "name": "maa",
+   "nameEn": "maa",
+   "lat": 18.775771,
+   "lng": 98.985532,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/9348144119",
+   "cat": "gym",
+   "name": "ค่ายมวย สิงห์คำ",
+   "nameEn": "Singhakam boxing gym",
+   "lat": 19.379155,
+   "lng": 98.720807,
+   "sport": "muay_thai"
+  },
+  {
+   "osm": "node/9331216417",
+   "cat": "gym",
+   "name": "ค่ายมวยไทย สติง คลับ",
+   "nameEn": "Stingclub",
+   "lat": 18.781143,
+   "lng": 98.980858
+  },
+  {
+   "osm": "node/4360103857",
+   "cat": "gym",
+   "name": "ยูนิเซิฟ ฟิตเนส",
+   "nameEn": "Uniserv fitness centre",
+   "lat": 18.793837,
+   "lng": 98.967496,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/1539368877",
+   "cat": "gym",
+   "name": "สนามกีฬาสมโภชเชียงใหม่ 700 ปี",
+   "nameEn": "700th Anniversary of Chiangmai Sports Center",
+   "lat": 18.840669,
+   "lng": 98.959114,
+   "sport": "soccer;tennis;basketball;multi;athletics;fitness;running;swimming;table_tennis;volleyball;futsal;badminton;darts;boules;skateboard;billiards;yoga"
+  },
+  {
+   "osm": "node/11250853010",
+   "cat": "gym",
+   "name": "เพาะกายเชียงใหม่ยิม",
+   "nameEn": "In The Tank",
+   "lat": 18.777623,
+   "lng": 98.98708,
+   "sport": "martial_arts"
+  },
+  {
+   "osm": "way/938078035",
+   "cat": "gym",
+   "name": "แมกนัส ฟิตเนส",
+   "nameEn": "Magnus Fitness Center",
+   "lat": 18.762444,
+   "lng": 99.040865
+  },
+  {
+   "osm": "way/584891253",
+   "cat": "park",
+   "name": "Ban Phimuk 1 Community Park",
+   "nameEn": "Ban Phimuk 1 Community Park",
+   "lat": 18.823264,
+   "lng": 99.027095,
+   "area": 4266
+  },
+  {
+   "osm": "way/329068815",
+   "cat": "park",
+   "name": "CMRU Sport Park",
+   "nameEn": "CMRU Sport Park",
+   "lat": 18.808729,
+   "lng": 98.985385,
+   "area": 6007
+  },
+  {
+   "osm": "way/777219131",
+   "cat": "park",
+   "name": "Flower and Farmer Park",
+   "nameEn": "Flower and Farmer Park",
+   "lat": 18.896886,
+   "lng": 99.127632,
+   "area": 19912,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/99856551",
+   "cat": "park",
+   "name": "Kankanok1 clubhouse park",
+   "nameEn": "Kankanok1 clubhouse park",
+   "lat": 18.737706,
+   "lng": 99.076328,
+   "area": 8162
+  },
+  {
+   "osm": "way/325679542",
+   "cat": "park",
+   "name": "Karn Memorial Park",
+   "nameEn": "Karn Memorial Park",
+   "lat": 18.808082,
+   "lng": 98.950173,
+   "area": 6823
+  },
+  {
+   "osm": "node/7087765010",
+   "cat": "park",
+   "name": "Maejo Park",
+   "nameEn": "Maejo Park",
+   "lat": 18.895729,
+   "lng": 99.009659,
+   "area": 0
+  },
+  {
+   "osm": "way/835649936",
+   "cat": "park",
+   "name": "Muban Park 1",
+   "nameEn": "Muban Park 1",
+   "lat": 18.698204,
+   "lng": 98.921689,
+   "area": 2021
+  },
+  {
+   "osm": "way/253616123",
+   "cat": "park",
+   "name": "Muban Park 2",
+   "nameEn": "Muban Park 2",
+   "lat": 18.695867,
+   "lng": 98.922344,
+   "area": 6448
+  },
+  {
+   "osm": "way/835996273",
+   "cat": "park",
+   "name": "Muban Park 3",
+   "nameEn": "Muban Park 3",
+   "lat": 18.700156,
+   "lng": 98.918711,
+   "area": 3560
+  },
+  {
+   "osm": "way/786472000",
+   "cat": "park",
+   "name": "Park Punna",
+   "nameEn": "Park Punna",
+   "lat": 18.806218,
+   "lng": 98.958642,
+   "area": 820
+  },
+  {
+   "osm": "way/1131103009",
+   "cat": "park",
+   "name": "Prueksa Doikham Community Area",
+   "nameEn": "Prueksa Doikham Community Area",
+   "lat": 18.73764,
+   "lng": 98.937239,
+   "area": 7322
+  },
+  {
+   "osm": "way/329068778",
+   "cat": "park",
+   "name": "Science Park",
+   "nameEn": "Science Park",
+   "lat": 18.808552,
+   "lng": 98.986578,
+   "area": 15036
+  },
+  {
+   "osm": "way/335710850",
+   "cat": "park",
+   "name": "The Consuls Garden",
+   "nameEn": "The Consuls Garden",
+   "lat": 18.760987,
+   "lng": 99.001796,
+   "area": 15090
+  },
+  {
+   "osm": "way/967017290",
+   "cat": "park",
+   "name": "Tropical House",
+   "nameEn": "Tropical House",
+   "lat": 18.760373,
+   "lng": 98.990394,
+   "area": 1286,
+   "hours": "sunrise-sunset"
+  },
+  {
+   "osm": "node/9720310627",
+   "cat": "park",
+   "name": "Waterfall",
+   "nameEn": "Waterfall",
+   "lat": 19.110618,
+   "lng": 98.709889,
+   "area": 0
+  },
+  {
+   "osm": "node/8946574466",
+   "cat": "park",
+   "name": "site",
+   "nameEn": "site",
+   "lat": 18.760372,
+   "lng": 98.990366,
+   "area": 0
+  },
+  {
+   "osm": "node/3485589582",
+   "cat": "park",
+   "name": "กก",
+   "nameEn": "กก",
+   "lat": 19.126988,
+   "lng": 99.173177,
+   "area": 0
+  },
+  {
+   "osm": "node/8324521432",
+   "cat": "park",
+   "name": "กิ่วฝิ่น",
+   "nameEn": "Kew Fin",
+   "lat": 18.854227,
+   "lng": 99.365724,
+   "area": 0
+  },
+  {
+   "osm": "way/974931697",
+   "cat": "park",
+   "name": "คณะวิทยาศาสตร์และเทคโนโลยี",
+   "nameEn": "คณะวิทยาศาสตร์และเทคโนโลยี",
+   "lat": 19.021428,
+   "lng": 98.925481,
+   "area": 106532
+  },
+  {
+   "osm": "relation/18958346",
+   "cat": "park",
+   "name": "ช้างทองเฮอริเทจพาร์ค",
+   "nameEn": "Changthong Heritage Park",
+   "lat": 18.863889,
+   "lng": 98.992541,
+   "area": 96610
+  },
+  {
+   "osm": "way/459675021",
+   "cat": "park",
+   "name": "น้ำพุร้อนบ้านหนองครก",
+   "nameEn": "Nong Krok Hot Spring",
+   "lat": 19.418373,
+   "lng": 99.151389,
+   "area": 10178
+  },
+  {
+   "osm": "way/95223020",
+   "cat": "park",
+   "name": "น้ำพุร้อนสันกำแพง",
+   "nameEn": "Sankampaeng Hot Springs",
+   "lat": 18.815824,
+   "lng": 99.228107,
+   "area": 196772,
+   "web": "https://www.skphotsprings.com/",
+   "hours": "Mo-Su 08:00-18:00"
+  },
+  {
+   "osm": "way/342232269",
+   "cat": "park",
+   "name": "ป่าเปียก",
+   "nameEn": "ป่าเปียก",
+   "lat": 19.130868,
+   "lng": 99.2293,
+   "area": 5880
+  },
+  {
+   "osm": "way/733470956",
+   "cat": "park",
+   "name": "ภราดร ฟาร์ม",
+   "nameEn": "Paradon Farm",
+   "lat": 18.738977,
+   "lng": 98.932217,
+   "area": 13915
+  },
+  {
+   "osm": "way/186782433",
+   "cat": "park",
+   "name": "มหกรรมพืชสวน โลกเฉลิมพระเกียรติฯ",
+   "nameEn": "Royal Flora Ratchaphruek Park",
+   "lat": 18.751104,
+   "lng": 98.923164,
+   "area": 754127
+  },
+  {
+   "osm": "way/329244417",
+   "cat": "park",
+   "name": "ลานกิจกรรม",
+   "nameEn": "ลานกิจกรรม",
+   "lat": 18.806223,
+   "lng": 98.986754,
+   "area": 5851
+  },
+  {
+   "osm": "way/237481813",
+   "cat": "park",
+   "name": "ลานควายยิ้ม",
+   "nameEn": "Khwai Yim Lawn",
+   "lat": 18.805662,
+   "lng": 98.951375,
+   "area": 9792
+  },
+  {
+   "osm": "way/329069041",
+   "cat": "park",
+   "name": "ลานจตุราคาร",
+   "nameEn": "ลานจตุราคาร",
+   "lat": 18.807196,
+   "lng": 98.986711,
+   "area": 1330
+  },
+  {
+   "osm": "way/553959699",
+   "cat": "park",
+   "name": "ลานจอดรถม่วง",
+   "nameEn": "ลานจอดรถม่วง",
+   "lat": 18.799712,
+   "lng": 98.94782,
+   "area": 630
+  },
+  {
+   "osm": "way/369336644",
+   "cat": "park",
+   "name": "ลานพระวิษณุกรรม คณะวิศวกรรมศาสตร์",
+   "nameEn": "ลานพระวิษณุกรรม คณะวิศวกรรมศาสตร์",
+   "lat": 18.794585,
+   "lng": 98.951696,
+   "area": 453
+  },
+  {
+   "osm": "way/154258748",
+   "cat": "park",
+   "name": "ลานวิศวะรวมใจ",
+   "nameEn": "ลานวิศวะรวมใจ",
+   "lat": 18.794078,
+   "lng": 98.95122,
+   "area": 7644
+  },
+  {
+   "osm": "way/236029368",
+   "cat": "park",
+   "name": "ลานออกกำลังกาย",
+   "nameEn": "Rajapruek Sports Park",
+   "lat": 18.745472,
+   "lng": 98.925551,
+   "area": 68153
+  },
+  {
+   "osm": "way/334520909",
+   "cat": "park",
+   "name": "วัดหัวหนอง",
+   "nameEn": "Wat Hua Nong",
+   "lat": 18.748922,
+   "lng": 99.005616,
+   "area": 14274
+  },
+  {
+   "osm": "node/2627037123",
+   "cat": "park",
+   "name": "ศาลาเอนกประสงค์บ้านผานัง",
+   "nameEn": "ศาลาเอนกประสงค์บ้านผานัง",
+   "lat": 18.49867,
+   "lng": 98.409035,
+   "area": 0
+  },
+  {
+   "osm": "node/6681138614",
+   "cat": "park",
+   "name": "ศูนย์เรียนรู้เศรษฐกิจพอเพียงม่อนแสงจันทร์",
+   "nameEn": "ศูนย์เรียนรู้เศรษฐกิจพอเพียงม่อนแสงจันทร์",
+   "lat": 19.108139,
+   "lng": 99.168784,
+   "area": 0,
+   "hours": "Mo-Fr 08:00-17:00"
+  },
+  {
+   "osm": "way/341366722",
+   "cat": "park",
+   "name": "สนามกีฬากลาง",
+   "nameEn": "สนามกีฬากลาง",
+   "lat": 19.126761,
+   "lng": 99.173526,
+   "area": 37478
+  },
+  {
+   "osm": "node/2627044419",
+   "cat": "park",
+   "name": "สนามกีฬาหมู่บ้านบ้านผานัง",
+   "nameEn": "สนามกีฬาหมู่บ้านบ้านผานัง",
+   "lat": 18.502756,
+   "lng": 98.408782,
+   "area": 0
+  },
+  {
+   "osm": "way/237481870",
+   "cat": "park",
+   "name": "สนามคณะวิทยาศาสตร์",
+   "nameEn": "สนามคณะวิทยาศาสตร์",
+   "lat": 18.802862,
+   "lng": 98.956805,
+   "area": 135
+  },
+  {
+   "osm": "way/332665459",
+   "cat": "park",
+   "name": "สนามบาสหอแม่เหียะ",
+   "nameEn": "สนามบาสหอแม่เหียะ",
+   "lat": 18.764289,
+   "lng": 98.938691,
+   "area": 1793
+  },
+  {
+   "osm": "way/312363358",
+   "cat": "park",
+   "name": "สนามยิงปืน",
+   "nameEn": "สนามยิงปืน",
+   "lat": 18.798335,
+   "lng": 98.957988,
+   "area": 6130
+  },
+  {
+   "osm": "relation/20066992",
+   "cat": "park",
+   "name": "สวนกาญจนาภิเษก",
+   "nameEn": "Kanchanpisek Park",
+   "lat": 18.779736,
+   "lng": 98.977688,
+   "area": 26635
+  },
+  {
+   "osm": "way/763629806",
+   "cat": "park",
+   "name": "สวนงานหนักไม่เคยฆ่าคน",
+   "nameEn": "สวนงานหนักไม่เคยฆ่าคน",
+   "lat": 18.894656,
+   "lng": 99.010215,
+   "area": 19732
+  },
+  {
+   "osm": "way/553961614",
+   "cat": "park",
+   "name": "สวนดอกไม้",
+   "nameEn": "Flower Park",
+   "lat": 18.793957,
+   "lng": 98.959071,
+   "area": 3595
+  },
+  {
+   "osm": "way/56175023",
+   "cat": "park",
+   "name": "สวนทวีชล",
+   "nameEn": "Tweechol Botanical Garden",
+   "lat": 18.860001,
+   "lng": 99.098634,
+   "area": 646760
+  },
+  {
+   "osm": "way/23973788",
+   "cat": "park",
+   "name": "สวนบวกหาด",
+   "nameEn": "Nong Buak Haad Park",
+   "lat": 18.782289,
+   "lng": 98.979272,
+   "area": 31815,
+   "hours": "Mo-Su 05:00-21:00"
+  },
+  {
+   "osm": "way/552643725",
+   "cat": "park",
+   "name": "สวนประธานพร",
+   "nameEn": "สวนประธานพร",
+   "lat": 18.769574,
+   "lng": 99.025449,
+   "area": 335
+  },
+  {
+   "osm": "way/500201001",
+   "cat": "park",
+   "name": "สวนปาล์ม",
+   "nameEn": "CMU Palm Park",
+   "lat": 18.800619,
+   "lng": 98.954764,
+   "area": 25390
+  },
+  {
+   "osm": "way/465350014",
+   "cat": "park",
+   "name": "สวนป่าแม่หอพระ",
+   "nameEn": "Woodland Park",
+   "lat": 19.096322,
+   "lng": 99.083162,
+   "area": 17871
+  },
+  {
+   "osm": "node/7567811863",
+   "cat": "park",
+   "name": "สวนป้อหมื่น",
+   "nameEn": "สวนป้อหมื่น",
+   "lat": 18.436869,
+   "lng": 98.681739,
+   "area": 0,
+   "hours": "Mo-Sa 10:00-20:00"
+  },
+  {
+   "osm": "way/544485330",
+   "cat": "park",
+   "name": "สวนรื่นฤดี",
+   "nameEn": "สวนรื่นฤดี",
+   "lat": 18.807234,
+   "lng": 98.987867,
+   "area": 4097
+  },
+  {
+   "osm": "way/79895458",
+   "cat": "park",
+   "name": "สวนรุกขชาติห้วยแก้ว",
+   "nameEn": "Huay Kaew Arboretum",
+   "lat": 18.808485,
+   "lng": 98.950917,
+   "area": 192444
+  },
+  {
+   "osm": "way/243766789",
+   "cat": "park",
+   "name": "สวนลานนา ร.9",
+   "nameEn": "King Rama IX Park",
+   "lat": 18.820799,
+   "lng": 98.978395,
+   "area": 197324
+  },
+  {
+   "osm": "way/151714957",
+   "cat": "park",
+   "name": "สวนวิทยารมภ์",
+   "nameEn": "Suan Witthaya Rom",
+   "lat": 18.702569,
+   "lng": 99.007923,
+   "area": 191928
+  },
+  {
+   "osm": "way/88998233",
+   "cat": "park",
+   "name": "สวนสมโภชเชียงใหม่ ๗๐๐ ปี",
+   "nameEn": "700 year park",
+   "lat": 18.753743,
+   "lng": 99.032922,
+   "area": 24770,
+   "hours": "Mo-Su 06:00-21:00"
+  },
+  {
+   "osm": "relation/10552530",
+   "cat": "park",
+   "name": "สวนสัก",
+   "nameEn": "Suan Sak",
+   "lat": 18.805189,
+   "lng": 98.952487,
+   "area": 124648
+  },
+  {
+   "osm": "way/754816144",
+   "cat": "park",
+   "name": "สวนสาธารณะป้อมหายยา",
+   "nameEn": "สวนสาธารณะป้อมหายยา",
+   "lat": 18.776167,
+   "lng": 98.976936,
+   "area": 4919
+  },
+  {
+   "osm": "way/249673656",
+   "cat": "park",
+   "name": "สวนสาธารณะรถไฟเชียงใหม่",
+   "nameEn": "Railway Park",
+   "lat": 18.787096,
+   "lng": 99.016383,
+   "area": 100740
+  },
+  {
+   "osm": "way/411581224",
+   "cat": "park",
+   "name": "สวนสุขภาพ",
+   "nameEn": "Suan Sukkhaphap",
+   "lat": 18.685813,
+   "lng": 98.995334,
+   "area": 3617
+  },
+  {
+   "osm": "way/341729093",
+   "cat": "park",
+   "name": "สวนสุขภาพ บ้านชัยพฤกษ์",
+   "nameEn": "Suan Sukkhaphap Ban Chaiyaphruek",
+   "lat": 18.75518,
+   "lng": 99.018239,
+   "area": 3539
+  },
+  {
+   "osm": "way/555907037",
+   "cat": "park",
+   "name": "สวนสุขภาพ สพส.",
+   "nameEn": "สวนสุขภาพ สพส.",
+   "lat": 18.838723,
+   "lng": 98.969526,
+   "area": 408
+  },
+  {
+   "osm": "way/260020145",
+   "cat": "park",
+   "name": "สวนสุขภาพบ้านเด่น",
+   "nameEn": "Sukkhaphap Ban Den Park",
+   "lat": 18.772363,
+   "lng": 99.005802,
+   "area": 19965
+  },
+  {
+   "osm": "node/7134739593",
+   "cat": "park",
+   "name": "สวนสุขภาพวังซ้าย",
+   "nameEn": "สวนสุขภาพวังซ้าย",
+   "lat": 18.897328,
+   "lng": 99.011207,
+   "area": 0
+  },
+  {
+   "osm": "way/904363851",
+   "cat": "park",
+   "name": "สวนสุขภาพเฉลิมพระเกียรติรัชกาลที่ 9",
+   "nameEn": "Chaloem Phrakiat Health Park Chiang Dao",
+   "lat": 19.73924,
+   "lng": 98.972504,
+   "area": 53005
+  },
+  {
+   "osm": "way/458229918",
+   "cat": "park",
+   "name": "สวนสูขภาพเทศบาลตำบลดอยสะเก๊ด",
+   "nameEn": "สวนสูขภาพเทศบาลตำบลดอยสะเก๊ด",
+   "lat": 18.86952,
+   "lng": 99.138407,
+   "area": 1011
+  },
+  {
+   "osm": "way/733470954",
+   "cat": "park",
+   "name": "สวนหย่อมน้อยๆๆ กับ วงเวียนน้ำพุ หน้า วิทยาลัย สื่อ",
+   "nameEn": "สวนหย่อมน้อยๆๆ กับ วงเวียนน้ำพุ หน้า วิทยาลัย สื่อ",
+   "lat": 18.800561,
+   "lng": 98.950733,
+   "area": 1151
+  },
+  {
+   "osm": "way/561448958",
+   "cat": "park",
+   "name": "สวนหย่อมหน้าตึกชีวะ",
+   "nameEn": "สวนหย่อมหน้าตึกชีวะ",
+   "lat": 18.802129,
+   "lng": 98.952784,
+   "area": 6031
+  },
+  {
+   "osm": "node/7100517780",
+   "cat": "park",
+   "name": "สวนอินทนิล",
+   "nameEn": "Intanin Park",
+   "lat": 18.89601,
+   "lng": 99.013678,
+   "area": 0
+  },
+  {
+   "osm": "way/953259054",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติฯ อบจ.เชียงใหม่",
+   "nameEn": "Chaloem Phrakiat Park",
+   "lat": 18.833786,
+   "lng": 98.965989,
+   "area": 136646
+  },
+  {
+   "osm": "node/7100562797",
+   "cat": "park",
+   "name": "สวนเศรษฐศาสตร์",
+   "nameEn": "Econ Park",
+   "lat": 18.897642,
+   "lng": 99.015085,
+   "area": 0
+  },
+  {
+   "osm": "way/1113305913",
+   "cat": "park",
+   "name": "สวนแก้วคำเอ้ย",
+   "nameEn": "KK Park",
+   "lat": 18.814897,
+   "lng": 99.023487,
+   "area": 40671
+  },
+  {
+   "osm": "node/14114186603",
+   "cat": "park",
+   "name": "สะกิดจิ้น tattoo",
+   "nameEn": "Sakitgin tattoo",
+   "lat": 18.950584,
+   "lng": 98.995132,
+   "area": 0,
+   "hours": "10.00 - 23.00"
+  },
+  {
+   "osm": "way/200619567",
+   "cat": "park",
+   "name": "สำนักส่งเสริมศิลปวัฒนธรรม มหาวิทยาลัยเชียงใหม่",
+   "nameEn": "Center for the Promotion of Arts and Culture Chiang Mai University",
+   "lat": 18.792615,
+   "lng": 98.963049,
+   "area": 175555
+  },
+  {
+   "osm": "node/3485552767",
+   "cat": "park",
+   "name": "หอเจ้านายหลวง",
+   "nameEn": "หอเจ้านายหลวง",
+   "lat": 19.078345,
+   "lng": 99.178037,
+   "area": 0
+  },
+  {
+   "osm": "way/726606026",
+   "cat": "park",
+   "name": "อุทยานวิทยาศาสตร์ภาคเหนือ (เชียงใหม่)",
+   "nameEn": "STeP - Science and Technology Park",
+   "lat": 18.764685,
+   "lng": 98.937032,
+   "area": 41821,
+   "web": "https://www.step.cmu.ac.th/",
+   "hours": "Mo-Fr 08:00-17:00"
+  },
+  {
+   "osm": "node/13428457524",
+   "cat": "park",
+   "name": "เลควิลล์แม่โจ้",
+   "nameEn": "Lakeview",
+   "lat": 18.906221,
+   "lng": 99.036296,
+   "area": 0
+  },
+  {
+   "osm": "node/7062211258",
+   "cat": "park",
+   "name": "เวียงกุมกาม",
+   "nameEn": "Wiangkumkam",
+   "lat": 18.751044,
+   "lng": 98.999442,
+   "area": 0
+  },
+  {
+   "osm": "node/10609570159",
+   "cat": "park",
+   "name": "โต๊ะสาธารณะ",
+   "nameEn": "โต๊ะสาธารณะ",
+   "lat": 18.797006,
+   "lng": 98.951637,
+   "area": 0,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/582887578",
+   "cat": "track",
+   "name": "Running Track",
+   "nameEn": "Running Track",
+   "lat": 18.783515,
+   "lng": 99.022218,
+   "area": 2568
+  },
+  {
+   "osm": "relation/9045110",
+   "cat": "track",
+   "name": "สนามจักรยาน สนามกีฬาสมโภชเชียงใหม่",
+   "nameEn": "สนามจักรยาน สนามกีฬาสมโภชเชียงใหม่",
+   "lat": 18.843436,
+   "lng": 98.957445,
+   "area": 10370,
+   "sport": "cycling"
+  }
+ ]
+}

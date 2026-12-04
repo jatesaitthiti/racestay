@@ -1,0 +1,630 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Phuket",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/1051082721",
+   "cat": "gym",
+   "name": "Apollo Gym",
+   "nameEn": "Apollo Gym",
+   "lat": 7.769141,
+   "lng": 98.313795,
+   "sport": "muaythai;fitness"
+  },
+  {
+   "osm": "node/11260388944",
+   "cat": "gym",
+   "name": "Atmanjai Detox Yoga Wellness",
+   "nameEn": "Atmanjai Detox Yoga Wellness",
+   "lat": 7.79856,
+   "lng": 98.336413,
+   "web": "https://www.atmanjai.com",
+   "hours": "Mo-Su 08:00-20:00",
+   "sport": "yoga;fitness"
+  },
+  {
+   "osm": "node/3120957151",
+   "cat": "gym",
+   "name": "Belove Yoga Rooftop Studio",
+   "nameEn": "Belove Yoga Rooftop Studio",
+   "lat": 7.829689,
+   "lng": 98.304783,
+   "web": "https://www.facebook.com/Feelhappydoingyoga",
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/758915846",
+   "cat": "gym",
+   "name": "Cardio Gym",
+   "nameEn": "Cardio Gym",
+   "lat": 8.048419,
+   "lng": 98.35298
+  },
+  {
+   "osm": "node/10310413380",
+   "cat": "gym",
+   "name": "Chalong Gym",
+   "nameEn": "Chalong Gym",
+   "lat": 7.831468,
+   "lng": 98.344781
+  },
+  {
+   "osm": "node/7180103009",
+   "cat": "gym",
+   "name": "Delta fitness",
+   "nameEn": "Delta fitness",
+   "lat": 7.819571,
+   "lng": 98.340026,
+   "hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/11743343794",
+   "cat": "gym",
+   "name": "Don's gym",
+   "nameEn": "Don's gym",
+   "lat": 7.821506,
+   "lng": 98.301515
+  },
+  {
+   "osm": "node/11021360005",
+   "cat": "gym",
+   "name": "Emerald Muay Thaï Gym",
+   "nameEn": "Emerald Muay Thaï Gym",
+   "lat": 7.780868,
+   "lng": 98.325053,
+   "web": "https://www.emerald-gym.com",
+   "hours": "Mo-Sa 08:00-20:00"
+  },
+  {
+   "osm": "way/1068877911",
+   "cat": "gym",
+   "name": "FX Fitness Gym",
+   "nameEn": "FX Fitness Gym",
+   "lat": 7.780648,
+   "lng": 98.32918,
+   "web": "https://www.fxfitnessphuket.com/",
+   "brand": "FX Fitness Gym",
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/1067900848",
+   "cat": "gym",
+   "name": "FX Fitness Power Gym",
+   "nameEn": "FX Fitness Power Gym",
+   "lat": 7.780307,
+   "lng": 98.329139,
+   "web": "https://www.fxfitnessphuket.com/",
+   "hours": "Mo-Su 09:00-21:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/14119610053",
+   "cat": "gym",
+   "name": "Fitness Hero",
+   "nameEn": "Fitness Hero",
+   "lat": 7.994442,
+   "lng": 98.333952,
+   "hours": "Mo-Sa 06:00-00:00",
+   "sport": "fitness;yoga"
+  },
+  {
+   "osm": "node/13864772901",
+   "cat": "gym",
+   "name": "Fitness Hero Sports Club",
+   "nameEn": "Fitness Hero Sports Club",
+   "lat": 7.892516,
+   "lng": 98.294967,
+   "hours": "Mo-Su 06:00-23:00"
+  },
+  {
+   "osm": "node/7101503634",
+   "cat": "gym",
+   "name": "Fitness o9n 2nd Floor",
+   "nameEn": "Fitness o9n 2nd Floor",
+   "lat": 7.81996,
+   "lng": 98.302253,
+   "sport": "fitness"
+  },
+  {
+   "osm": "way/1073027231",
+   "cat": "gym",
+   "name": "Float Indigo",
+   "nameEn": "Float Indigo",
+   "lat": 7.851509,
+   "lng": 98.348669,
+   "web": "https://www.floatindigo.com",
+   "sport": "swimming"
+  },
+  {
+   "osm": "node/10896244483",
+   "cat": "gym",
+   "name": "Gym studio",
+   "nameEn": "Gym studio",
+   "lat": 7.822723,
+   "lng": 98.338913
+  },
+  {
+   "osm": "way/1216050499",
+   "cat": "gym",
+   "name": "Hi GYM",
+   "nameEn": "Hi GYM",
+   "lat": 7.878988,
+   "lng": 98.380862,
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/2082838603",
+   "cat": "gym",
+   "name": "Hot Yoga",
+   "nameEn": "Hot Yoga",
+   "lat": 7.814834,
+   "lng": 98.300001,
+   "web": "https://www.katahotyoga.com",
+   "hours": "Mo-Su 08:30-19:30"
+  },
+  {
+   "osm": "way/1073027234",
+   "cat": "gym",
+   "name": "Hot yoga",
+   "nameEn": "Hot yoga",
+   "lat": 7.851428,
+   "lng": 98.348469,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11099506133",
+   "cat": "gym",
+   "name": "Kim White Yoga",
+   "nameEn": "Kim White Yoga",
+   "lat": 7.799853,
+   "lng": 98.329137,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11297946942",
+   "cat": "gym",
+   "name": "Laguna Wellness",
+   "nameEn": "Laguna Wellness",
+   "lat": 8.001808,
+   "lng": 98.296229
+  },
+  {
+   "osm": "node/4466223390",
+   "cat": "gym",
+   "name": "Lion muay thai",
+   "nameEn": "Lion muay thai",
+   "lat": 7.795182,
+   "lng": 98.318676
+  },
+  {
+   "osm": "way/1322431000",
+   "cat": "gym",
+   "name": "Motus Cultura",
+   "nameEn": "Motus Cultura",
+   "lat": 7.795911,
+   "lng": 98.315615
+  },
+  {
+   "osm": "node/11099499372",
+   "cat": "gym",
+   "name": "Nai Harn Gym",
+   "nameEn": "Nai Harn Gym",
+   "lat": 7.78883,
+   "lng": 98.316652
+  },
+  {
+   "osm": "node/11733286105",
+   "cat": "gym",
+   "name": "Nibbana Space",
+   "nameEn": "Nibbana Space",
+   "lat": 7.781643,
+   "lng": 98.313935,
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1073015908",
+   "cat": "gym",
+   "name": "Ona Active",
+   "nameEn": "Ona Active",
+   "lat": 7.857568,
+   "lng": 98.339681,
+   "web": "https://onaactive.com",
+   "sport": "pole_dance;fitness"
+  },
+  {
+   "osm": "way/1150296268",
+   "cat": "gym",
+   "name": "Phuket Grappling Academy",
+   "nameEn": "Phuket Grappling Academy",
+   "lat": 7.824442,
+   "lng": 98.330069,
+   "web": "https://instagram.com/phuketgrapplingacademy",
+   "hours": "Mo-Sa 09:00-21:00",
+   "sport": "grappling;bjj"
+  },
+  {
+   "osm": "node/7310866185",
+   "cat": "gym",
+   "name": "Porky's gym",
+   "nameEn": "Porky's gym",
+   "lat": 7.843256,
+   "lng": 98.302178
+  },
+  {
+   "osm": "way/1075580047",
+   "cat": "gym",
+   "name": "Republic Phuket Stadium",
+   "nameEn": "Republic Phuket Stadium",
+   "lat": 7.859185,
+   "lng": 98.340582,
+   "sport": "muaythai;fitness"
+  },
+  {
+   "osm": "way/475506292",
+   "cat": "gym",
+   "name": "SK-11 Gym",
+   "nameEn": "SK-11 Gym",
+   "lat": 7.824677,
+   "lng": 98.300587
+  },
+  {
+   "osm": "node/11765682534",
+   "cat": "gym",
+   "name": "Smith's gym",
+   "nameEn": "Smith's gym",
+   "lat": 7.819351,
+   "lng": 98.308207
+  },
+  {
+   "osm": "way/758915847",
+   "cat": "gym",
+   "name": "Strength Gym",
+   "nameEn": "Strength Gym",
+   "lat": 8.048334,
+   "lng": 98.353248
+  },
+  {
+   "osm": "node/9428647723",
+   "cat": "gym",
+   "name": "ThaiCamp fitness",
+   "nameEn": "ThaiCamp fitness",
+   "lat": 7.772963,
+   "lng": 98.322786
+  },
+  {
+   "osm": "node/11099639906",
+   "cat": "gym",
+   "name": "Traditional Ashtanga Yoga Shala",
+   "nameEn": "Traditional Ashtanga Yoga Shala",
+   "lat": 7.841096,
+   "lng": 98.341141,
+   "web": "https://taysp.com",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11220566867",
+   "cat": "gym",
+   "name": "UTimeFitness",
+   "nameEn": "UTimeFitness",
+   "lat": 7.986987,
+   "lng": 98.318844,
+   "web": "https://utimefitness.com/locations/blue-tree-phuket/"
+  },
+  {
+   "osm": "way/758914924",
+   "cat": "gym",
+   "name": "UWC Thailand Gymnasium",
+   "nameEn": "UWC Thailand Gymnasium",
+   "lat": 8.049616,
+   "lng": 98.352795
+  },
+  {
+   "osm": "way/1073021925",
+   "cat": "gym",
+   "name": "Unit 27",
+   "nameEn": "Unit 27",
+   "lat": 7.853215,
+   "lng": 98.346283
+  },
+  {
+   "osm": "way/1073020959",
+   "cat": "gym",
+   "name": "Unit 27 CrossFit",
+   "nameEn": "Unit 27 CrossFit",
+   "lat": 7.854399,
+   "lng": 98.343837,
+   "sport": "crossfit"
+  },
+  {
+   "osm": "way/1073350643",
+   "cat": "gym",
+   "name": "VK yoga",
+   "nameEn": "VK yoga",
+   "lat": 7.84109,
+   "lng": 98.362369,
+   "sport": "yoga"
+  },
+  {
+   "osm": "way/1049639856",
+   "cat": "gym",
+   "name": "Workout Club",
+   "nameEn": "Workout Club",
+   "lat": 7.881873,
+   "lng": 98.386809,
+   "web": "https://www.workoutclubthailand.com"
+  },
+  {
+   "osm": "node/11092828785",
+   "cat": "gym",
+   "name": "Yga Phuket on the beach",
+   "nameEn": "Yga Phuket on the beach",
+   "lat": 7.989098,
+   "lng": 98.289217,
+   "web": "https://yga.se/thailand",
+   "hours": "Tu,Th 07:00-08:00",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11137712337",
+   "cat": "gym",
+   "name": "Yoga Baan Dharmachati",
+   "nameEn": "Yoga Baan Dharmachati",
+   "lat": 7.934434,
+   "lng": 98.380072,
+   "web": "https://web.facebook.com/p/Yoga-Baan-Dharmachati-100063550482035",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11099646381",
+   "cat": "gym",
+   "name": "Yoga Republic",
+   "nameEn": "Yoga Republic",
+   "lat": 7.986724,
+   "lng": 98.318597,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/10958969029",
+   "cat": "gym",
+   "name": "Yoga Shala Rawai Phuket",
+   "nameEn": "Yoga Shala Rawai Phuket",
+   "lat": 7.768944,
+   "lng": 98.314699,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/9494404353",
+   "cat": "gym",
+   "name": "Yoga connection",
+   "nameEn": "Yoga connection",
+   "lat": 7.796821,
+   "lng": 98.327017,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/4348825693",
+   "cat": "gym",
+   "name": "คิงคา ศุภภะมวยไทย",
+   "nameEn": "Kingka Supa Muay Thai",
+   "lat": 7.789713,
+   "lng": 98.328235,
+   "web": "http://supamuaythaiphuket.com",
+   "hours": "Mo-Sa 07:00-20:30; Su 09:00-18:00"
+  },
+  {
+   "osm": "way/1547774159",
+   "cat": "gym",
+   "name": "ศูนย์กีฬาสะพานหินเทศบาลเมืองภูเก็ต",
+   "nameEn": "Saphan Hin Municipal Sports Center",
+   "lat": 7.864,
+   "lng": 98.398684,
+   "sport": "swimming;basketball;boules;tennis;table_tennis;badminton;soccer;futsal;running;fitness;volleyball;multi"
+  },
+  {
+   "osm": "node/4784229126",
+   "cat": "gym",
+   "name": "鲲鹏",
+   "nameEn": "鲲鹏",
+   "lat": 7.876452,
+   "lng": 98.387459
+  },
+  {
+   "osm": "node/6178364385",
+   "cat": "park",
+   "name": "Green elephant sanctuary park",
+   "nameEn": "Green elephant sanctuary park",
+   "lat": 7.978746,
+   "lng": 98.310295,
+   "area": 0,
+   "web": "https://www.green-elephantsanctuarypark.com",
+   "hours": "Mo-Su 09:00-17:00"
+  },
+  {
+   "osm": "way/473550729",
+   "cat": "park",
+   "name": "Kata Beach Community Park",
+   "nameEn": "Kata Beach Community Park",
+   "lat": 7.817196,
+   "lng": 98.299844,
+   "area": 9356
+  },
+  {
+   "osm": "way/553774836",
+   "cat": "park",
+   "name": "Layan National Park",
+   "nameEn": "Layan National Park",
+   "lat": 8.029196,
+   "lng": 98.288886,
+   "area": 23193
+  },
+  {
+   "osm": "node/7158063593",
+   "cat": "park",
+   "name": "Naiyang national Park",
+   "nameEn": "Naiyang national Park",
+   "lat": 8.102356,
+   "lng": 98.300154,
+   "area": 0
+  },
+  {
+   "osm": "way/195407248",
+   "cat": "park",
+   "name": "Park Garden",
+   "nameEn": "Park Garden",
+   "lat": 7.978069,
+   "lng": 98.278863,
+   "area": 84702
+  },
+  {
+   "osm": "way/651555931",
+   "cat": "park",
+   "name": "Phuket Botanic Garden",
+   "nameEn": "Phuket Botanic Garden",
+   "lat": 7.84831,
+   "lng": 98.346182,
+   "area": 25922
+  },
+  {
+   "osm": "node/7158071775",
+   "cat": "park",
+   "name": "Sirinart Naiyang Park",
+   "nameEn": "Sirinart Naiyang Park",
+   "lat": 8.092452,
+   "lng": 98.298878,
+   "area": 0
+  },
+  {
+   "osm": "way/1365347181",
+   "cat": "park",
+   "name": "Siwalee 1 Park",
+   "nameEn": "Siwalee 1 Park",
+   "lat": 7.838393,
+   "lng": 98.344466,
+   "area": 1653
+  },
+  {
+   "osm": "node/13238837609",
+   "cat": "park",
+   "name": "Street Wall Arts Kathu",
+   "nameEn": "Street Wall Arts Kathu",
+   "lat": 7.920286,
+   "lng": 98.336465,
+   "area": 0,
+   "hours": "24/7"
+  },
+  {
+   "osm": "node/5267632684",
+   "cat": "park",
+   "name": "Tha Chat Chai mangrove forest trail",
+   "nameEn": "Tha Chat Chai mangrove forest trail",
+   "lat": 8.192251,
+   "lng": 98.290041,
+   "area": 0
+  },
+  {
+   "osm": "node/13964500175",
+   "cat": "park",
+   "name": "The Pawket",
+   "nameEn": "The Pawket",
+   "lat": 7.892375,
+   "lng": 98.361216,
+   "area": 0
+  },
+  {
+   "osm": "way/806425782",
+   "cat": "park",
+   "name": "ทุ่งถลางชนะศึก",
+   "nameEn": "Thalang Victory Memorial Field",
+   "lat": 8.026542,
+   "lng": 98.319444,
+   "area": 233354,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/806425783",
+   "cat": "park",
+   "name": "วัดม่วงโกมารภัจจ์",
+   "nameEn": "วัดม่วงโกมารภัจจ์",
+   "lat": 8.032691,
+   "lng": 98.328683,
+   "area": 4149,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/753631725",
+   "cat": "park",
+   "name": "ศาลาประชาคม",
+   "nameEn": "ศาลาประชาคม",
+   "lat": 7.890726,
+   "lng": 98.402523,
+   "area": 20319
+  },
+  {
+   "osm": "way/553700377",
+   "cat": "park",
+   "name": "สวนสะพานหิน",
+   "nameEn": "Sapan Hin Park",
+   "lat": 7.864985,
+   "lng": 98.399621,
+   "area": 283499
+  },
+  {
+   "osm": "way/507767694",
+   "cat": "park",
+   "name": "สวนสาธารณะลานกีฬาอำเภอกะทู้",
+   "nameEn": "Amphoe Kathu Park and Recreation Ground",
+   "lat": 7.903848,
+   "lng": 98.351078,
+   "area": 40323
+  },
+  {
+   "osm": "relation/16862793",
+   "cat": "park",
+   "name": "สวนสาธารณะเขารัง",
+   "nameEn": "สวนสาธารณะเขารัง",
+   "lat": 7.893383,
+   "lng": 98.379974,
+   "area": 24710
+  },
+  {
+   "osm": "way/553699623",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ",
+   "nameEn": "Chaloem Phrakiat Park",
+   "lat": 7.875352,
+   "lng": 98.374658,
+   "area": 1148901
+  },
+  {
+   "osm": "way/268298982",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 72 พรรษา มหาราชินี",
+   "nameEn": "Her Majesty the Queen's 72nd Anniversary Park",
+   "lat": 7.885364,
+   "lng": 98.391679,
+   "area": 17031
+  },
+  {
+   "osm": "way/388939012",
+   "cat": "track",
+   "name": "Carting",
+   "nameEn": "Carting",
+   "lat": 7.823108,
+   "lng": 98.333783,
+   "area": 18426,
+   "sport": "karting"
+  },
+  {
+   "osm": "way/591480532",
+   "cat": "track",
+   "name": "Mountain bike race track",
+   "nameEn": "Mountain bike race track",
+   "lat": 8.036622,
+   "lng": 98.317289,
+   "area": 111291,
+   "sport": "bmx"
+  }
+ ]
+}

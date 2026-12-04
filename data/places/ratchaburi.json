@@ -1,0 +1,142 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Ratchaburi",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/816407175",
+   "cat": "gym",
+   "name": "ศูนย์เยาวชน",
+   "nameEn": "Youth Center",
+   "lat": 13.69386,
+   "lng": 99.847856
+  },
+  {
+   "osm": "way/547609159",
+   "cat": "park",
+   "name": "Sacred Heart Park",
+   "nameEn": "Sacred Heart Park",
+   "lat": 13.456618,
+   "lng": 99.886678,
+   "area": 3376
+  },
+  {
+   "osm": "way/620814518",
+   "cat": "park",
+   "name": "ลานกีฬาต้านยาเสพติด",
+   "nameEn": "ลานกีฬาต้านยาเสพติด",
+   "lat": 13.820307,
+   "lng": 99.867858,
+   "area": 7995
+  },
+  {
+   "osm": "way/620818125",
+   "cat": "park",
+   "name": "สวนกีฬาริมน้ำ และศาลเจ้าแม่บ้านโป่ง",
+   "nameEn": "สวนกีฬาริมน้ำ และศาลเจ้าแม่บ้านโป่ง",
+   "lat": 13.812362,
+   "lng": 99.871644,
+   "area": 110293
+  },
+  {
+   "osm": "way/817082990",
+   "cat": "park",
+   "name": "สวนช้างทางรถไฟ",
+   "nameEn": "Railway Elephant Park",
+   "lat": 13.696656,
+   "lng": 99.852116,
+   "area": 1274
+  },
+  {
+   "osm": "way/1160795256",
+   "cat": "park",
+   "name": "สวนรุกขชาติถ้ำจอมพล",
+   "nameEn": "Chom Phon Cave Arboretum",
+   "lat": 13.626932,
+   "lng": 99.588023,
+   "area": 147535
+  },
+  {
+   "osm": "way/547609157",
+   "cat": "park",
+   "name": "สวนสาธารณะจักรีอนุสรณ์สถาน",
+   "nameEn": "Chakkri National Monument Public Park",
+   "lat": 13.521212,
+   "lng": 99.789471,
+   "area": 76987
+  },
+  {
+   "osm": "way/1160794993",
+   "cat": "park",
+   "name": "สวนสุขภาพราชพฤกษ์",
+   "nameEn": "สวนสุขภาพราชพฤกษ์",
+   "lat": 13.618526,
+   "lng": 99.584442,
+   "area": 97009
+  },
+  {
+   "osm": "node/7153534600",
+   "cat": "park",
+   "name": "สวนเกษตรอินทรีย์ ชร รถรับจ้าง",
+   "nameEn": "สวนเกษตรอินทรีย์ ชร รถรับจ้าง",
+   "lat": 13.484533,
+   "lng": 99.726357,
+   "area": 0,
+   "hours": "Mo-Sa 08:00-18:00"
+  },
+  {
+   "osm": "way/766513995",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 60 พรรษา",
+   "nameEn": "The Commemorating his Majesty the King's 60 Birthday Anniversary Park",
+   "lat": 13.538208,
+   "lng": 99.825682,
+   "area": 31413
+  },
+  {
+   "osm": "way/620812688",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ ร.9",
+   "nameEn": "สวนเฉลิมพระเกียรติ ร.9",
+   "lat": 13.822064,
+   "lng": 99.875806,
+   "area": 426355
+  },
+  {
+   "osm": "node/9619802146",
+   "cat": "park",
+   "name": "หมู่บ้านอัคสรา",
+   "nameEn": "aksara village",
+   "lat": 13.515368,
+   "lng": 99.806856,
+   "area": 0
+  },
+  {
+   "osm": "way/816381233",
+   "cat": "park",
+   "name": "หาดทรายโพธาราม",
+   "nameEn": "Haadsai Photharam",
+   "lat": 13.695578,
+   "lng": 99.847869,
+   "area": 136748
+  },
+  {
+   "osm": "way/827561501",
+   "cat": "park",
+   "name": "อุทยานธรรมชาติวิทยาตามพระราชดำริสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี",
+   "nameEn": "Suan Phueng Nature Education Park",
+   "lat": 13.521361,
+   "lng": 99.245591,
+   "area": 18960
+  },
+  {
+   "osm": "way/1160795734",
+   "cat": "park",
+   "name": "เทศบาลตำบลจอมบึง",
+   "nameEn": "เทศบาลตำบลจอมบึง",
+   "lat": 13.62537,
+   "lng": 99.583115,
+   "area": 8961
+  }
+ ]
+}

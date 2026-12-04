@@ -1,0 +1,242 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Chanthaburi",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/12492302726",
+   "cat": "gym",
+   "name": "Zen Space",
+   "nameEn": "Zen Space",
+   "lat": 12.602856,
+   "lng": 102.111656,
+   "web": "jrd_toey@hotmail.com",
+   "hours": "Mo-Su 07:00-22:00",
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/11515718939",
+   "cat": "gym",
+   "name": "มายสเปซโยคะ อิน เดอะ การ์เด้น",
+   "nameEn": "MySpace Yoga in the garden",
+   "lat": 12.590502,
+   "lng": 102.046514,
+   "sport": "yoga"
+  },
+  {
+   "osm": "node/13670734808",
+   "cat": "gym",
+   "name": "โปรฟิตเนส จันทบุรี ( Pro fitness )",
+   "nameEn": "โปรฟิตเนส จันทบุรี ( Pro fitness )",
+   "lat": 12.592869,
+   "lng": 102.112909,
+   "hours": "Mo-Su 07:00-23:00",
+   "sport": "fitness;yoga;running;cycling;multi"
+  },
+  {
+   "osm": "way/563911027",
+   "cat": "gym",
+   "name": "โรงยิมปิด",
+   "nameEn": "โรงยิมปิด",
+   "lat": 12.662162,
+   "lng": 102.10248
+  },
+  {
+   "osm": "way/563913144",
+   "cat": "gym",
+   "name": "โรงยิมเปิด",
+   "nameEn": "โรงยิมเปิด",
+   "lat": 12.660869,
+   "lng": 102.101348
+  },
+  {
+   "osm": "way/617580946",
+   "cat": "park",
+   "name": "Garden",
+   "nameEn": "Garden",
+   "lat": 12.455436,
+   "lng": 102.221302,
+   "area": 25134
+  },
+  {
+   "osm": "way/161196493",
+   "cat": "park",
+   "name": "Natural Garden",
+   "nameEn": "Natural Garden",
+   "lat": 12.922968,
+   "lng": 102.246374,
+   "area": 8766
+  },
+  {
+   "osm": "way/854090365",
+   "cat": "park",
+   "name": "Park - Village",
+   "nameEn": "Park - Village",
+   "lat": 12.590926,
+   "lng": 102.137054,
+   "area": 2321
+  },
+  {
+   "osm": "way/617582005",
+   "cat": "park",
+   "name": "park",
+   "nameEn": "park",
+   "lat": 12.451146,
+   "lng": 102.219327,
+   "area": 30019
+  },
+  {
+   "osm": "way/27163537",
+   "cat": "park",
+   "name": "ทุ่งนาเชย",
+   "nameEn": "ทุ่งนาเชย",
+   "lat": 12.604766,
+   "lng": 102.10561,
+   "area": 138533
+  },
+  {
+   "osm": "way/551856074",
+   "cat": "park",
+   "name": "น้ำพุทะเลสาบ",
+   "nameEn": "น้ำพุทะเลสาบ",
+   "lat": 12.639794,
+   "lng": 102.08589,
+   "area": 11036
+  },
+  {
+   "osm": "way/617583011",
+   "cat": "park",
+   "name": "สถานที่ออกกำลังกาย สนามบาสเก็ตบอล แบตมินตัน",
+   "nameEn": "park",
+   "lat": 12.453677,
+   "lng": 102.221618,
+   "area": 9916
+  },
+  {
+   "osm": "way/552566123",
+   "cat": "park",
+   "name": "สวน 60 ปี",
+   "nameEn": "สวน 60 ปี",
+   "lat": 12.605498,
+   "lng": 102.108211,
+   "area": 3862
+  },
+  {
+   "osm": "way/1160858349",
+   "cat": "park",
+   "name": "สวนพฤกษศาสตร์ป่าชายเลนนานาชาติ ร.9",
+   "nameEn": "International Mangrove Botanical Garden Rama IX",
+   "lat": 12.527275,
+   "lng": 102.097546,
+   "area": 538718
+  },
+  {
+   "osm": "way/551753167",
+   "cat": "park",
+   "name": "สวนร่มเกล้า",
+   "nameEn": "สวนร่มเกล้า",
+   "lat": 12.479602,
+   "lng": 102.066068,
+   "area": 8781
+  },
+  {
+   "osm": "way/518184359",
+   "cat": "park",
+   "name": "สวนสาธารณะ 5 ธันวามหาราช",
+   "nameEn": "สวนสาธารณะ 5 ธันวามหาราช",
+   "lat": 12.606095,
+   "lng": 102.112199,
+   "area": 4515
+  },
+  {
+   "osm": "way/551856033",
+   "cat": "park",
+   "name": "สวนสาธารณะ 80 ปี",
+   "nameEn": "สวนสาธารณะ 80 ปี",
+   "lat": 12.637264,
+   "lng": 102.089773,
+   "area": 13353
+  },
+  {
+   "osm": "way/854092600",
+   "cat": "park",
+   "name": "สวนสาธารณะภักดีรำไพ",
+   "nameEn": "สวนสาธารณะภักดีรำไพ",
+   "lat": 12.599165,
+   "lng": 102.126008,
+   "area": 114948
+  },
+  {
+   "osm": "relation/7480662",
+   "cat": "park",
+   "name": "สวนสาธารณะสมเด็จพระเจ้าตากสินมหาราช",
+   "nameEn": "King Taksin The Great Park",
+   "lat": 12.604591,
+   "lng": 102.105459,
+   "area": 398531
+  },
+  {
+   "osm": "way/516323232",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ ร.9 จังหวัดจันทบุรี",
+   "nameEn": "สวนสาธารณะเฉลิมพระเกียรติ ร.9 จังหวัดจันทบุรี",
+   "lat": 12.593649,
+   "lng": 102.085671,
+   "area": 363304
+  },
+  {
+   "osm": "way/551774495",
+   "cat": "park",
+   "name": "สวนสุขภาพ",
+   "nameEn": "สวนสุขภาพ",
+   "lat": 12.614212,
+   "lng": 102.114009,
+   "area": 3804
+  },
+  {
+   "osm": "way/617582967",
+   "cat": "park",
+   "name": "สวนหย่อม ลานกีฬา สาธารณะ",
+   "nameEn": "park",
+   "lat": 12.453442,
+   "lng": 102.22034,
+   "area": 12879
+  },
+  {
+   "osm": "way/558445768",
+   "cat": "park",
+   "name": "สวนไลออนส์",
+   "nameEn": "สวนไลออนส์",
+   "lat": 12.607288,
+   "lng": 102.10746,
+   "area": 2612
+  },
+  {
+   "osm": "node/4633573274",
+   "cat": "park",
+   "name": "อุทยานแห่งชาติเขาสิบห้าชั้น",
+   "nameEn": "Khao Sip Ha Chan National Park",
+   "lat": 13.175745,
+   "lng": 102.00204,
+   "area": 0
+  },
+  {
+   "osm": "node/8898039701",
+   "cat": "park",
+   "name": "อ่างเก็บน้ำดอนยัง",
+   "nameEn": "อ่างเก็บน้ำดอนยัง",
+   "lat": 12.595066,
+   "lng": 102.129799,
+   "area": 0
+  },
+  {
+   "osm": "way/961917070",
+   "cat": "park",
+   "name": "โครงการสวนป่าภูมิรักษ์",
+   "nameEn": "โครงการสวนป่าภูมิรักษ์",
+   "lat": 12.588363,
+   "lng": 102.142887,
+   "area": 9612
+  }
+ ]
+}

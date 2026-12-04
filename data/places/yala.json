@@ -1,0 +1,55 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Yala",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/10861652528",
+   "cat": "park",
+   "name": "Ban Lang National Park",
+   "nameEn": "Ban Lang National Park",
+   "lat": 6.199416,
+   "lng": 101.171999,
+   "area": 0,
+   "hours": "Mo-Su 08:00-17:00"
+  },
+  {
+   "osm": "node/10926304351",
+   "cat": "park",
+   "name": "Nok Noi Waterfall Labu Mine",
+   "nameEn": "Nok Noi Waterfall Labu Mine",
+   "lat": 6.277849,
+   "lng": 101.107132,
+   "area": 0
+  },
+  {
+   "osm": "way/1544864915",
+   "cat": "park",
+   "name": "สวนขวัญเมือง",
+   "nameEn": "Kwan Mueang Park",
+   "lat": 6.541055,
+   "lng": 101.275154,
+   "area": 388461
+  },
+  {
+   "osm": "way/937114158",
+   "cat": "park",
+   "name": "สวนสุดสยาม",
+   "nameEn": "สวนสุดสยาม",
+   "lat": 5.767062,
+   "lng": 101.071234,
+   "area": 428759,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/154325442",
+   "cat": "track",
+   "name": "สนามกีฬากลางเทศบาลเมืองเบตง",
+   "nameEn": "Betong Municipal Stadium",
+   "lat": 5.767391,
+   "lng": 101.071019,
+   "area": 16213,
+   "sport": "running;athletics"
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Nakhon Ratchasima",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/13476763057",
+   "cat": "gym",
+   "name": "Jetts",
+   "nameEn": "Jetts",
+   "lat": 14.957852,
+   "lng": 102.04608,
+   "hours": "24/7"
+  },
+  {
+   "osm": "node/13269466377",
+   "cat": "gym",
+   "name": "Kem Muaythai Gym",
+   "nameEn": "Kem Muaythai Gym",
+   "lat": 14.780983,
+   "lng": 101.563133,
+   "web": "https://www.kem-muay-thai.com/",
+   "sport": "muaythai"
+  },
+  {
+   "osm": "way/1390697685",
+   "cat": "gym",
+   "name": "ศูนย์กีฬาเฉลิมพระเกียรติ 80 พรรษา",
+   "nameEn": "His Majesty the King's 80th Birthday Anniversary, 5 December 2007, Sports Complex",
+   "lat": 14.926469,
+   "lng": 102.04704,
+   "sport": "soccer;tennis;basketball;multi;swimming;fitness;athletics;table_tennis;running;boules;volleyball;shooting;badminton;gymnastics;yoga;futsal;handball;billiards;darts;cycling;softball;skateboard;bmx"
+  },
+  {
+   "osm": "node/4934741321",
+   "cat": "gym",
+   "name": "โยคะ แอท โฮม",
+   "nameEn": "yoga @home",
+   "lat": 14.63424,
+   "lng": 101.570427,
+   "hours": "Mo-Su 09:00-20:00"
+  },
+  {
+   "osm": "node/8269237238",
+   "cat": "gym",
+   "name": "โรงยิมค่ายสุรนารี",
+   "nameEn": "โรงยิมค่ายสุรนารี",
+   "lat": 14.966068,
+   "lng": 102.098691
+  },
+  {
+   "osm": "way/554279023",
+   "cat": "park",
+   "name": "Dormitory Park",
+   "nameEn": "Dormitory Park",
+   "lat": 14.895744,
+   "lng": 102.011076,
+   "area": 138595
+  },
+  {
+   "osm": "way/556491673",
+   "cat": "park",
+   "name": "F.O.I. park",
+   "nameEn": "F.O.I. park",
+   "lat": 14.971101,
+   "lng": 102.067519,
+   "area": 1186
+  },
+  {
+   "osm": "way/555968783",
+   "cat": "park",
+   "name": "Korat peace's Park",
+   "nameEn": "Korat peace's Park",
+   "lat": 14.98831,
+   "lng": 102.184881,
+   "area": 5785
+  },
+  {
+   "osm": "way/556491672",
+   "cat": "park",
+   "name": "Korat railway Park",
+   "nameEn": "Korat railway Park",
+   "lat": 14.972776,
+   "lng": 102.07877,
+   "area": 1731
+  },
+  {
+   "osm": "way/733491538",
+   "cat": "park",
+   "name": "Machine park",
+   "nameEn": "Machine park",
+   "lat": 14.989535,
+   "lng": 102.121156,
+   "area": 1733
+  },
+  {
+   "osm": "way/1464911091",
+   "cat": "park",
+   "name": "Prasat Hin Phanom Wan",
+   "nameEn": "Prasat Hin Phanom Wan",
+   "lat": 15.024856,
+   "lng": 102.193642,
+   "area": 53758
+  },
+  {
+   "osm": "way/1577248022",
+   "cat": "park",
+   "name": "Pratu Chai  (Victory Gate)",
+   "nameEn": "Pratu Chai  (Victory Gate)",
+   "lat": 15.215165,
+   "lng": 102.495982,
+   "area": 32675
+  },
+  {
+   "osm": "way/758857978",
+   "cat": "park",
+   "name": "Public Park",
+   "nameEn": "Public Park",
+   "lat": 14.983552,
+   "lng": 102.057483,
+   "area": 1516
+  },
+  {
+   "osm": "way/758860962",
+   "cat": "park",
+   "name": "Public park",
+   "nameEn": "Public park",
+   "lat": 14.978619,
+   "lng": 102.066172,
+   "area": 228
+  },
+  {
+   "osm": "way/748929332",
+   "cat": "park",
+   "name": "Sa Yai Park สระใหญ่",
+   "nameEn": "Sa Yai Park สระใหญ่",
+   "lat": 15.587854,
+   "lng": 102.42356,
+   "area": 57365,
+   "hours": "24/7"
+  },
+  {
+   "osm": "way/554239775",
+   "cat": "park",
+   "name": "Student Activity Club Park",
+   "nameEn": "Student Activity Club Park",
+   "lat": 14.884624,
+   "lng": 102.015571,
+   "area": 26217
+  },
+  {
+   "osm": "way/554222245",
+   "cat": "park",
+   "name": "Suranapa Park",
+   "nameEn": "Suranapa Park",
+   "lat": 14.872967,
+   "lng": 102.023721,
+   "area": 10316
+  },
+  {
+   "osm": "way/554285251",
+   "cat": "park",
+   "name": "พิพิธภัณฑ์ไม้กลายเป็นหิน นครราชสีมา",
+   "nameEn": "Fosil Park Nokhon Ratschasima",
+   "lat": 14.857886,
+   "lng": 102.028224,
+   "area": 185665
+  },
+  {
+   "osm": "way/565822646",
+   "cat": "park",
+   "name": "ฟลอร่า พาร์ค วังน้ำเขียว",
+   "nameEn": "Flora Park Wang Nam Khiao",
+   "lat": 14.394447,
+   "lng": 101.797041,
+   "area": 71001,
+   "web": "https://www.facebook.com/FloraparkWNK/",
+   "hours": "08:00-18:00"
+  },
+  {
+   "osm": "way/553894902",
+   "cat": "park",
+   "name": "ลานกีฬา",
+   "nameEn": "ลานกีฬา",
+   "lat": 14.885399,
+   "lng": 102.016579,
+   "area": 22430
+  },
+  {
+   "osm": "way/554300530",
+   "cat": "park",
+   "name": "สนามหญ้าหน้าประตูเมือง",
+   "nameEn": "สนามหญ้าหน้าประตูเมือง",
+   "lat": 14.979553,
+   "lng": 102.097808,
+   "area": 1371
+  },
+  {
+   "osm": "way/761924542",
+   "cat": "park",
+   "name": "สระหนองแก้ช้าง",
+   "nameEn": "สระหนองแก้ช้าง",
+   "lat": 14.964892,
+   "lng": 102.074887,
+   "area": 77980
+  },
+  {
+   "osm": "way/789903095",
+   "cat": "park",
+   "name": "สวนกาญจนาภิเษก",
+   "nameEn": "สวนกาญจนาภิเษก",
+   "lat": 15.533863,
+   "lng": 102.718858,
+   "area": 26740
+  },
+  {
+   "osm": "way/752176443",
+   "cat": "park",
+   "name": "สวนชาติชาย (สวนน้าชาติ)",
+   "nameEn": "สวนชาติชาย (สวนน้าชาติ)",
+   "lat": 14.823954,
+   "lng": 101.543576,
+   "area": 62759
+  },
+  {
+   "osm": "way/544115244",
+   "cat": "park",
+   "name": "สวนน้ำบุ่งตาหลั่วเฉลิมพระเกียรติ รัชกาลที่ 9",
+   "nameEn": "Bung Ta Lua Water Park",
+   "lat": 14.958748,
+   "lng": 102.090113,
+   "area": 1082409
+  },
+  {
+   "osm": "way/554292272",
+   "cat": "park",
+   "name": "สวนพฤกศาสตร์ มทส.",
+   "nameEn": "สวนพฤกศาสตร์ มทส.",
+   "lat": 14.8706,
+   "lng": 102.022066,
+   "area": 6321
+  },
+  {
+   "osm": "way/544116664",
+   "cat": "park",
+   "name": "สวนภูมิรักษ์ 2",
+   "nameEn": "Phumirak 2 Park",
+   "lat": 14.971603,
+   "lng": 102.071654,
+   "area": 71646
+  },
+  {
+   "osm": "way/544098381",
+   "cat": "park",
+   "name": "สวนภูมิรักษ์ เฉลิมพระเกียรติ",
+   "nameEn": "สวนภูมิรักษ์ เฉลิมพระเกียรติ",
+   "lat": 14.979539,
+   "lng": 102.101895,
+   "area": 8701
+  },
+  {
+   "osm": "way/774945986",
+   "cat": "park",
+   "name": "สวนสาธารณะ จอหอ",
+   "nameEn": "สวนสาธารณะ จอหอ",
+   "lat": 15.051147,
+   "lng": 102.131292,
+   "area": 94706
+  },
+  {
+   "osm": "node/5371640639",
+   "cat": "park",
+   "name": "สวนสาธารณะ สระเพลง",
+   "nameEn": "สวนสาธารณะ สระเพลง",
+   "lat": 15.22164,
+   "lng": 102.498906,
+   "area": 0
+  },
+  {
+   "osm": "way/544097477",
+   "cat": "park",
+   "name": "สวนสาธารณะ สวนนรัก",
+   "nameEn": "สวนสาธารณะ สวนนรัก",
+   "lat": 14.977813,
+   "lng": 102.097978,
+   "area": 22197
+  },
+  {
+   "osm": "way/544097475",
+   "cat": "park",
+   "name": "สวนสาธารณะ สวนรัก",
+   "nameEn": "สวนสาธารณะ สวนรัก",
+   "lat": 14.975674,
+   "lng": 102.098106,
+   "area": 5474
+  },
+  {
+   "osm": "way/752176445",
+   "cat": "park",
+   "name": "สวนสาธารณะ เขาแคน",
+   "nameEn": "Satharana Khao Khaen Park",
+   "lat": 14.701365,
+   "lng": 101.408694,
+   "area": 33723
+  },
+  {
+   "osm": "way/767612752",
+   "cat": "park",
+   "name": "สวนสาธารณะขามทะเลสอ",
+   "nameEn": "สวนสาธารณะขามทะเลสอ",
+   "lat": 14.952984,
+   "lng": 101.948569,
+   "area": 228787
+  },
+  {
+   "osm": "way/1388936065",
+   "cat": "park",
+   "name": "สวนสาธารณะบึงสีคิ้ว",
+   "nameEn": "สวนสาธารณะบึงสีคิ้ว",
+   "lat": 14.891387,
+   "lng": 101.732714,
+   "area": 315977
+  },
+  {
+   "osm": "way/749127617",
+   "cat": "park",
+   "name": "สวนสามมุม",
+   "nameEn": "สวนสามมุม",
+   "lat": 15.588867,
+   "lng": 102.426143,
+   "area": 2700
+  },
+  {
+   "osm": "way/553693951",
+   "cat": "park",
+   "name": "สวนสุขภาพอ่างสุระ 2",
+   "nameEn": "Ang Sura 2 Healthy Park",
+   "lat": 14.878843,
+   "lng": 102.011474,
+   "area": 746663
+  },
+  {
+   "osm": "way/554295755",
+   "cat": "park",
+   "name": "สวนสุขภาพเฉลิมพระเกียรติ",
+   "nameEn": "สวนสุขภาพเฉลิมพระเกียรติ",
+   "lat": 14.73085,
+   "lng": 102.166703,
+   "area": 73296
+  },
+  {
+   "osm": "way/554219479",
+   "cat": "park",
+   "name": "สวนหน้าซินโครตรอน",
+   "nameEn": "สวนหน้าซินโครตรอน",
+   "lat": 14.872117,
+   "lng": 102.022323,
+   "area": 1298
+  },
+  {
+   "osm": "way/767610888",
+   "cat": "park",
+   "name": "สวนหน้าที่ว่าการอำเภอขามทะเลสอ",
+   "nameEn": "สวนหน้าที่ว่าการอำเภอขามทะเลสอ",
+   "lat": 14.961093,
+   "lng": 101.947521,
+   "area": 60895
+  },
+  {
+   "osm": "way/554303026",
+   "cat": "park",
+   "name": "สวนหน้าอาคาร 80 พรรษา",
+   "nameEn": "สวนหน้าอาคาร 80 พรรษา",
+   "lat": 14.893467,
+   "lng": 102.014714,
+   "area": 24019
+  },
+  {
+   "osm": "way/1568302746",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ 72 พรรษา",
+   "nameEn": "สวนเฉลิมพระเกียรติ 72 พรรษา",
+   "lat": 15.205749,
+   "lng": 101.771505,
+   "area": 253372
+  },
+  {
+   "osm": "way/752176442",
+   "cat": "park",
+   "name": "สวนเท้าสุรนารี",
+   "nameEn": "สวนเท้าสุรนารี",
+   "lat": 14.80513,
+   "lng": 101.537714,
+   "area": 354957
+  },
+  {
+   "osm": "way/785249091",
+   "cat": "park",
+   "name": "สุรนารีวิลล์",
+   "nameEn": "สุรนารีวิลล์",
+   "lat": 15.000315,
+   "lng": 102.14726,
+   "area": 12345
+  },
+  {
+   "osm": "node/13264977058",
+   "cat": "park",
+   "name": "อุทยานการเรียนรู้ ศูนย์การศึกษากองทัพภาคที่ 2",
+   "nameEn": "Sirindhorn Learning Park 2",
+   "lat": 14.953136,
+   "lng": 102.095755,
+   "area": 0
+  },
+  {
+   "osm": "way/553692254",
+   "cat": "park",
+   "name": "อุทยานการเรียนรู้สิรินธร มหาวิทยาลัยเทคโนโลยีสุรนารี",
+   "nameEn": "Sirindhorn Learning Park SUT",
+   "lat": 14.871256,
+   "lng": 102.024227,
+   "area": 463006
+  },
+  {
+   "osm": "way/1418892862",
+   "cat": "park",
+   "name": "ฮาวาน่า น้ำตกและสวนหย่อม",
+   "nameEn": "ฮาวาน่า น้ำตกและสวนหย่อม",
+   "lat": 15.070093,
+   "lng": 102.146969,
+   "area": 5446
+  },
+  {
+   "osm": "way/1446808827",
+   "cat": "park",
+   "name": "โรสพาร์ค วังน้ำเขียว",
+   "nameEn": "Park Wang Nam Kea0",
+   "lat": 14.400946,
+   "lng": 101.80133,
+   "area": 103766,
+   "web": "https://www.facebook.com/FaprathanRoseParkWNK/"
+  },
+  {
+   "osm": "node/11355719051",
+   "cat": "track",
+   "name": "สนามม้าค่ายสุรนารี",
+   "nameEn": "สนามม้าค่ายสุรนารี",
+   "lat": 14.962889,
+   "lng": 102.095351,
+   "area": 0,
+   "sport": "horse_racing"
+  }
+ ]
+}
