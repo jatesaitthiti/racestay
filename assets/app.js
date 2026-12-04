@@ -381,30 +381,22 @@ function sizeTopBg(){
 }
 window.addEventListener('resize', function(){ segSyncAll(); sizeTopBg(); fitDesc(); });
 window.addEventListener('load', sizeTopBg);
-/* home hero video: phones get the portrait crop; reduced motion or save-data keep the still poster */
-function setVidBtn(btn,paused){
-  if(!btn) return; btn.classList.toggle('paused',paused);
-  var s=btn.querySelector('.vh'), th=paused?'เล่นวิดีโอพื้นหลัง':'หยุดวิดีโอพื้นหลัง', en=paused?'Play background video':'Pause background video';
-  s.setAttribute('data-th',th); s.setAttribute('data-en',en); s.textContent=(document.documentElement.lang==='en')?en:th;
-}
-function toggleHeroVid(btn){
-  var v=document.querySelector('.herovid'); if(!v) return;
-  v.dataset.userPaused=v.paused?'':'1';
-  if(v.paused){ v.play(); setVidBtn(btn,false); } else { v.pause(); setVidBtn(btn,true); }
-}
+/* home hero video: loops with no control (owner 2026-12-04). Phones get the portrait crop; reduced motion or
+   save-data keep the still poster; it pauses only while scrolled out of view. If autoplay is blocked
+   (e.g. iOS Low Power Mode), it starts on the visitor's first touch, click, key or scroll. */
 function initHeroVid(){
   var v=document.querySelector('.herovid'); if(!v) return;
-  var btn=document.querySelector('.vidtoggle');
   var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var save=navigator.connection && navigator.connection.saveData;
-  if(reduce||save){ if(btn) btn.hidden=true; return; }
+  if(reduce||save) return;
   v.src=(window.innerWidth<700)?v.getAttribute('data-src-sm'):v.getAttribute('data-src-lg');
-  /* the button follows the video's real state (autoplay can be blocked, then start later on scroll) */
-  v.addEventListener('play',function(){ setVidBtn(btn,false); });
-  v.addEventListener('pause',function(){ setVidBtn(btn,true); });
-  var p=v.play(); if(p&&p.catch) p.catch(function(){ setVidBtn(btn,true); });
+  var seen=true;
+  function go(){ if(seen) v.play().catch(function(){}); }
+  var evs=['touchstart','pointerdown','keydown','scroll'];
+  function retry(){ go(); if(!v.paused) evs.forEach(function(e){ window.removeEventListener(e,retry); }); }
+  var p=v.play(); if(p&&p.catch) p.catch(function(){ evs.forEach(function(e){ window.addEventListener(e,retry,{passive:true}); }); });
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(v.dataset.userPaused) return; if(e.isIntersecting) v.play().catch(function(){}); else v.pause(); });
+    es.forEach(function(e){ seen=e.isIntersecting; if(seen) go(); else v.pause(); });
   }).observe(v);
 }
 /* ----- scroll reveal: each section's blocks (and grid cards, staggered) rise in once as they enter ----- */

@@ -464,14 +464,6 @@ body{position:relative;overflow-x:clip}
 .wm-s{font-family:var(--serif);font-weight:300}
 html[lang="en"] .wm-s{font-size:1.12em}
 .hero.home .sub{color:var(--white);text-shadow:0 1px 12px rgba(0,0,0,.45)}
-.vidtoggle{position:absolute;right:clamp(var(--space-20),4vw,var(--space-56));bottom:var(--space-24);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:var(--r-pill);border:1px solid rgba(255,255,255,.45);background:rgba(23,23,24,.35);color:var(--white);cursor:pointer;padding:0}
-.vidtoggle:hover{background:rgba(23,23,24,.6)}
-.vidtoggle .icon{width:18px;height:18px}
-.vidtoggle .i-play,.vidtoggle.paused .i-pause{display:none}
-.vidtoggle.paused .i-play{display:block}
-.vidtoggle .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.vidtoggle:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
-@media(max-width:640px){.hero.home{padding-bottom:calc(var(--space-36) + var(--space-56))}.vidtoggle{bottom:var(--space-16)}}
 
 /* ===== Thai letter-spacing fix (Thai wants no artificial tracking) ===== */
 html[lang] :is(h1,h2,h3){letter-spacing:var(--head-ls)}
@@ -851,3 +843,15 @@ a.evcard[data-sport]:hover{box-shadow:var(--shadow-md)}
   .mgrid{columns:1}
   .mpanel{padding:var(--space-16) var(--space-18) var(--space-6)}
 }
+
+/* ===== bottom of page: two darks from the DS (owner 2026-12-04) — newsletter stays --charcoal (normal dark),
+   footer nav + legal line go one step darker on --ink. Muted text #b6bcb9 on #171718 ≈ 9.6:1 ===== */
+.band:has(> .footnav),.band.foot{background:var(--ink);color:var(--on-dark-muted)}
+.footnav{border-top:0}
+.footnav a{color:var(--on-dark-muted)}
+.footnav a:hover{color:var(--white)}
+.footnav :focus-visible{outline-color:var(--mint)}
+.foot{border-top:1px solid rgba(255,255,255,.1)}
+.foot .in{color:var(--on-dark-muted)}
+.foot a{color:var(--white)}
+.foot a:hover{color:var(--ink)}
