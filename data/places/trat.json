@@ -1,0 +1,90 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Trat",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "node/10293566924",
+   "cat": "gym",
+   "name": "Lagoon Gym",
+   "nameEn": "Lagoon Gym",
+   "lat": 12.106816,
+   "lng": 102.272154,
+   "hours": "Mo-Su 9:00-22:00",
+   "sport": "fitness"
+  },
+  {
+   "osm": "node/14022610501",
+   "cat": "gym",
+   "name": "NEVER GIVE UP GYM & FITNESS Koh Chang",
+   "nameEn": "NEVER GIVE UP GYM & FITNESS Koh Chang",
+   "lat": 12.094798,
+   "lng": 102.277291,
+   "hours": "Mo-Su 07:00-23:00"
+  },
+  {
+   "osm": "node/4726148016",
+   "cat": "gym",
+   "name": "P.Joon gym koh chang",
+   "nameEn": "P.Joon gym koh chang",
+   "lat": 12.047795,
+   "lng": 102.299434,
+   "hours": "08:00-21:00"
+  },
+  {
+   "osm": "node/14286742549",
+   "cat": "gym",
+   "name": "Tree’s Training Camp",
+   "nameEn": "Tree’s Training Camp",
+   "lat": 12.094055,
+   "lng": 102.275918,
+   "hours": "Mo-Fr 12:00-18:00",
+   "sport": "boxing;gym"
+  },
+  {
+   "osm": "node/13363628601",
+   "cat": "park",
+   "name": "Mu Koh Chang",
+   "nameEn": "Mu Koh Chang",
+   "lat": 12.124546,
+   "lng": 102.269472,
+   "area": 0
+  },
+  {
+   "osm": "way/1213799432",
+   "cat": "park",
+   "name": "Palm Alley",
+   "nameEn": "Palm Alley",
+   "lat": 12.04799,
+   "lng": 102.292694,
+   "area": 5280
+  },
+  {
+   "osm": "node/11690487049",
+   "cat": "park",
+   "name": "สวนรุขกชาติจังหวัดตราด",
+   "nameEn": "สวนรุขกชาติจังหวัดตราด",
+   "lat": 12.252989,
+   "lng": 102.516654,
+   "area": 0
+  },
+  {
+   "osm": "node/14253985169",
+   "cat": "park",
+   "name": "อุทยานแห่งชาติน้ำตกคลองแก้ว",
+   "nameEn": "Namtok Khlong Kaeo National Park",
+   "lat": 12.618405,
+   "lng": 102.577614,
+   "area": 0
+  },
+  {
+   "osm": "way/584533970",
+   "cat": "park",
+   "name": "เนินพระ",
+   "nameEn": "เนินพระ",
+   "lat": 12.564387,
+   "lng": 102.526533,
+   "area": 3521
+  }
+ ]
+}

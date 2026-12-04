@@ -2,5 +2,431 @@
  "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
  "province": "Khon Kaen",
  "fetchedOn": "2026-12-04",
- "places": []
+ "places": [
+  {
+   "osm": "node/13277185159",
+   "cat": "gym",
+   "name": "N.P. One",
+   "nameEn": "N.P. One",
+   "lat": 16.430802,
+   "lng": 102.836619,
+   "sport": "muay_thai"
+  },
+  {
+   "osm": "node/11363641896",
+   "cat": "gym",
+   "name": "กำปั้นมวยไทย",
+   "nameEn": "Gumpun Muay Thai",
+   "lat": 16.447135,
+   "lng": 102.819999,
+   "web": "http://www.gumpunmuaythai.com/",
+   "sport": "muay_thai;kickboxing"
+  },
+  {
+   "osm": "way/262337879",
+   "cat": "gym",
+   "name": "พิมานแฟมิลี่ฟิตเนส",
+   "nameEn": "Piman Family Fitness",
+   "lat": 16.405493,
+   "lng": 102.840761
+  },
+  {
+   "osm": "relation/2132840",
+   "cat": "gym",
+   "name": "สนามกีฬาจังหวัดขอนแก่น",
+   "nameEn": "Khon Kaen Sport Stadium",
+   "lat": 16.413117,
+   "lng": 102.827676,
+   "sport": "soccer;tennis;swimming;basketball;running;athletics;fitness;table_tennis;badminton;multi;volleyball;futsal;cycling;yoga;boules;skateboard"
+  },
+  {
+   "osm": "node/6265298800",
+   "cat": "gym",
+   "name": "เวย์ ฟิตเนส",
+   "nameEn": "Way Fitness",
+   "lat": 16.408659,
+   "lng": 102.840266
+  },
+  {
+   "osm": "way/1528008821",
+   "cat": "park",
+   "name": "Great Tree of Serenity Condominium",
+   "nameEn": "Great Tree of Serenity Condominium",
+   "lat": 16.484165,
+   "lng": 102.812569,
+   "area": 83,
+   "hours": "24/7"
+  },
+  {
+   "osm": "node/5289777145",
+   "cat": "park",
+   "name": "Phu wiang national park",
+   "nameEn": "Phu wiang national park",
+   "lat": 16.734926,
+   "lng": 102.285559,
+   "area": 0
+  },
+  {
+   "osm": "way/1051261092",
+   "cat": "park",
+   "name": "SNB English Park",
+   "nameEn": "SNB English Park",
+   "lat": 16.439945,
+   "lng": 102.837832,
+   "area": 364
+  },
+  {
+   "osm": "way/1051261089",
+   "cat": "park",
+   "name": "SNB Tree Park",
+   "nameEn": "SNB Tree Park",
+   "lat": 16.43877,
+   "lng": 102.837755,
+   "area": 887
+  },
+  {
+   "osm": "way/545770298",
+   "cat": "park",
+   "name": "TPN Garden",
+   "nameEn": "TPN Garden",
+   "lat": 16.25647,
+   "lng": 102.662871,
+   "area": 5333
+  },
+  {
+   "osm": "way/545770299",
+   "cat": "park",
+   "name": "TPN New Garden",
+   "nameEn": "TPN New Garden",
+   "lat": 16.257472,
+   "lng": 102.66297,
+   "area": 13267
+  },
+  {
+   "osm": "way/1051261090",
+   "cat": "park",
+   "name": "Tambun",
+   "nameEn": "Tambun",
+   "lat": 16.439259,
+   "lng": 102.837446,
+   "area": 220
+  },
+  {
+   "osm": "node/13540942951",
+   "cat": "park",
+   "name": "จงเจริญ หม่าล่า",
+   "nameEn": "จงเจริญ หม่าล่า",
+   "lat": 16.457525,
+   "lng": 102.828294,
+   "area": 0
+  },
+  {
+   "osm": "way/456567389",
+   "cat": "park",
+   "name": "ตลาดไอเดีย",
+   "nameEn": "ตลาดไอเดีย",
+   "lat": 16.418612,
+   "lng": 102.818397,
+   "area": 878
+  },
+  {
+   "osm": "node/7883256008",
+   "cat": "park",
+   "name": "ร้านดอกไม้ต้นสน ฟลอริสท์",
+   "nameEn": "ร้านดอกไม้ต้นสน ฟลอริสท์",
+   "lat": 16.437454,
+   "lng": 102.841431,
+   "area": 0
+  },
+  {
+   "osm": "way/556420041",
+   "cat": "park",
+   "name": "ลานพระบรมรูป",
+   "nameEn": "ลานพระบรมรูป",
+   "lat": 16.706135,
+   "lng": 103.079415,
+   "area": 14255
+  },
+  {
+   "osm": "relation/1658169",
+   "cat": "park",
+   "name": "วัดหลวงพ่อกล้วย",
+   "nameEn": "วัดหลวงพ่อกล้วย",
+   "lat": 16.54134,
+   "lng": 102.832322,
+   "area": 369303
+  },
+  {
+   "osm": "relation/2171035",
+   "cat": "park",
+   "name": "วัดโนนศิลา",
+   "nameEn": "Wat Non Sila",
+   "lat": 16.536995,
+   "lng": 102.828588,
+   "area": 27891
+  },
+  {
+   "osm": "way/479734739",
+   "cat": "park",
+   "name": "สนามเด็กเล่น หมู่บ้านราชาซิตี้",
+   "nameEn": "สนามเด็กเล่น หมู่บ้านราชาซิตี้",
+   "lat": 16.500896,
+   "lng": 102.825664,
+   "area": 10659
+  },
+  {
+   "osm": "node/11357316514",
+   "cat": "park",
+   "name": "สวนกวี",
+   "nameEn": "Kavi Garden",
+   "lat": 16.467738,
+   "lng": 102.815035,
+   "area": 0
+  },
+  {
+   "osm": "way/57016873",
+   "cat": "park",
+   "name": "สวนประตูเมือง",
+   "nameEn": "Suan Pratu Mueang",
+   "lat": 16.430485,
+   "lng": 102.824442,
+   "area": 75091
+  },
+  {
+   "osm": "way/100401844",
+   "cat": "park",
+   "name": "สวนป่าเฉลิมพระเกียรติ",
+   "nameEn": "Forest Park Chaloem Phrakiat",
+   "lat": 16.446859,
+   "lng": 102.866455,
+   "area": 44199
+  },
+  {
+   "osm": "way/1472123863",
+   "cat": "park",
+   "name": "สวนพุทธมณฑล​อีสาน​",
+   "nameEn": "Northeastern Buddhist Park",
+   "lat": 16.511529,
+   "lng": 102.869609,
+   "area": 340093
+  },
+  {
+   "osm": "relation/2132841",
+   "cat": "park",
+   "name": "สวนรัชดานุสรณ์",
+   "nameEn": "Ratchadanusorn Park",
+   "lat": 16.439489,
+   "lng": 102.83569,
+   "area": 36078
+  },
+  {
+   "osm": "way/479732571",
+   "cat": "park",
+   "name": "สวนรุกขชาติ มข.",
+   "nameEn": "สวนรุกขชาติ มข.",
+   "lat": 16.477766,
+   "lng": 102.824332,
+   "area": 21280
+  },
+  {
+   "osm": "way/55484476",
+   "cat": "park",
+   "name": "สวนสาธารณะ บึงแก่นนคร",
+   "nameEn": "Bueng Kaen Nakhon Public Park",
+   "lat": 16.413233,
+   "lng": 102.838066,
+   "area": 1074599
+  },
+  {
+   "osm": "way/479733659",
+   "cat": "park",
+   "name": "สวนสาธารณะบึงสีฐาน",
+   "nameEn": "Bueng Si Than Public Park",
+   "lat": 16.445197,
+   "lng": 102.816375,
+   "area": 611452
+  },
+  {
+   "osm": "way/479733662",
+   "cat": "park",
+   "name": "สวนสาธารณะบึงหนองแวงตราชู",
+   "nameEn": "สวนสาธารณะบึงหนองแวงตราชู",
+   "lat": 16.458606,
+   "lng": 102.82906,
+   "area": 45990
+  },
+  {
+   "osm": "way/1537997772",
+   "cat": "park",
+   "name": "สวนสาธารณะสระวงษ์",
+   "nameEn": "Sa Wong Public Park",
+   "lat": 15.880213,
+   "lng": 102.912121,
+   "area": 90380
+  },
+  {
+   "osm": "way/556420566",
+   "cat": "park",
+   "name": "สวนสาธารณะหนองโก",
+   "nameEn": "สวนสาธารณะหนองโก",
+   "lat": 16.70587,
+   "lng": 103.077821,
+   "area": 45488
+  },
+  {
+   "osm": "way/479734737",
+   "cat": "park",
+   "name": "สวนสาธารณะหมู่บ้านราชาซิตี้",
+   "nameEn": "สวนสาธารณะหมู่บ้านราชาซิตี้",
+   "lat": 16.497502,
+   "lng": 102.828423,
+   "area": 20990
+  },
+  {
+   "osm": "way/136171152",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ",
+   "nameEn": "Satharana Chaloemphrakiat Park",
+   "lat": 16.421128,
+   "lng": 102.590251,
+   "area": 26228
+  },
+  {
+   "osm": "way/1426398647",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ ๕ ธันวามหาราช",
+   "nameEn": "Public Park honoring the December 5",
+   "lat": 16.039084,
+   "lng": 102.706547,
+   "area": 65594
+  },
+  {
+   "osm": "relation/2279606",
+   "cat": "park",
+   "name": "สวนสาธารณะเทศบาล ตำบลบ้านแฮด",
+   "nameEn": "Ban Haet Municipality Park",
+   "lat": 16.198965,
+   "lng": 102.74924,
+   "area": 11119
+  },
+  {
+   "osm": "relation/812277",
+   "cat": "park",
+   "name": "สวนสุขภาพ บึงทุ่งสร้าง",
+   "nameEn": "Bueng Thung Sang Health Park",
+   "lat": 16.44463,
+   "lng": 102.849999,
+   "area": 151794
+  },
+  {
+   "osm": "way/479734740",
+   "cat": "park",
+   "name": "สวนสุขภาพ โรงพยาบาลศรีนครินทร์",
+   "nameEn": "สวนสุขภาพ โรงพยาบาลศรีนครินทร์",
+   "lat": 16.469435,
+   "lng": 102.831193,
+   "area": 57938
+  },
+  {
+   "osm": "way/1562094231",
+   "cat": "park",
+   "name": "สวนสุขภาพพลานามัยบ้านคำไฮ",
+   "nameEn": "สวนสุขภาพพลานามัยบ้านคำไฮ",
+   "lat": 16.434742,
+   "lng": 102.80164,
+   "area": 37493
+  },
+  {
+   "osm": "relation/2204870",
+   "cat": "park",
+   "name": "สวนสุขภาพเทศบาล ตำบลแวงน้อย",
+   "nameEn": "Waeng Noi Municipality Health park",
+   "lat": 15.806247,
+   "lng": 102.416576,
+   "area": 149515
+  },
+  {
+   "osm": "relation/2375744",
+   "cat": "park",
+   "name": "สวนสุขภาพเทศบาลตำบลสีชมพู",
+   "nameEn": "Si Chomphu Municipality Health Park",
+   "lat": 16.790053,
+   "lng": 102.184288,
+   "area": 174365
+  },
+  {
+   "osm": "way/106646060",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติ",
+   "nameEn": "Chaloem Phra Kiat Park",
+   "lat": 16.43087,
+   "lng": 102.828657,
+   "area": 11922
+  },
+  {
+   "osm": "way/1426654155",
+   "cat": "park",
+   "name": "สวนเต่าเพ็ก",
+   "nameEn": "Tao Pek Public Park",
+   "lat": 16.158247,
+   "lng": 102.55358,
+   "area": 8453
+  },
+  {
+   "osm": "way/107843357",
+   "cat": "park",
+   "name": "หนองสระพัง",
+   "nameEn": "Nong Sa Phang",
+   "lat": 16.43249,
+   "lng": 102.833104,
+   "area": 1829
+  },
+  {
+   "osm": "way/456567382",
+   "cat": "park",
+   "name": "หอศิลป์",
+   "nameEn": "หอศิลป์",
+   "lat": 16.418917,
+   "lng": 102.818341,
+   "area": 675
+  },
+  {
+   "osm": "node/13114660951",
+   "cat": "park",
+   "name": "อุทยานกล้วยไม้ป่าช้างกระ",
+   "nameEn": "Changkra Wild Orchid Park",
+   "lat": 16.118981,
+   "lng": 102.533992,
+   "area": 0
+  },
+  {
+   "osm": "node/5289776695",
+   "cat": "park",
+   "name": "อุทยานแห่งชาติภูเวียง",
+   "nameEn": "Phu Wiang national park 2",
+   "lat": 16.684308,
+   "lng": 102.244116,
+   "area": 0
+  },
+  {
+   "osm": "way/1426787577",
+   "cat": "park",
+   "name": "อุทยานไดโนเสาร์ศรีเวียง",
+   "nameEn": "Si Wiang Dinosaur Park",
+   "lat": 16.677716,
+   "lng": 102.340579,
+   "area": 54245,
+   "web": "https://www.museumthailand.com/th/museum/Info-Dinosaur-Museum",
+   "hours": "Mo-Su 08:30-16:30"
+  },
+  {
+   "osm": "way/456567381",
+   "cat": "park",
+   "name": "เวทีกลาง",
+   "nameEn": "เวทีกลาง",
+   "lat": 16.418516,
+   "lng": 102.818632,
+   "area": 1350
+  }
+ ]
 }

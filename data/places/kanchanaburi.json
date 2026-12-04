@@ -1,0 +1,161 @@
+{
+ "_comment": "From OpenStreetMap via Overpass — © OpenStreetMap contributors, ODbL. Refresh with build/fetch_places.py; do not hand-edit (add recovery spots to recovery.json).",
+ "province": "Kanchanaburi",
+ "fetchedOn": "2026-12-04",
+ "places": [
+  {
+   "osm": "way/242566467",
+   "cat": "park",
+   "name": "100 ปี สวนป่าสมเด็จย่า",
+   "nameEn": "100 Years Princess Mother Park",
+   "lat": 14.03319,
+   "lng": 99.525545,
+   "area": 19372
+  },
+  {
+   "osm": "node/10687197498",
+   "cat": "park",
+   "name": "Dry dock for RV River Kwai",
+   "nameEn": "Dry dock for RV River Kwai",
+   "lat": 13.974139,
+   "lng": 99.473944,
+   "area": 0,
+   "hours": "Mo-Sa 08:00-18:00"
+  },
+  {
+   "osm": "way/580161874",
+   "cat": "park",
+   "name": "King rama V memorial park",
+   "nameEn": "King rama V memorial park",
+   "lat": 13.89775,
+   "lng": 99.784697,
+   "area": 1867
+  },
+  {
+   "osm": "node/6897844049",
+   "cat": "park",
+   "name": "Time Memorial Park & Sundial",
+   "nameEn": "Time Memorial Park & Sundial",
+   "lat": 14.402917,
+   "lng": 99.123607,
+   "area": 0
+  },
+  {
+   "osm": "node/11027844503",
+   "cat": "park",
+   "name": "รักษ์กาญอินทผาลัม",
+   "nameEn": "รักษ์กาญอินทผาลัม",
+   "lat": 13.929547,
+   "lng": 99.633883,
+   "area": 0
+  },
+  {
+   "osm": "way/82659429",
+   "cat": "park",
+   "name": "สวน 60 พรรษามหาราชินี",
+   "nameEn": "สวน 60 พรรษามหาราชินี",
+   "lat": 15.156158,
+   "lng": 98.451188,
+   "area": 3845
+  },
+  {
+   "osm": "way/1527089710",
+   "cat": "park",
+   "name": "สวนชินโตะ",
+   "nameEn": "Shinto Park",
+   "lat": 14.099042,
+   "lng": 99.41315,
+   "area": 32056
+  },
+  {
+   "osm": "way/1446461255",
+   "cat": "park",
+   "name": "สวนปากบ่อ",
+   "nameEn": "สวนปากบ่อ",
+   "lat": 14.017298,
+   "lng": 99.533442,
+   "area": 5375
+  },
+  {
+   "osm": "way/1334258942",
+   "cat": "park",
+   "name": "สวนพระปรางค์",
+   "nameEn": "สวนพระปรางค์",
+   "lat": 14.131106,
+   "lng": 99.699159,
+   "area": 10153
+  },
+  {
+   "osm": "way/1433517578",
+   "cat": "park",
+   "name": "สวนพักผ่อน ร.3",
+   "nameEn": "Rama 3 Park",
+   "lat": 14.020687,
+   "lng": 99.529987,
+   "area": 4679
+  },
+  {
+   "osm": "way/1271216180",
+   "cat": "park",
+   "name": "สวนสาธารณะเฉลิมพระเกียรติ ร.9",
+   "nameEn": "สวนสาธารณะเฉลิมพระเกียรติ ร.9",
+   "lat": 14.747695,
+   "lng": 98.633624,
+   "area": 52923
+  },
+  {
+   "osm": "way/1228932586",
+   "cat": "park",
+   "name": "สวนเฉลิมพระเกียรติครองราชย์ 60 ปี",
+   "nameEn": "Chaloem Phrakiat's 60th Reign to the Throne Park",
+   "lat": 14.455637,
+   "lng": 99.128683,
+   "area": 6305
+  },
+  {
+   "osm": "way/1356371233",
+   "cat": "park",
+   "name": "สวนเวลารำลึก",
+   "nameEn": "Time Memorial Park",
+   "lat": 14.402733,
+   "lng": 99.124483,
+   "area": 98068
+  },
+  {
+   "osm": "way/382669513",
+   "cat": "park",
+   "name": "อุทยานประวัติศาสตร์สงครามเก้าทัพ",
+   "nameEn": "The Nine Army Battle Historical Park",
+   "lat": 14.209963,
+   "lng": 99.237661,
+   "area": 1191023
+  },
+  {
+   "osm": "node/14293216994",
+   "cat": "park",
+   "name": "อุทยานแห่งชาติทองผาภูมิ กาญจนบุรี",
+   "nameEn": "Thong Pha Phum National Park",
+   "lat": 14.69328,
+   "lng": 98.404618,
+   "area": 0
+  },
+  {
+   "osm": "node/14282739217",
+   "cat": "park",
+   "name": "อุทยานแห่งชาติไทรโยค",
+   "nameEn": "Sai Yok National Park",
+   "lat": 14.438301,
+   "lng": 98.851473,
+   "area": 0
+  },
+  {
+   "osm": "way/143365881",
+   "cat": "track",
+   "name": "Sports Track",
+   "nameEn": "Sports Track",
+   "lat": 14.128674,
+   "lng": 99.693778,
+   "area": 37833
+  }
+ ]
+}
