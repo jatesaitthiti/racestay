@@ -506,7 +506,7 @@ def render(ev, nav, foot):
     stay_html = staycard(ev, d, start, finish, same, finish_tbc, sf_same, city)
     lbl_en = {"tri": "transition", "hyrox": "venue"}.get(ev["sport"], "start")
     train = places.race_section(city, d["lat"], d["lng"], spot, lbl_en) if d.get("lat") else ""
-    train_html = (f'\n<div class="band tone-white"><div class="in sec banded">\n'
+    train_html = (f'\n<div class="band tone-paper2"><div class="in sec banded">\n'
                   f'  <div class="seclabel"><span class="n" data-th="ซ้อมและฟื้นตัว" data-en="Train &amp; recover">ซ้อมและฟื้นตัว</span>'
                   f'{bi("h2", f"ใกล้{spot}: ที่วิ่งเบา ฟิตเนส และที่ฟื้นตัว", f"Near the {lbl_en}: easy runs, gyms and recovery")}</div>\n'
                   f'{train}</div></div>\n') if train else ""
@@ -549,7 +549,6 @@ def render(ev, nav, foot):
     <tr>{bi("td", "รถรับส่งของงาน", "Event shuttle", "d")}{bi("td", "เช็กประกาศผู้จัดว่ามีรถรับส่งหรือไม่", "Check the organizer’s notices for shuttles")}{bi("td", "คนไม่มีรถ", "No car")}</tr>
   </table></div>
 </div></div>
-{train_html}
 
 <div class="band tone-dark"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="ตารางแข่ง" data-en="Schedule">ตารางแข่ง</span>{bi("h2", *H[4])}</div>
@@ -558,6 +557,7 @@ def render(ev, nav, foot):
 {sched}
   </table></div>
 </div></div>
+{train_html}
 
 <div class="band tone-white"><div class="in sec banded" id="faq">
   <div class="seclabel"><span class="n" data-th="คำถามบ่อย" data-en="FAQ">คำถามบ่อย</span>{bi("h2", *H[5])}</div>
