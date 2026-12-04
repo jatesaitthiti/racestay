@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """RaceStay build — single source of truth → static HTML.
 
-Reads data/events.json and regenerates the two auto-scrolling marquees on the
-home page: an events marquee (sorted by soonest upcoming date) and a cities
-marquee. Each marquee duplicates its cards into two groups so the CSS animation
-can loop seamlessly. Run from the site root:
+Reads data/events.json and regenerates the home page: the events marquee
+(sorted by soonest upcoming date, cards duplicated into two groups so the CSS
+animation loops seamlessly), the featured event, and the 12-month calendar
+(rolling from the build month, plus a "date TBA" tab). Run from the site root:
 
     python3 build/build.py
 
@@ -32,7 +32,7 @@ SPORT_CODE = {"road": ("วิ่งถนน", "ROAD"), "trail": ("วิ่ง
               "bike": ("จักรยาน", "CYCLING"), "hyrox": ("ไฮรอกซ์", "HYROX")}
 
 EVENTS_START, EVENTS_END = "<!-- EVENTS:START -->", "<!-- EVENTS:END -->"
-CITIES_START, CITIES_END = "<!-- CITIES:START -->", "<!-- CITIES:END -->"
+CAL_START, CAL_END = "<!-- CALENDAR:START -->", "<!-- CALENDAR:END -->"
 FEATURE_START, FEATURE_END = "<!-- FEATURE:START -->", "<!-- FEATURE:END -->"
 FEATURE_KIND = {"road": ("วิ่งถนน", "Road race"), "trail": ("วิ่งเทรล", "Trail race"), "tri": ("ไตรกีฬา", "Triathlon"),
                 "bike": ("จักรยาน", "Cycling"), "hyrox": ("ไฮรอกซ์", "HYROX")}
@@ -80,14 +80,110 @@ def event_card(ev: dict) -> str:
     )
 
 
-def city_card(c: dict) -> str:
-    return (
-        f'        <a class="mqcity" href="{c["slug"]}.html">\n'
-        f'          <h3 data-th="{place_th(c["name"])}" data-en="{c["name"]}">{place_th(c["name"])}</h3>\n'
-        f'          <div class="desc" data-th="{c["blurbTh"]}" data-en="{c["blurbEn"]}">{c["blurbTh"]}</div>\n'
-        f'          <span class="go btn ghost" data-th="ดูเมือง" data-en="View city">ดูเมือง</span>\n'
-        f'        </a>'
-    )
+# ---------- home calendar: 12 rolling months as tabs + one panel per month, plus a "date TBA" tab
+TH_MONTH_FULL = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม",
+                 "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"]
+EN_MONTH_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                 "October", "November", "December"]
+CITY_LINKS = ["Bangkok", "Chiang Mai", "Phuket", "Chonburi", "Khon Kaen", "Buriram", "Nakhon Ratchasima"]
+
+
+def bi(tag: str, th: str, en: str, attrs: str = "") -> str:
+    if th == en:
+        return f"<{tag}{attrs}>{th}</{tag}>"
+    return f'<{tag}{attrs} data-th="{th}" data-en="{en}">{th}</{tag}>'
+
+
+def cal_days(ev: dict):
+    """(sort day, day-cell text, cross-month end as (th, en) or None) from dateLabel, e.g. '8–10 JAN 2027'."""
+    lab = ev.get("dateLabel", "")
+    start = int(ev["date"][8:10])
+    m = re.match(r"\s*(\d+)\s*([A-Z]{3})?\s*[–-]\s*(\d+)\s*([A-Z]{3})?", lab)
+    if not m:
+        return start, str(start), None
+    d1, mon1, d2, mon2 = m.groups()
+    start = int(d1)
+    if mon1 and mon2 and mon1 != mon2:  # crosses into the next month
+        i = [x.upper() for x in event_pages.EN_MONTH].index(mon2)
+        return start, d1, (f"ถึง {d2} {event_pages.TH_MON[i]}", f"to {d2} {event_pages.EN_MONTH[i]}")
+    return start, f"{d1}–{d2}", None
+
+
+def cal_row(ev: dict, tba: bool = False) -> str:
+    sp_th, sp_en = FEATURE_KIND[ev["sport"]]
+    city_th, city_en = place_th(ev["city"]), ev["city"]
+    meta_th, meta_en = f"{sp_th} · {city_th}", f"{sp_en} · {city_en}"
+    if tba:
+        mo = int(ev["date"][5:7])  # the stored date may be the last or a provisional edition: name the month only
+        day = "–"
+        meta_th += f" · ปกติจัดช่วง {event_pages.TH_MON[mo-1]}"
+        meta_en += f" · usually {event_pages.EN_MONTH[mo-1]}"
+    else:
+        _, day, until = cal_days(ev)
+        if until:
+            meta_th += f" · {until[0]}"
+            meta_en += f" · {until[1]}"
+    return (f'        <a class="crow" href="{ev["slug"]}.html"><span class="cd">{day}</span>'
+            f'<span class="cm"><b>{ev["name"]}</b><span class="cx"><i class="dot" data-s="{ev["sport"]}"></i>'
+            f'{bi("span", meta_th, meta_en)}</span></span></a>')
+
+
+def calendar_body(events: list) -> str:
+    months = [((TODAY.year * 12 + TODAY.month - 1 + k) // 12, (TODAY.month - 1 + k) % 12 + 1) for k in range(12)]
+    by = {ym: [] for ym in months}
+    for ev in events:
+        if ev.get("dateTba"):
+            continue
+        ym = (int(ev["date"][:4]), int(ev["date"][5:7]))
+        if ym in by:
+            by[ym].append(ev)
+    tba = sorted((e for e in events if e.get("dateTba")), key=lambda e: e["date"][5:])
+    sel = next((ym for ym in months if by[ym]), months[0])
+    tabs, panels = [], []
+    for y, mo in months:
+        L = sorted(by[(y, mo)], key=lambda e: (cal_days(e)[0], e["name"]))
+        key = f"{y}-{mo:02d}"
+        on = (y, mo) == sel
+        dots = "".join(f'<i class="dot" data-s="{e["sport"]}"></i>' for e in L) or '<i class="dash"></i>'
+        th_m, en_m = event_pages.TH_MON[mo - 1], event_pages.EN_MONTH[mo - 1]
+        yr = f'<span class="ty">{y}</span>' if (mo == 1 or (y, mo) == months[0]) else '<span class="ty" aria-hidden="true">&nbsp;</span>'
+        n = len(L)
+        aria_th = f"{TH_MONTH_FULL[mo-1]} {y}, {n} งาน" if n else f"{TH_MONTH_FULL[mo-1]} {y}, ยังไม่มีงาน"
+        aria_en = f"{EN_MONTH_FULL[mo-1]} {y}, {n} event{'s' if n != 1 else ''}" if n else f"{EN_MONTH_FULL[mo-1]} {y}, no events yet"
+        cls = "mtab" + (" off" if not n else "")
+        tm = bi("span", th_m, en_m, ' class="tm"')
+        tabs.append(f'      <button class="{cls}" type="button" role="tab" id="mt-{key}" data-ym="{key}" aria-controls="mp-{key}" '
+                    f'aria-selected="{"true" if on else "false"}" tabindex="{"0" if on else "-1"}" '
+                    f'data-th-aria="{aria_th}" data-en-aria="{aria_en}" aria-label="{aria_th}">'
+                    f'{yr}{tm}<span class="dots" aria-hidden="true">{dots}</span>'
+                    f'<span class="tc" aria-hidden="true">{n or "–"}</span></button>')
+        head = (f'{bi("b", f"{TH_MONTH_FULL[mo-1]} {y}", f"{EN_MONTH_FULL[mo-1]} {y}")}'
+                f'{bi("span", f"{n} งาน", f"{n} event" + ("s" if n != 1 else "")) if n else ""}')
+        rows = "\n".join(cal_row(e) for e in L) if L else \
+            '        ' + bi("p", "ยังไม่มีงานที่ประกาศวันในเดือนนี้", "No events with a confirmed date this month yet", ' class="none"')
+        panels.append(f'    <div class="mpanel" role="tabpanel" id="mp-{key}" aria-labelledby="mt-{key}"{"" if on else " hidden"}>\n'
+                      f'      <div class="mlh">{head}</div>\n      <div class="mgrid">\n{rows}\n      </div>\n    </div>')
+    if tba:
+        n = len(tba)
+        tm = bi("span", "รอวัน", "TBA", ' class="tm"')
+        tdots = "".join(f'<i class="dot" data-s="{e["sport"]}"></i>' for e in tba)
+        tabs.append(f'      <button class="mtab tba" type="button" role="tab" id="mt-tba" data-ym="tba" aria-controls="mp-tba" aria-selected="false" tabindex="-1" '
+                    f'data-th-aria="รอประกาศวัน, {n} งาน" data-en-aria="Date TBA, {n} events" aria-label="รอประกาศวัน, {n} งาน">'
+                    f'<span class="ty" aria-hidden="true">&nbsp;</span>{tm}'
+                    f'<span class="dots" aria-hidden="true">{tdots}</span>'
+                    f'<span class="tc" aria-hidden="true">{n}</span></button>')
+        rows = "\n".join(cal_row(e, tba=True) for e in tba)
+        panels.append(f'    <div class="mpanel" role="tabpanel" id="mp-tba" aria-labelledby="mt-tba" hidden>\n'
+                      f'      <div class="mlh">{bi("b", "รอประกาศวัน", "Date TBA")}'
+                      f'{bi("span", "จัดทุกปี แต่รอบหน้ายังไม่ประกาศวันแข่ง", "Held every year; next date not announced yet")}</div>\n'
+                      f'      <div class="mgrid">\n{rows}\n      </div>\n    </div>')
+    legend = "".join(f'<span><i class="dot" data-s="{k}"></i>{bi("span", th, en)}</span>' for k, (th, en) in FEATURE_KIND.items())
+    links = "".join(f'<a href="city-{c.lower().replace(" ", "-")}.html" data-th="{place_th(c)}" data-en="{c}">{place_th(c)}</a>' for c in CITY_LINKS)
+    return ("\n  <div class=\"cal\">\n"
+            f'    <div class="mtabs" role="tablist" data-th-aria="เลือกเดือน" data-en-aria="Choose a month" aria-label="เลือกเดือน">\n' + "\n".join(tabs) + "\n    </div>\n"
+            f'    <div class="legend" aria-hidden="true">{legend}</div>\n' + "\n".join(panels) + "\n  </div>\n"
+            f'  <nav class="citylinks" data-th-aria="ดูตามเมือง" data-en-aria="Browse by city" aria-label="ดูตามเมือง">'
+            f'{bi("span", "หรือดูตามเมือง", "Or browse by city")}{links}</nav>\n  ')
 
 
 def marquee_body(cards: list) -> str:
@@ -112,7 +208,6 @@ def splice(html: str, start: str, end: str, body: str) -> str:
 # section headings: the label above names the section, the heading says what the reader gets
 HEADINGS = {
     "events": lambda n: (f"{n} งาน พร้อมที่พักใกล้จุดสตาร์ท", f"{n} events, each with stays near the start"),
-    "cities": lambda n: (f"{n} เมือง รู้ก่อนว่าควรพักย่านไหน", f"{n} cities, and where to stay in each"),
 }
 
 
@@ -206,15 +301,13 @@ def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     data["events"] = roll_all(data["events"], TODAY)  # finished races show their next edition (or TBA)
     events = sorted(data["events"], key=upcoming_days)
-    cities = data.get("cities", [])
 
     html = INDEX.read_text(encoding="utf-8")
     html = splice(html, EVENTS_START, EVENTS_END, marquee_body([event_card(e) for e in events]))
-    html = splice(html, CITIES_START, CITIES_END, marquee_body([city_card(c) for c in cities]))
+    html = splice(html, CAL_START, CAL_END, calendar_body(data["events"]))
     feat = featured_event(events, data.get("featureFrom", ""))
     html = splice(html, FEATURE_START, FEATURE_END, "\n" + feature_card(feat) + "\n")
     html = set_heading(html, "events", len(events))
-    html = set_heading(html, "cities", len(cities))
 
     INDEX.write_text(html, encoding="utf-8")
     made = event_pages.render_all(data["events"])
@@ -224,7 +317,7 @@ def main() -> int:
     if made:
         print(f"✓ detail pages generated: {', '.join(made)}")
     print(f"✓ featured: {feat['slug']}")
-    print(f"✓ index.html rebuilt — {len(events)} events, {len(cities)} cities (marquees x2 copies)")
+    print(f"✓ index.html rebuilt — {len(events)} events (marquee x2 copies) + 12-month calendar")
     return 0
 
 

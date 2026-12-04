@@ -434,6 +434,33 @@ function initReveal(){
 if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitDesc);
 
 /* apply saved language on every page load */
+/* home calendar: month tabs swap the panel below (ARIA tabs, arrow keys); if the page was built in an
+   earlier month, open on the current month instead of the build month */
+function initCalendar(){
+  var list=document.querySelector('.cal .mtabs'); if(!list) return;
+  var tabs=[].slice.call(list.querySelectorAll('[role="tab"]'));
+  function pick(t, focus){
+    tabs.forEach(function(x){
+      var on=x===t; x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls')); if(p) p.hidden=!on;
+    });
+    if(focus) t.focus({preventScroll:true});
+    var l=t.offsetLeft-list.offsetLeft, r=l+t.offsetWidth;   /* keep it visible in the scrolling strip (mobile) without moving the page */
+    if(l<list.scrollLeft) list.scrollLeft=l-16; else if(r>list.scrollLeft+list.clientWidth) list.scrollLeft=r-list.clientWidth+16;
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){ pick(t,false); });
+    t.addEventListener('keydown',function(e){
+      var j={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+      if(j===undefined) return;
+      e.preventDefault(); pick(tabs[(j+tabs.length)%tabs.length],true);
+    });
+  });
+  var d=new Date(), now=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2);
+  var cur=list.querySelector('[aria-selected="true"]'), mine=list.querySelector('[data-ym="'+now+'"]');
+  if(mine && cur && cur.getAttribute('data-ym')<now && !mine.classList.contains('off')) pick(mine,false);
+}
+
 document.addEventListener('DOMContentLoaded',function(){
   var l='th';
   try{ l=localStorage.getItem('rs-lang')||'th'; }catch(e){}
@@ -449,6 +476,7 @@ document.addEventListener('DOMContentLoaded',function(){
   initSegments();
   initHeroVid();
   initMarquee();
+  initCalendar();
   initWalks();
   initReveal();
   var ec=document.getElementById('evcount');
