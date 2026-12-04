@@ -355,6 +355,17 @@ a.card.disabled{pointer-events:none}
 .pchip,.lang,.menu-lang,.navbar,.menubtn,.menu .cta{border-radius:var(--r-pill)}
 /* mobile newsletter: input and button stack as separate controls, so each takes its own corners */
 @media(max-width:480px){.news form{border-radius:0;overflow:visible}.news input{border-radius:var(--r-ctl)}}
+/* newsletter frame: corners concentric with the button (frame radius = button radius + padding), quiet border
+   that turns mint while typing; white at 40% keeps the field edge ≥3:1 on charcoal */
+.news form{border-color:rgba(255,255,255,.4);border-radius:calc(var(--r-ctl) + var(--space-4));transition:border-color .2s var(--ease-out),box-shadow .2s var(--ease-out)}
+.news form:focus-within{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint)}
+.news form .btn{border-radius:var(--r-ctl);flex:none}
+.news input:focus{outline:none}
+@media(max-width:480px){
+  .news form,.news form:focus-within{box-shadow:none}
+  .news input{border-color:rgba(255,255,255,.4)}
+  .news input:focus{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint)}
+}
 
 /* ===== unified segmented control (mobbin tabs) ===== */
 .seg{position:relative;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-pill);padding:var(--space-4)}
