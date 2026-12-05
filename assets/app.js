@@ -208,6 +208,19 @@ function initSegments(){
    Nothing moves on its own, so no pause control is needed (WCAG 2.2.2).
    Each row is a native horizontal scroller holding two copies of its cards; the position wraps
    by one copy's width so the row never runs out. ----- */
+// event row: the blur strip ends exactly on the section spine. Measured, because the spine's screen position
+// depends on the scrollbar width, which CSS (100vw) cannot see.
+function spineBlur(){
+  var m=document.querySelector('.in.sec > .mq'); if(!m) return;
+  var sec=m.parentElement;
+  function set(){
+    var pad=parseFloat(getComputedStyle(sec,'::before').left)||0;
+    var x=sec.getBoundingClientRect().left+pad-m.getBoundingClientRect().left;
+    m.style.setProperty('--spine-x',Math.max(0,x)+'px');
+  }
+  set(); window.addEventListener('resize',set);
+  if(window.ResizeObserver) new ResizeObserver(set).observe(sec);
+}
 function initMarquee(){
   var rows=[].slice.call(document.querySelectorAll('.mq')); if(!rows.length) return;
   var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -468,6 +481,7 @@ document.addEventListener('DOMContentLoaded',function(){
   initSegments();
   initHeroVid();
   initMarquee();
+  spineBlur();
   initCalendar();
   initWalks();
   initReveal();

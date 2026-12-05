@@ -954,16 +954,26 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
 .band > .in:has(> .ad.leader) > .ad.leader{width:auto}
 .in.sec > .faq2 .faqcat{margin:0;padding:var(--space-28) var(--ind) var(--space-12);border-top:1px solid var(--rule)}
 .in.sec > .faq2 .faqcat + details{border-top:0;padding-top:var(--space-8)}
-/* the race-page stat panel sits on its own band right above the first section: give the opener rule room */
-.band > .in:has(> .statpanel){padding-bottom:var(--space-56)}
-@media(max-width:760px){.band > .in:has(> .statpanel){padding-bottom:var(--space-36)}}
 /* event row: cards are blurred until they cross the spine ("start line"), sharp after it. A sticky strip pinned to
    the row's left edge, as wide as the gap to the spine, blurs whatever scrolls beneath it; clicks pass through. */
 .mq{display:grid}
 .mq > .mq-track{grid-area:1/1}
-.mq::before{content:"";grid-area:1/1;position:sticky;left:0;z-index:2;justify-self:start;width:calc(max(0px, (100vw - 1280px) / 2) + var(--pad));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:rgba(var(--paper-rgb),.25);pointer-events:none}
+.mq::before{content:"";grid-area:1/1;position:sticky;left:0;z-index:2;justify-self:start;width:var(--spine-x,calc(max(0px, (100vw - 1280px) / 2) + var(--pad)));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:rgba(var(--paper-rgb),.25);pointer-events:none}
 .mq-events.filtering{display:block}
 .mq-events.filtering::before{display:none}
 /* the section's extra left indent (--ind) shifts the full-bleed row: pull it back so it starts at the screen edge */
 .in.sec > .mq{margin-left:calc(50% - 50vw - var(--ind) / 2)}
 .in.sec > .mq-events.filtering{margin-left:0}
+/* ===== one vertical rhythm for the line system (owner 2026-12-05: "space above and below should be equal"):
+   every line has --gap-line of space on both sides — opener rule to the section label, last content to the next
+   rule, and the race-page stat panel to the hero above and to the first rule below. 64px desktop, 40px phone. ===== */
+:root{--gap-line:var(--space-64)}
+@media(max-width:640px){:root{--gap-line:var(--space-40)}}
+.band:not(.onvid) > .in.sec{padding-top:var(--gap-line);padding-bottom:var(--gap-line)}
+.band:not(.onvid) > .in.sec > .seclabel{padding-top:0}
+.band:not(.onvid) > .in.sec > :last-child:not(.mq),.in.sec > :last-child > :last-child,.prose > :last-child{margin-bottom:0}
+.band:not(.onvid) > .in.sec:has(> .grid:last-child){padding-bottom:0}
+.band > .in:has(> .statpanel){padding-bottom:var(--gap-line)}
+.band > .in > .statpanel{margin-top:var(--gap-line)}
+.in.sec > .grid > .card,.in.sec:has(> .grid:last-child) > .grid > .card{padding-top:var(--space-32);padding-bottom:var(--space-32)}
+.onvid > .sec{padding-bottom:var(--gap-line)}
