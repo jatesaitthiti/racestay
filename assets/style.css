@@ -878,3 +878,50 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
 .pnone{font-size:14px;color:var(--muted);margin:0;padding:var(--space-12) 0 var(--space-16);border-top:1px solid var(--line)}
 .placecap{font-size:13px;line-height:1.6;color:var(--muted);margin:var(--space-16) 0 0}
 @media(max-width:900px){.places{grid-template-columns:1fr}}
+
+/* ===== line system (sample, homepage only via <body class="lined">) — editorial hairlines:
+   a spine runs down the left of the content column through every light section; each section opens with a
+   rule from the spine (short mint "start line" at the junction); grids and the month strip sit flush on the
+   spine as cells split by hairlines instead of floating cards; the dark footer is a ruled grid.
+   Lines use --line-strong (solid, so overlaps never darken). ===== */
+.lined{--pad:clamp(var(--space-20),4vw,var(--space-56));--ind:clamp(var(--space-16),3vw,var(--space-48));--rule:var(--line-strong);--rule-dark:rgba(255,255,255,.16)}
+.lined .band:not(.onvid) > .in.sec{position:relative;padding-left:calc(var(--pad) + var(--ind))}
+.lined .band:not(.onvid) > .in.sec::before{content:"";position:absolute;top:0;bottom:0;left:var(--pad);border-left:1px solid var(--rule);pointer-events:none}
+.lined .band:not(.onvid) > .in.sec::after{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);height:3px;background:linear-gradient(var(--mint),var(--mint)) 0 0/40px 3px no-repeat,linear-gradient(var(--rule),var(--rule)) 0 0/100% 1px no-repeat;pointer-events:none}
+.lined .stay{border-top:0;border-bottom:0}
+/* cards -> ruled cells, flush on the spine; text lines up with the heading above */
+.lined .sec .grid.c3{gap:0;margin-left:calc(-1 * var(--ind));border-top:1px solid var(--rule)}
+.lined .sec .grid.c3 > .card{background:transparent;border:0;border-left:1px solid var(--rule);border-radius:0;box-shadow:none;padding:var(--space-28) var(--ind) var(--space-32);min-height:280px;transition:background var(--dur-base)}
+.lined .sec .grid.c3 > a.card:hover{background:var(--white);transform:none;box-shadow:none}
+.lined .sec .grid.c3 > .card h3{font-size:22px;line-height:1.35}
+@media(max-width:820px){.lined .sec .grid.c3 > .card:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:620px){.lined .sec .grid.c3 > .card + .card{border-top:1px solid var(--rule)}.lined .sec .grid.c3 > .card{min-height:0}}
+/* calendar: 13 month tiles -> one ruled strip on the spine; the month list drops its white box */
+.lined .mtabs{gap:0;margin-left:calc(-1 * var(--ind));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.lined .mtab,.lined .mtab.off,.lined .mtab.tba{border-radius:0;box-shadow:none;background:transparent;border-left:1px solid var(--rule);padding:var(--space-14) var(--space-4) var(--space-12)}
+.lined .mtab:hover{background:var(--white);box-shadow:none}
+.lined .mtab[aria-selected="true"]{background:var(--ink)}
+.lined .mtab:focus-visible{outline-offset:-3px}
+.lined .mpanel{background:transparent;box-shadow:none;border-radius:0;padding:var(--space-8) 0 0}
+.lined .cal .legend{margin-top:var(--space-16)}
+@media(max-width:760px){
+  .lined .mtabs{margin-left:calc(-1 * var(--ind));margin-right:calc(-1 * var(--pad));padding:0 var(--pad) 0 0}
+  .lined .mtab{flex:0 0 64px}
+}
+/* footer nav: a ruled row of cells instead of centred links */
+.lined .footnav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:0 var(--pad);border-top:0}
+.lined .footnav a{min-height:88px;align-items:flex-start;padding:var(--space-20) var(--space-16);border-left:1px solid var(--rule-dark)}
+.lined .footnav a:last-child{border-right:1px solid var(--rule-dark)}
+.lined .foot{border-top:1px solid var(--rule-dark)}
+@media(max-width:820px){
+  .lined .footnav{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lined .footnav a:nth-child(3n){border-right:1px solid var(--rule-dark)}
+  .lined .footnav a:nth-child(n+4){border-top:1px solid var(--rule-dark)}
+  .lined .footnav a{min-height:64px}
+}
+@media(max-width:480px){
+  .lined .footnav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lined .footnav a:nth-child(3n){border-right:0}
+  .lined .footnav a:nth-child(2n){border-right:1px solid var(--rule-dark)}
+  .lined .footnav a:nth-child(n+3){border-top:1px solid var(--rule-dark)}
+}
