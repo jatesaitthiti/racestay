@@ -82,7 +82,9 @@ function fitDesc(){
     d.style.webkitLineClamp='';
     var b=d.parentElement, lh=parseFloat(getComputedStyle(d).lineHeight);
     if(!b.offsetHeight||!lh) return;
-    var room=b.getBoundingClientRect().bottom-parseFloat(getComputedStyle(b).paddingBottom)-d.getBoundingClientRect().top;
+    // room = body height minus its padding, the title and the gap: works whether the text sits at the top or the bottom
+    var cs=getComputedStyle(b), h=b.querySelector('h3'), gap=parseFloat(cs.rowGap)||0;
+    var room=b.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-(h?h.offsetHeight+gap:0);
     d.style.webkitLineClamp=String(Math.max(1,Math.floor((room+1)/lh)));
   });
 }

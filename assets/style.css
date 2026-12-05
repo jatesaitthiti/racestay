@@ -977,3 +977,13 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
 .band > .in > .statpanel{margin-top:var(--gap-line)}
 .in.sec > .grid > .card,.in.sec:has(> .grid:last-child) > .grid > .card{padding-top:var(--space-32);padding-bottom:var(--space-32)}
 .onvid > .sec{padding-bottom:var(--gap-line)}
+/* ===== event card, desktop (owner 2026-12-05: "typography and space should look better"): the colour band's
+   labels sit centred with equal space above and below, one 24px side margin runs through band and body, the title
+   steps up to title-lg (24) and the description to body (16). Phones keep the compact card. ===== */
+@media(min-width:1024px){
+  .evcard .dcover{flex:0 0 auto;align-items:center;min-height:56px;padding:var(--space-16) var(--space-24)}
+  .evcard .dcover .dd{font-size:14px}
+  .evcard .dbody{justify-content:flex-end;gap:var(--space-10);padding:var(--space-24)}
+  .evcard .dbody h3{font-size:24px;line-height:1.25;font-weight:700}
+  .evcard .dbody .desc{font-size:16px;line-height:1.6}
+}

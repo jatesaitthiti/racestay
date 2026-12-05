@@ -3,24 +3,30 @@
 - data/places/{province-slug}.json — OpenStreetMap parks, tracks and gyms (build/fetch_places.py)
 - data/places/recovery.json — ice bath / cold plunge / recovery studios found by team research, with sources
 
-City pages get a province-wide pick (biggest parks, gyms and recovery near the event venues);
+City pages get a pick within CITY_KM of the province's event venues (biggest parks, gyms and recovery nearest them);
 race pages get the same three lists sorted by distance from the start, under the hotel cards.
 Nothing here is phone-checked, so the caption says where it comes from and to check hours first.
 """
 import html
 import json
 import math
+import re
 import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PLACES = ROOT / "data" / "places"
 NEAR_KM = 15          # race pages: list places within this distance of the start
+CITY_KM = 30          # city pages: only places within this distance of one of the province's event venues
 CITY_N, NEAR_N = 6, 5  # rows per column
 MIN_PARK_M2 = 20_000  # bounding box; drops pocket gardens
 GENERIC = {"gym", "fitness", "fitness center", "fitness centre", "ฟิตเนส", "ยิม", "sauna", "ซาวน่า", "fitness room",
            "fitness zone", "gym room", "ฟิตเนสกลางแจ้ง", "outdoor fitness", "outdoor gym", "ลานออกกำลังกาย",
            "ลานกีฬา", "เครื่องออกกำลังกาย"}
+# leisure=park in Thai OSM also covers ruins, temples, offices and hill forests; these names are never a place to run
+NOT_PARK = re.compile(r"^วัด|ปราสาท|prasat|castle|อุทยานประวัติศาสตร์|historical park|น้ำพุร้อน|hot spring|สำนัก|หอบังคับ", re.I)
+# gyms: a hall inside an army camp (ค่ายมวย = boxing camp is fine) or a float-tank spa is not a gym to walk into
+NOT_GYM = re.compile(r"ค่าย(?!มวย)|military|float", re.I)
 TH_MON = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.", "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."]
 EN_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 KIND = {"park": ("สวนสาธารณะ", "Park"), "track": ("ลู่วิ่ง", "Running track"), "gym": ("ฟิตเนส", "Gym"),
@@ -68,12 +74,32 @@ def load(province):
     rf = PLACES / "recovery.json"
     rec = json.loads(rf.read_text(encoding="utf-8")) if rf.exists() else {}
     research = [dict(r, cat="recovery") for r in (rec.get("provinces", {}).get(province) or [])]
+    if osm:  # team corrections on top of the OSM file, which is never hand-edited
+        of = PLACES / "overrides.json"
+        ov = json.loads(of.read_text(encoding="utf-8")) if of.exists() else {}
+        drop, fix = ov.get("exclude", {}), ov.get("rename", {})
+        osm = dict(osm, places=[dict(p, **{k: v for k, v in fix.get(p["osm"], {}).items() if not k.startswith("_")})
+                                for p in osm.get("places", []) if p["osm"] not in drop])
     _cache[province] = (osm, research, rec.get("checkedOn"))
     return _cache[province]
 
 
 def usable(p):
     return p.get("name") and p["name"].strip().lower() not in GENERIC and len(p["name"].strip()) > 2
+
+
+def public_park(p):
+    """A park a visitor can just walk into and run in: not ruins, a temple, a paid attraction or private grounds."""
+    if p.get("historic") or p.get("military") or p.get("access") in ("private", "no") or p.get("amenity") == "place_of_worship":
+        return False
+    names = f'{p["name"]} {p.get("nameEn") or ""}'
+    if NOT_PARK.search(names):
+        return False
+    parky = p["name"].startswith("สวน") or "สวนสาธารณะ" in p["name"]
+    # tourist sights and fee-charging grounds only count when OSM names them as a สวน (Lumphini, Suan Luang Rama IX ...)
+    if (p.get("tourism") or p.get("fee") == "yes" or p.get("natural")) and not parky:
+        return False
+    return True
 
 
 def columns(osm, research):
@@ -83,11 +109,13 @@ def columns(osm, research):
         if any(x in n for x in ("test track", "kart", "speedway", " mx", "motocross", "circuit", "สนามแข่งรถ", "ลู่วิ่งเล็ก")):
             return False
         return not sport or any(x in sport for x in ("running", "athletics", "multi", "jogging"))
-    run = [p for p in places if (p["cat"] == "park" and p.get("area", 0) >= MIN_PARK_M2)
-           or (p["cat"] == "track" and runnable_track(p))]
+    run = [p for p in places if (p["cat"] == "park" and p.get("area", 0) >= MIN_PARK_M2 and public_park(p))
+           or (p["cat"] == "track" and runnable_track(p) and p.get("access") not in ("private", "no"))]
     def real_gym(p):  # fitness_centre also tags yoga / pilates / aerobics studios
         n, sport = (p.get("nameEn") or p["name"]).lower() + " " + p["name"], p.get("sport", "")
         if any(x in n for x in ("yoga", "pilates", "lates", "aerobic", "โยคะ", "พิลาทิส", "แอโรบิก", "healing", "wellness")):
+            return False
+        if NOT_GYM.search(n) or p.get("military") or p.get("access") in ("private", "no"):
             return False
         return not sport or not all(x in ("yoga", "pilates", "aerobics", "dance") for x in sport.split(";"))
     gym = [p for p in places if p["cat"] == "gym" and real_gym(p)]
@@ -170,10 +198,12 @@ def city_section(province, province_th, venues):
         if p.get("lat") is None or not venues:
             return 999
         return min(km(p["lat"], p["lng"], a, b) for a, b in venues)
+    # biggest parks first, but only around the race venues: a province can be 150 km across
+    run, gym, rec = ([p for p in L if near(p) <= CITY_KM or (p.get("lat") is None and p["cat"] == "recovery")] for L in (run, gym, rec))
     run = sorted(run, key=lambda p: -p.get("area", 0))[:CITY_N]
     gym = sorted(gym, key=lambda p: (not (p.get("web") or p.get("hours") or p.get("brand")), near(p)))[:CITY_N]
     rec = sorted(rec, key=near)[:CITY_N]
-    empty = ("ยังไม่มีข้อมูลในจังหวัดนี้", "Nothing listed in this province yet")
+    empty = (f"ยังไม่มีข้อมูลในระยะ {CITY_KM} กม. จากสนามแข่งในจังหวัดนี้", f"Nothing listed within {CITY_KM} km of this province's race venues yet")
     rec_empty = ("ทีมงานยังไม่ได้รวบรวมที่ฟื้นตัวในจังหวัดนี้", "We have not listed recovery spots in this province yet")
     cols = list(zip([[row(p) for p in L] for L in (run, gym, rec)], [empty, empty, rec_empty]))
     return (f'<div class="band tone-white"><div class="in sec" id="train">\n'

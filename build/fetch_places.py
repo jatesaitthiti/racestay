@@ -8,7 +8,9 @@ Writes data/places/{province-slug}.json — run by hand when the lists need a re
     python3 build/fetch_places.py Bangkok Nan  # just these
 
 Categories kept: named parks (with rough area, for "big enough to run in"), named running
-tracks and gyms (fitness centres). Recovery spots (ice baths, saunas, cold plunges) come only
+tracks (leisure=track, and stadiums tagged sport=running/athletics) and gyms (fitness centres).
+Each place also keeps historic / tourism / fee / access / amenity / natural / military when set,
+so the build can drop ruins, temples, paid attractions and private grounds. Recovery spots (ice baths, saunas, cold plunges) come only
 from data/places/recovery.json (team research, with sources): OSM "saunas" in Thailand are mostly
 massage parlours and men's saunas, so they are not fetched.
 Data © OpenStreetMap contributors, ODbL — the pages that use it say so.
@@ -48,7 +50,7 @@ area["ISO3166-2"="{iso}"]->.a;
   nwr["leisure"="park"]["name"](area.a);
   nwr["leisure"="track"]["name"](area.a);
   nwr["leisure"="fitness_centre"]["name"](area.a);
-  nwr["leisure"="sports_centre"]["sport"~"fitness|crossfit"]["name"](area.a);
+  nwr["leisure"="sports_centre"]["sport"~"fitness|crossfit|running|athletics"]["name"](area.a);
 );
 out tags bb;"""
 
@@ -87,6 +89,8 @@ def category(t: dict) -> str:
         return "park"
     if t.get("leisure") == "track":
         return "track"
+    if t.get("leisure") == "sports_centre" and any(x in t.get("sport", "") for x in ("running", "athletics")):
+        return "track"  # a stadium with a running track: a place to run, not a gym
     return "gym"
 
 
@@ -107,6 +111,10 @@ def keep(el: dict) -> dict:
             out[k_out] = t[k_in]
     if t.get("sport"):
         out["sport"] = t["sport"]
+    # tags that tell a real public park from ruins, temples, paid attractions or private grounds (build/places.py filters on them)
+    for k in ("historic", "tourism", "fee", "access", "amenity", "natural", "military"):
+        if t.get(k):
+            out[k] = t[k]
     return out
 
 
