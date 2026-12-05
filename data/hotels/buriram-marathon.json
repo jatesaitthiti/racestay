@@ -4,8 +4,8 @@
   "hotels": [
     {
       "name": "Amari Buriram United",
-      "zoneTh": "ถนนบุรีรัมย์–ประโคนชัย",
-      "zoneEn": "Buriram–Prakhon Chai Road",
+      "zoneTh": "ถนนบุรีรัมย์-ประโคนชัย",
+      "zoneEn": "Buriram-Prakhon Chai Road",
       "lat": 14.9682324,
       "lng": 103.0933449,
       "website": "https://www.amari.com/buriram-united",
@@ -15,8 +15,8 @@
     },
     {
       "name": "Modena by Fraser Buriram",
-      "zoneTh": "ถนนบุรีรัมย์–ประโคนชัย",
-      "zoneEn": "Buriram–Prakhon Chai Road",
+      "zoneTh": "ถนนบุรีรัมย์-ประโคนชัย",
+      "zoneEn": "Buriram-Prakhon Chai Road",
       "lat": 14.9633173,
       "lng": 103.0938887,
       "website": "https://www.frasershospitality.com/en/thailand/buriram/modena-by-fraser-buriram/",

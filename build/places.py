@@ -31,7 +31,7 @@ TH_MON = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "ม
 EN_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 KIND = {"park": ("สวนสาธารณะ", "Park"), "track": ("ลู่วิ่ง", "Running track"), "gym": ("ฟิตเนส", "Gym"),
         "sauna": ("ซาวน่า", "Sauna"), "ice_bath": ("ไอซ์บาธ", "Ice bath"), "cryotherapy": ("ไครโอเทอราพี", "Cryotherapy"),
-        "contrast": ("ซาวน่า + น้ำเย็น", "Sauna + cold plunge"), "recovery_studio": ("สตูดิโอฟื้นตัว", "Recovery studio")}
+        "contrast": ("ซาวน่าและแช่น้ำเย็น", "Sauna and cold plunge"), "recovery_studio": ("สตูดิโอฟื้นตัว", "Recovery studio")}
 
 
 def e(s):
@@ -148,11 +148,11 @@ def row(p, extra=None):
     meta_th, meta_en = k_th, k_en
     if p["cat"] == "recovery" and p.get("area") and not extra:  # race pages show distance instead
         short = lambda a: a.split("(")[0].split(",")[0].strip()  # "Nana, JLK Tower, ..." -> "Nana"
-        meta_th += f' · {short(p.get("areaTh") or p["area"])}'
-        meta_en += f' · {short(p["area"])}'
+        meta_th += f' ย่าน{short(p.get("areaTh") or p["area"])}'
+        meta_en += f' in {short(p["area"])}'
     if extra:
-        meta_th += f" · {extra[0]}"
-        meta_en += f" · {extra[1]}"
+        meta_th += f" {extra[0]}"
+        meta_en += f", {extra[1]}"
     url = maps_url(p)
     inner = f'{bi("b", name_th, name_en)}{bi("span", meta_th, meta_en, "pm")}'
     if not url:
@@ -176,15 +176,15 @@ def block(cols, cap):
 
 
 def caption(osm, checked):
-    f_th, f_en = thai_date(osm["fetchedOn"]) if osm else ("–", "–")
+    f_th, f_en = thai_date(osm["fetchedOn"]) if osm else ("ไม่ทราบวัน", "date unknown")
     th = f"สวน ลู่วิ่ง และฟิตเนสจาก © ผู้ร่วมพัฒนา OpenStreetMap (ดึงข้อมูล {f_th})"
     en = f"Parks, tracks and gyms from © OpenStreetMap contributors (fetched {f_en})"
     if checked:
         c_th, c_en = thai_date(checked)
-        th += f" · ไอซ์บาธ ซาวน่า และสตูดิโอฟื้นตัวรวบรวมโดยทีมงาน ({c_th})"
-        en += f" · ice baths, saunas and recovery studios found by our team ({c_en})"
-    th += " · ยังไม่ได้โทรยืนยัน เช็กเวลาเปิดก่อนไป"
-    en += " · not phone-checked, so check opening hours before you go"
+        th += f" ส่วนไอซ์บาธ ซาวน่า และสตูดิโอฟื้นตัว ทีมงานรวบรวมเอง ({c_th})"
+        en += f". Ice baths, saunas and recovery studios were found by our team ({c_en})"
+    th += " ทั้งหมดยังไม่ได้โทรยืนยัน เช็กเวลาเปิดก่อนไป"
+    en += ". None are phone-checked yet, so check opening hours before you go."
     return th, en
 
 
@@ -207,7 +207,7 @@ def city_section(province, province_th, venues):
     rec_empty = ("ทีมงานยังไม่ได้รวบรวมที่ฟื้นตัวในจังหวัดนี้", "We have not listed recovery spots in this province yet")
     cols = list(zip([[row(p) for p in L] for L in (run, gym, rec)], [empty, empty, rec_empty]))
     return (f'<div class="band tone-white"><div class="in sec" id="train">\n'
-            f'  <div class="seclabel"><span class="n" data-th="ซ้อมและฟื้นตัว" data-en="Train &amp; recover">ซ้อมและฟื้นตัว</span>'
+            f'  <div class="seclabel"><span class="n" data-th="ซ้อมและฟื้นตัว" data-en="Train and recover">ซ้อมและฟื้นตัว</span>'
             f'{bi("h2", f"ที่วิ่ง ฟิตเนส และที่ฟื้นตัวใน{province_th}", f"Where to run, train and recover in {province}")}</div>\n'
             f'  {bi("p", "มาถึงก่อนวันแข่ง ยังมีที่วิ่งเบา ๆ เข้ายิม และแช่น้ำแข็งหลังเข้าเส้นชัย", "Arriving early? Here is where to shake out your legs, keep up your gym routine and cool down after the finish.", "lead")}\n'
             + block(cols, caption(osm, checked)) + '</div></div>\n')

@@ -112,17 +112,17 @@ def cal_days(ev: dict):
 def cal_row(ev: dict, tba: bool = False) -> str:
     sp_th, sp_en = FEATURE_KIND[ev["sport"]]
     city_th, city_en = place_th(ev["city"]), ev["city"]
-    meta_th, meta_en = f"{sp_th} · {city_th}", f"{sp_en} · {city_en}"
+    meta_th, meta_en = f"{sp_th}ที่{city_th}", f"{sp_en} in {city_en}"
     if tba:
         mo = int(ev["date"][5:7])  # the stored date may be the last or a provisional edition: name the month only
-        day = "–"
-        meta_th += f" · ปกติจัดช่วง {event_pages.TH_MON[mo-1]}"
-        meta_en += f" · usually {event_pages.EN_MONTH[mo-1]}"
+        day = bi("span", event_pages.TH_MON[mo-1], event_pages.EN_MONTH[mo-1])
+        meta_th += f" ปกติจัดช่วง {event_pages.TH_MON[mo-1]}"
+        meta_en += f", usually in {event_pages.EN_MONTH[mo-1]}"
     else:
         _, day, until = cal_days(ev)
         if until:
-            meta_th += f" · {until[0]}"
-            meta_en += f" · {until[1]}"
+            meta_th += f" {until[0]}"
+            meta_en += f", {until[1]}"
     return (f'        <a class="crow" href="{ev["slug"]}.html"><span class="cd">{day}</span>'
             f'<span class="cm"><b>{ev["name"]}</b><span class="cx"><i class="dot" data-s="{ev["sport"]}"></i>'
             f'{bi("span", meta_th, meta_en)}</span></span></a>')
@@ -156,7 +156,7 @@ def calendar_body(events: list) -> str:
                     f'aria-selected="{"true" if on else "false"}" tabindex="{"0" if on else "-1"}" '
                     f'data-th-aria="{aria_th}" data-en-aria="{aria_en}" aria-label="{aria_th}">'
                     f'{yr}{tm}<span class="dots" aria-hidden="true">{dots}</span>'
-                    f'<span class="tc" aria-hidden="true">{n or "–"}</span></button>')
+                    f'<span class="tc" aria-hidden="true">{n}</span></button>')
         head = (f'{bi("b", f"{TH_MONTH_FULL[mo-1]} {y}", f"{EN_MONTH_FULL[mo-1]} {y}")}'
                 f'{bi("span", f"{n} งาน", f"{n} event" + ("s" if n != 1 else "")) if n else ""}')
         rows = "\n".join(cal_row(e) for e in L) if L else \
@@ -245,12 +245,12 @@ def nearest_stay(ev):
     d_th, d_en = event_pages.dist_text(m)
     if s is not None and s <= event_pages.WALK_MAX_S:
         mins = max(1, round(s / 60))
-        return f"{d_th} · เดิน {mins} นาที", f"{d_en} · {mins}-min walk"
+        return f"{d_th} เดิน {mins} นาที", f"{d_en}, a {mins}-min walk"
     return f"{d_th} ตามถนน", f"{d_en} by road"
 
 
 def first_start(ev):
-    """Earliest published start time, e.g. ('04:00', '04:00') or ('13 ธ.ค. · 03:30', '13 Dec · 03:30'); None if unpublished."""
+    """Earliest published start time, e.g. ('04:00', '04:00') or ('13 ธ.ค. 03:30', '13 Dec 03:30'); None if unpublished."""
     best = None
     for x in ev["detail"]["distances"]:
         day, times = event_pages.parse(x.get("time"))
@@ -267,17 +267,17 @@ def first_start(ev):
         return t, t
     d, mon = day.split(" ")
     i = [m.upper() for m in event_pages.EN_MONTH].index(mon)
-    return f"{d} {event_pages.TH_MON[i]} · {t}", f"{d} {event_pages.EN_MONTH[i]} · {t}"
+    return f"{d} {event_pages.TH_MON[i]} {t}", f"{d} {event_pages.EN_MONTH[i]} {t}"
 
 
 def feature_card(ev):
     d = ev["detail"]
     k_th, k_en = FEATURE_KIND[ev["sport"]]
-    km = " / ".join(x["km"] for x in d["distances"])
+    km_th, km_en = event_pages.km_line(d["distances"])
     start_th, start_en = place_th(d["start"]), d["start"]
     rows = [("วันแข่ง", "Date", ev["dateLabel"], ev["dateLabel"]),
             ("สถานที่", "Venue", start_th, start_en),
-            ("ระยะ", "Distances", f"{km} กม.", f"{km} km")]
+            ("ระยะ", "Distances", km_th, km_en)]
     near = nearest_stay(ev)
     if near:
         rows.append(("ที่พักใกล้สุด", "Nearest stay", near[0], near[1]))
@@ -288,10 +288,10 @@ def feature_card(ev):
     rowx = "".join(f'      <div class="rowx"><span data-th="{lt}" data-en="{le}">{lt}</span>{b(vt, ve)}</div>\n' for lt, le, vt, ve in rows)
     return (f'  <a class="feature" href="{ev["slug"]}.html">\n'
             f'    <div class="fl">\n'
-            f'      <div class="k" data-th="งานเด่นประจำเดือน · {k_th}" data-en="Featured · {k_en}">งานเด่นประจำเดือน · {k_th}</div>\n'
+            f'      <div class="k" data-th="งาน{k_th}เด่นประจำเดือน" data-en="Featured {k_en.lower() if k_en != "HYROX" else k_en}">งาน{k_th}เด่นประจำเดือน</div>\n'
             f'      <h2>{ev["name"]}</h2>\n'
             f'      <p data-th="{ev["blurbTh"]}" data-en="{ev["blurbEn"]}">{ev["blurbTh"]}</p>\n'
-            f'      <span class="btn on-dark" data-th="ดูรายละเอียดงาน →" data-en="View race details →">ดูรายละเอียดงาน →</span>\n'
+            f'      <span class="btn on-dark" data-th="ดูรายละเอียดงาน" data-en="View race details">ดูรายละเอียดงาน</span>\n'
             f'    </div>\n'
             f'    <div class="fr">\n{rowx}    </div>\n'
             f'  </a>')
@@ -317,7 +317,7 @@ def main() -> int:
     if made:
         print(f"✓ detail pages generated: {', '.join(made)}")
     print(f"✓ featured: {feat['slug']}")
-    print(f"✓ index.html rebuilt — {len(events)} events (marquee x2 copies) + 12-month calendar")
+    print(f"index.html rebuilt: {len(events)} events (marquee x2 copies) + 12-month calendar")
     return 0
 
 

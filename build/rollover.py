@@ -61,8 +61,8 @@ def roll(ev, today=None):
         return roll(out, today)
     held_th, held_en = _held(ev["dateLabel"])
     out.update(dateTba=True, dateLabel="TBA",
-               blurbTh=f'{ev["blurbTh"]} · รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด {held_th})',
-               blurbEn=f'{ev["blurbEn"]} · next edition not announced yet (last held {held_en})')
+               blurbTh=f'{ev["blurbTh"]} รอบหน้ายังไม่ประกาศวัน (ล่าสุดจัด {held_th})',
+               blurbEn=f'{ev["blurbEn"].rstrip(".")}. The next edition has no date yet (last held {held_en}).')
     if "detail" in out:
         out["detail"]["dayLabel"] = "TBA"
         for x in out["detail"].get("distances", []):

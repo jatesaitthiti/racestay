@@ -37,7 +37,7 @@ def card(ev):
     th, en = SPORT[ev["sport"]]
     return (f'    <a class="card" href="{ev["slug"]}.html" data-sport="{ev["sport"]}">\n'
             f'      <h3>{e(ev["name"])}</h3>\n'
-            f'      <div class="when"><span data-th="{th}" data-en="{en}">{th}</span> · {when_html(ev)} · <span data-th="{e(place_th(ev["city"]))}" data-en="{e(ev["city"])}">{e(place_th(ev["city"]))}</span></div>\n'
+            f'      <div class="when"><span data-th="{th}" data-en="{en}">{th}</span> {when_html(ev)} <span data-th="ที่{e(place_th(ev["city"]))}" data-en="in {e(ev["city"])}">ที่{e(place_th(ev["city"]))}</span></div>\n'
             f'      <div class="desc" data-th="{e(ev["blurbTh"])}" data-en="{e(ev["blurbEn"])}">{e(ev["blurbTh"])}</div>\n'
             f'      <span class="go btn ghost" data-th="ดูรายละเอียด" data-en="View details">ดูรายละเอียด</span>\n'
             f'    </a>')
@@ -84,7 +84,7 @@ def sync(events, sort_key):
                        lambda t: f'{t.group(1)} data-th="{n} งาน" data-en="{n} event{"s" if n != 1 else ""}">{n} งาน</span>',
                        block, count=1)
         block = re.sub(r'(<span data-th="งาน:" data-en="Events:">งาน:</span><span><b>)[^<]*(</b>)',
-                       lambda t: t.group(1) + e(" · ".join(x["name"] for x in evs)) + t.group(2), block, count=1)
+                       lambda t: t.group(1) + e(", ".join(x["name"] for x in evs)) + t.group(2), block, count=1)
         return block
 
     new = re.sub(r'    <a class="card" href="(city-[a-z-]+\.html)">.*?\n    </a>', fix_card, h, flags=re.S)

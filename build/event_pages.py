@@ -24,7 +24,7 @@ HOTELS_DIR = ROOT / "data" / "hotels"
 # on-foot routes hotel -> venue, cached by build/fetch_walks.py (the build itself stays offline)
 WALKS = json.loads((ROOT / "data" / "walks.json").read_text(encoding="utf-8")).get("routes", {}) if (ROOT / "data" / "walks.json").exists() else {}
 WALK_MAX_S = 30 * 60  # past a 30-minute walk the card says "by road" and drops the walk strip
-CSS_V, JS_V = "124", "37"
+CSS_V, JS_V = "125", "37"
 STAY22_AID = "affiliateid"  # placeholder until the real Stay22 partner ID is issued
 
 # athlete facilities the team confirms by phone; a card shows only those confirmed "yes"
@@ -60,27 +60,27 @@ TH_MONTH = {"JAN": "ม.ค.", "FEB": "ก.พ.", "MAR": "มี.ค.", "APR": "
 
 WHY = {
     "road": ("งานวิ่งถนนส่วนใหญ่ปล่อยตัวเช้ามืดและปิดถนน พักใกล้จุดปล่อยตัวช่วยให้ไม่ต้องลุ้นรถ และกลับไปพักได้ไวหลังเข้าเส้นชัย",
-             "Most road races start before dawn with roads closed — staying near the start removes the transport gamble and gets you back to rest sooner."),
+             "Most road races start before dawn on closed roads. Staying near the start means you don't have to hunt for a ride, and you're back in bed sooner after the finish."),
     "trail": ("งานเทรลมักสตาร์ทในพื้นที่ห่างไกล รถสาธารณะน้อย และปล่อยตัวตั้งแต่ก่อนสว่าง พักใกล้จุดปล่อยตัวหรือในอำเภอเดียวกันช่วยให้ได้นอนเต็มอิ่ม",
-              "Trail races usually start somewhere remote with little transport and pre-dawn gun times — staying close to the start (or in the same district) buys you sleep."),
+              "Trail races usually start somewhere remote, before sunrise, with little transport around. Staying close to the start, or at least in the same district, gets you more sleep."),
 }
 WHY["hyrox"] = ("ไฮรอกซ์ แข่งเป็นรอบตามเวลาที่ได้ทั้งวัน หลายวันติดกัน และมีคนดูมาเชียร์ด้วย ที่พักใกล้ฮอลล์จะเดินมาวอร์มอัปและกลับไปพักระหว่างวันได้สะดวก",
-                 "HYROX runs in timed heats all day over several days, with spectators too — a stay near the hall lets you walk over to warm up and rest between sessions.")
+                 "HYROX runs timed heats all day for several days, and spectators come too. A stay near the hall lets you walk over to warm up and go back to rest between sessions.")
 WHY["tri"] = ("ไตรกีฬาต้องเอาจักรยานไปเช็กอินที่จุดทรานซิชันก่อนวันแข่ง และปล่อยตัวว่ายน้ำตั้งแต่เช้า พักใกล้จุดทรานซิชันช่วยให้ขนอุปกรณ์ง่ายและไม่ต้องรีบ",
-               "Triathlons need bike check-in at transition the day before and an early swim start — staying near transition makes the gear run easy and unhurried.")
+               "You check your bike in at transition the day before, and the swim starts early. Staying near transition makes moving your gear easy.")
 WHY["bike"] = ("งานปั่นปล่อยตัวเช้าและต้องขนจักรยานไปจุดสตาร์ท พักใกล้ๆ ในที่ที่มีที่เก็บจักรยานช่วยให้เช้าวันแข่งไม่วุ่น",
-               "Rides start early and you need to get your bike to the line — a stay near the start with secure bike storage keeps race morning calm.")
+               "Rides start early and your bike has to get to the line. A stay near the start with safe bike storage keeps race morning calm.")
 TIP = {
-    "road": ("เช็กวันรับบิบ ก่อนจอง แล้วเลือกที่พักในระยะเดินถึงจุดปล่อยตัว",
-             "Check the BIB pickup day before you book, then pick a stay within walking distance of the start."),
+    "road": ("เช็กวันรับบิบก่อนจอง แล้วเลือกที่พักในระยะเดินถึงจุดปล่อยตัว",
+             "Check the bib pickup day before you book, then pick a stay within walking distance of the start."),
     "hyrox": ("ดูเวลารอบปล่อยตัวของตัวเองก่อนจอง แล้วเลือกวันพักให้ตรงกับรอบนั้น",
               "Check your heat time before booking, then match your nights to that day."),
     "tri": ("ถามที่พักว่าเอาจักรยานเข้าห้องหรือมีที่เก็บไหม และเช็กเวลาเช็กอินจักรยานที่จุดทรานซิชัน",
             "Ask whether bikes can go in the room or into storage, and check the transition bike check-in times."),
     "bike": ("เลือกที่พักที่มีที่เก็บจักรยานปลอดภัย และเผื่อเวลาประกอบรถก่อนวันแข่ง",
              "Pick a stay with secure bike storage and leave time to build your bike before race day."),
-    "trail": ("ระยะไกลมักปล่อยตัวกลางดึก เลือกที่พักที่ออกเดินทางได้ตอนตีสาม-ตีสี่ และเผื่อคืนหลังแข่งไว้พักฟื้น",
-              "Long distances often start in the middle of the night — pick a stay you can leave at 3–4 am and keep a recovery night after."),
+    "trail": ("ระยะไกลมักปล่อยตัวกลางดึก เลือกที่พักที่ออกเดินทางได้ตอนตีสามถึงตีสี่ และจองคืนหลังแข่งไว้พักฟื้นด้วย",
+              "Long distances often start in the middle of the night. Pick a stay you can leave at 3 or 4 am, and book a night after the race to recover."),
 }
 
 
@@ -216,6 +216,45 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 
+def show_time(t):
+    """'13 JUN · 03:00' -> '13 JUN 03:00'; '02:30 / 02:45' -> '02:30, 02:45' (the data keeps its machine format)."""
+    return t.replace(" · ", " ").replace(" / ", ", ")
+
+
+def km_show(x):
+    """A distance's km for display: '1.8 / 50 / 12' becomes swim, bike and run legs (run, bike, run for a duathlon)."""
+    legs = [v.strip() for v in str(x["km"]).split("/")]
+    if len(legs) != 3:
+        return f'{x["km"]} กม.', f'{x["km"]} km'
+    a, b, c = legs
+    if re.search(r"duathlon|ดูแอธลอน", x.get("name") or "", re.I):
+        return f"วิ่ง {a} ปั่น {b} วิ่ง {c} กม.", f"{a} km run, {b} km bike, {c} km run"
+    return f"ว่าย {a} ปั่น {b} วิ่ง {c} กม.", f"{a} km swim, {b} km bike, {c} km run"
+
+
+def name_km(x):
+    """'ESP 100 (99.7 กม.)'; a name that already ends in brackets gets the km after a space (comma in English)."""
+    k_th, k_en = km_show(x)
+    n_th, n_en = distance_th(x["name"]), x["name"]
+    if n_en.endswith(")"):
+        return f"{n_th} {k_th}", f"{n_en}, {k_en}"
+    return f"{n_th} ({k_th})", f"{n_en} ({k_en})"
+
+
+def km_line(dist):
+    """All distances on one line: km values, or the race names when any distance has legs."""
+    if any("/" in str(x["km"]) for x in dist):
+        return " ".join(distance_th(x["name"]) for x in dist), ", ".join(x["name"] for x in dist)
+    kms = ", ".join(str(x["km"]) for x in dist)
+    return f"{kms} กม.", f"{kms} km"
+
+
+def th_date(iso):
+    """'2026-12-01' -> ('1 ธ.ค. 2026', '1 Dec 2026')"""
+    y, m, dd = (int(v) for v in iso.split("-"))
+    return f"{dd} {TH_MON[m - 1]} {y}", f"{dd} {EN_MONTH[m - 1]} {y}"
+
+
 def bi(tag, th, en, cls="", extra=""):
     c = f' class="{cls}"' if cls else ""
     return f'<{tag}{c}{extra} data-th="{e(th)}" data-en="{e(en)}">{e(th)}</{tag}>'
@@ -227,10 +266,8 @@ def statpanel(ev, d, start, finish, same, finish_tbc, zone_th, zone_en, date_th)
     tba = bool(ev.get("dateTba"))
     rows = ""
     for x in d["distances"]:
-        pre_th = (distance_th(x["name"]) + " · ") if x.get("name") else ""
-        pre_en = (x["name"] + " · ") if x.get("name") else ""
-        rows += bi("span", f'{pre_th}{x["km"]} กม.', f'{pre_en}{x["km"]} km', "km")
-        rows += f'<span class="tm">{e(x["time"])}</span>' if x.get("time") else bi("span", "รอยืนยัน", "TBA", "tm")
+        rows += bi("span", *(name_km(x) if x.get("name") else km_show(x)), "km")
+        rows += f'<span class="tm">{e(show_time(x["time"]))}</span>' if x.get("time") else bi("span", "รอยืนยัน", "TBA", "tm")
 
     def fact(lth, len_, value, sub):
         return f'<div>{bi("div", lth, len_, "l")}{value}{sub}</div>'
@@ -326,27 +363,27 @@ def hotel_block(slug, hotels, lat, lng, label, to, race, extra_cap=None):
                 for k in shown or sample)
             if shown:
                 y, m, dd = (int(v) for v in last.split("-"))
-                note = bi("p", f"ตรวจสอบโดยทีมงาน · โทรเช็ก {dd} {TH_MON[m - 1]} {y}",
-                          f"Checked by our team · phoned {dd} {EN_MONTH[m - 1]} {y}", "checked")
+                note = bi("p", f"ตรวจสอบโดยทีมงาน โทรเช็กเมื่อ {dd} {TH_MON[m - 1]} {y}",
+                          f"Checked by our team by phone on {dd} {EN_MONTH[m - 1]} {y}", "checked")
             else:
-                note = bi("p", "ข้อมูลตัวอย่าง · ยังไม่ได้โทรเช็กกับโรงแรม", "Sample data · not yet checked with the hotel", "checked sample")
+                note = bi("p", "ข้อมูลตัวอย่าง ยังไม่ได้โทรเช็กกับโรงแรม", "Sample data, not yet checked with the hotel", "checked sample")
             facil = f'<div class="hfac"><div class="facil">{chips}</div>{note}</div>'
         q = {"aid": STAY22_AID, "hotelname": h["name"], "lat": h["lat"], "lng": h["lng"], **stay,
              "currency": "THB", "campaign": f'ev_{slug.replace("-", "_")}_hotel'}
         link = "https://www.stay22.com/allez/roam?" + urlencode(q)
-        # header row (name, distance · zone, button) over a full-width facility strip
+        # header row (name, distance, zone on its own line, button) over a full-width facility strip
         cards += (f'    <article class="hotelcard"><div class="hmain"><h3>{e(h["name"])}</h3>'
-                  f'<p class="hd">{head}<span class="sep" aria-hidden="true">·</span>{bi("span", h["zoneTh"], h["zoneEn"], "hz")}</p>{strip}</div>'
+                  f'<p class="hd">{head}{bi("span", h["zoneTh"], h["zoneEn"], "hz")}</p>{strip}</div>'
                   f'<a class="go btn ghost" href="{e(link)}" target="_blank" rel="noopener sponsored">{bi("span", "ดูห้องว่าง", "See rooms")}'
                   f'<span class="vh">: {e(h["name"])}</span></a>{facil}</article>\n')
     if routed:
-        cap_th = "เวลาและระยะเดินตามทางเท้าจริง คำนวณจากแผนที่ © ผู้ร่วมสร้าง OpenStreetMap · ราคาและห้องว่างดูได้ที่ Stay22"
-        cap_en = "Walking time and distance along real streets, from © OpenStreetMap contributors · prices and availability on Stay22"
+        cap_th = "เวลาและระยะเดินคิดตามทางเท้าจริงจากแผนที่ © ผู้ร่วมสร้าง OpenStreetMap ส่วนราคาและห้องว่างดูได้ที่ Stay22"
+        cap_en = "Walking times and distances follow real streets, from © OpenStreetMap contributors. Prices and availability are on Stay22."
     else:
-        cap_th = "ระยะวัดเป็นเส้นตรงจากพิกัด OpenStreetMap ระยะเดินจริงอาจไกลกว่า · ราคาและห้องว่างดูได้ที่ Stay22"
-        cap_en = "Straight-line distance from OpenStreetMap coordinates; the walk may be longer · prices and availability on Stay22"
+        cap_th = "ระยะวัดเป็นเส้นตรงจากพิกัด OpenStreetMap ระยะเดินจริงอาจไกลกว่านี้ ส่วนราคาและห้องว่างดูได้ที่ Stay22"
+        cap_en = "Distances are straight lines from OpenStreetMap coordinates, so the walk may be longer. Prices and availability are on Stay22."
     if extra_cap:
-        cap_th, cap_en = f"{extra_cap[0]} · {cap_th}", f"{extra_cap[1]} · {cap_en}"
+        cap_th, cap_en = f"{extra_cap[0]} {cap_th}", f"{extra_cap[1].rstrip('.')}. {cap_en}"
     return (f'  <div class="hotels">{bi("div", label[0], label[1], "l")}\n'
             f'  <div class="hotelgrid">\n{cards}  </div>\n  <p class="staycap">{bi("span", cap_th, cap_en)}</p></div>\n')
 
@@ -391,9 +428,10 @@ def staycard(ev, d, start, finish, same, finish_tbc, sf_same, city):
     if same:
         route = bi("span", "สตาร์ทและเส้นชัย", "Start and finish", "to") + bi("span", place_th(start), start)
     elif finish_tbc:
-        route = bi("span", place_th(start), start) + '<span class="to">→</span>' + bi("span", "เส้นชัยรอยืนยัน", "Finish TBC")
+        route = bi("span", "สตาร์ท", "Start", "to") + bi("span", place_th(start), start) + bi("span", "เส้นชัยรอยืนยัน", "Finish TBC", "to")
     else:
-        route = bi("span", place_th(start), start) + '<span class="to">→</span>' + bi("span", place_th(finish), finish)
+        route = (bi("span", "สตาร์ท", "Start", "to") + bi("span", place_th(start), start)
+                 + bi("span", "เส้นชัย", "Finish", "to") + bi("span", place_th(finish), finish))
     card = (f'  <div class="staycard">\n    <div>{sf_same}<div class="route">{route}</div></div>\n'
             f'    <div>{bi("div", "เตรียมตัวเรื่องที่พัก", "Before you book", "l")}{bi("p", d["zoneNoteTh"], d["zoneNoteEn"], "note")}</div>\n  </div>\n')
     maps = d.get("maps") or [{"labelTh": "", "labelEn": "", "lat": d["lat"], "lng": d["lng"], "venue": d.get("startMap", start)}]
@@ -403,7 +441,7 @@ def staycard(ev, d, start, finish, same, finish_tbc, sf_same, city):
     pins = ""
     if not same and not finish_tbc and d.get("finishLat") is not None:
         poi = [{"lat": d["finishLat"], "lng": d["finishLng"], "name": "FINISH", "size": 3,
-                "desc": f"เส้นชัย {place_th(finish)} · Finish {finish}"}]
+                "desc": f"เส้นชัย {place_th(finish)} (Finish {finish})"}]
         pins = "&amp;poi=" + quote(json.dumps(poi, ensure_ascii=False, separators=(",", ":"))) + "&amp;fitmaptopoi=true"
     # course line: Stay22 fetches the GPX from the browser, so it must be an https URL with CORS (e.g. GitHub Pages)
     if d.get("gpx"):
@@ -415,13 +453,13 @@ def staycard(ev, d, start, finish, same, finish_tbc, sf_same, city):
         out += (f'  <div class="staymap">{label}<iframe class="mapframe" id="{mid}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ที่พักใกล้{e(place_th(m["venue"]))}" data-th-title="ที่พักใกล้{e(place_th(m["venue"]))}" data-en-title="hotels near {e(m["venue"])}" '
                 f'src="https://www.stay22.com/embed/gm?aid={STAY22_AID}&amp;lat={m["lat"]}&amp;lng={m["lng"]}&amp;venue={vq}&amp;maincolor=72f1ba&amp;currency=THB&amp;priceper=nightly&amp;campaign=ev-{e(ev["slug"])}{pins if i == 0 else ""}"></iframe></div>\n')
     near = d.get("startMap", start)
-    cap_th = f"ราคาและห้องว่างจริงจาก Stay22 · รอบ{place_th(near)}"
-    cap_en = f"Live prices and availability from Stay22 · around {near}"
-    link = (f' · <a href="{e(d["cityPage"])}" data-th="ดูที่พักทั้งหมดใน{e(place_th(city))} →" data-en="See all stays in {e(city)} →">ดูที่พักทั้งหมดใน{e(place_th(city))} →</a>'
+    cap_th = f"ราคาและห้องว่างจริงจาก Stay22 รอบ{place_th(near)}"
+    cap_en = f"Live prices and availability from Stay22 around {near}."
+    link = (f' <a href="{e(d["cityPage"])}" data-th="ดูที่พักทั้งหมดใน{e(place_th(city))}" data-en="See all stays in {e(city)}">ดูที่พักทั้งหมดใน{e(place_th(city))}</a>'
             if d.get("cityPage") else "")
     if d.get("gpxSample"):  # preview line only: say so plainly under the map
-        cap_th += " · เส้นสีดำบนแผนที่เป็นเส้นทางตัวอย่าง ไม่ใช่เส้นทางแข่งจริง"
-        cap_en += " · the black line is a sample, not the race course"
+        cap_th += " เส้นสีดำบนแผนที่เป็นเส้นทางตัวอย่าง ไม่ใช่เส้นทางแข่งจริง"
+        cap_en += " The black line is a sample, not the race course."
     out += f'  <p class="staycap">{bi("span", cap_th, cap_en)}{link}</p>\n'
     return out + hotel_cards(ev, d, same)
 
@@ -446,7 +484,7 @@ def render(ev, nav, foot):
     finish = "TBC" if finish_tbc else (d.get("finish") or start)
     same = finish == start
     zone_th, zone_en = d["zoneTh"], d["zoneEn"]
-    km_list = " / ".join(x["km"] for x in d["distances"]) + " km"
+    km_th, km_en = km_line(d["distances"])
     venue_q = quote(f'{d.get("startMap", start)}, {city}')
     checked = ev.get("checkedOn", "")
     date_th = d["dayLabel"]
@@ -454,31 +492,32 @@ def render(ev, nav, foot):
         date_th = date_th.replace(k, v)
 
     rows = "\n".join(
-        f'    <tr><td>{bi("span", distance_th(x["name"]) + " · ", x["name"] + " · ") if x.get("name") else ""}<span class="d" data-th="{e(x["km"])} กม." data-en="{e(x["km"])} km">{e(x["km"])} กม.</span></td>'
-        f'<td class="num">{e(x.get("time") or "—")}</td>{bi("td", place_th(x.get("start") or start), x.get("start") or start)}{bi("td", place_th(x.get("finish") or finish), x.get("finish") or finish)}</tr>'
+        f'    <tr><td>{bi("span", *(name_km(x) if x.get("name") else km_show(x)), "d")}</td>'
+        + (f'<td class="num">{e(show_time(x["time"]))}</td>' if x.get("time") else bi("td", "รอยืนยัน", "TBA", "num")) + f'{bi("td", place_th(x.get("start") or start), x.get("start") or start)}{bi("td", place_th(x.get("finish") or finish), x.get("finish") or finish)}</tr>'
         for x in d["distances"])
 
     sched = "\n".join(
-        f'    <tr><td class="num">{e(r["when"])}</td>{bi("td", r["th"], r["en"])}{bi("td", r["stayTh"], r["stayEn"])}</tr>'
+        f'    <tr><td class="num">{e(show_time(r["when"]))}</td>{bi("td", r["th"], r["en"])}{bi("td", r["stayTh"], r["stayEn"])}</tr>'
         for r in d.get("schedule", []))
     if not sched:
-        sched = (f'    <tr>{bi("td", "ก่อนวันแข่ง", "Before", "num")}{bi("td", "รับบิบ", "BIB pickup")}{bi("td", "พักตั้งแต่คืนก่อนแข่ง", "Stay the night before")}</tr>\n'
-                 f'    <tr><td class="num">{e(d["dayLabel"])}</td>{bi("td", "ปล่อยตัว + เข้าเส้นชัย", "Start + finish")}{bi("td", f"พักใกล้{spot}", "Stay near the start")}</tr>\n'
-                 f'    <tr>{bi("td", "หลังแข่ง", "After", "num")}{bi("td", "พักฟื้น / เดินทางกลับ", "Recover / travel home")}{bi("td", "เลือกเช็กเอาต์สายถ้ามี", "Late checkout if available")}</tr>')
+        sched = (f'    <tr>{bi("td", "ก่อนวันแข่ง", "Before", "num")}{bi("td", "รับบิบ", "Bib pickup")}{bi("td", "พักตั้งแต่คืนก่อนแข่ง", "Stay the night before")}</tr>\n'
+                 f'    <tr><td class="num">{e(d["dayLabel"])}</td>{bi("td", "ปล่อยตัวและเข้าเส้นชัย", "Start and finish")}{bi("td", f"พักใกล้{spot}", "Stay near the start")}</tr>\n'
+                 f'    <tr>{bi("td", "หลังแข่ง", "After", "num")}{bi("td", "พักฟื้นและเดินทางกลับ", "Recover and travel home")}{bi("td", "เลือกเช็กเอาต์สายถ้ามี", "Late checkout if available")}</tr>')
 
     if finish_tbc:
         sf_same = bi("span", "รอผู้จัดยืนยันจุดเส้นชัย", "Finish point to be confirmed by the organizer", "status tbc")
     elif same:
-        sf_same = bi("span", "จุดเดียวกัน · พักที่เดียวจบ", "Same spot · one base", "status same")
+        sf_same = bi("span", "จุดเดียวกัน พักที่เดียวจบ", "Same spot, one base", "status same")
     else:
-        sf_same = bi("span", "คนละที่ · ระวังเรื่องการเดินทาง", "Different spots · plan your transport", "status diff")
-    city_link = (f'  <div class="allrow"><a href="{e(d["cityPage"])}" data-th="ดูที่พักทั้งหมดใน{e(place_th(city))} →" data-en="See all stays in {e(city)} →">ดูที่พักทั้งหมดใน{e(place_th(city))} →</a></div>\n'
+        sf_same = bi("span", "คนละที่ วางแผนการเดินทางไว้ก่อน", "Different spots, so plan your transport", "status diff")
+    city_link = (f'  <div class="allrow"><a href="{e(d["cityPage"])}" data-th="ดูที่พักทั้งหมดใน{e(place_th(city))}" data-en="See all stays in {e(city)}">ดูที่พักทั้งหมดใน{e(place_th(city))}</a></div>\n'
                  if d.get("cityPage") else "")
-    official = (f'  <div class="mapfoot" style="margin-top:12px"><span data-th="ข้อมูลจากเว็บไซต์ทางการ · ตรวจล่าสุด {e(checked)}" data-en="From the official website · last checked {e(checked)}">ข้อมูลจากเว็บไซต์ทางการ · ตรวจล่าสุด {e(checked)}</span> · '
+    ck_th, ck_en = th_date(checked) if re.match(r"\d{4}-\d{2}-\d{2}$", checked) else (checked, checked)
+    official = (f'  <div class="mapfoot" style="margin-top:12px"><span data-th="ข้อมูลจากเว็บไซต์ทางการ ตรวจล่าสุด {e(ck_th)} ดูได้ที่" data-en="From the official website, last checked {e(ck_en)}. Source:">ข้อมูลจากเว็บไซต์ทางการ ตรวจล่าสุด {e(ck_th)} ดูได้ที่</span> '
                 f'<a href="{e(d["officialUrl"])}" target="_blank" rel="noopener">{e(d["officialUrl"].split("//")[-1].rstrip("/"))}</a></div>\n'
                 if d.get("officialUrl") else "")
 
-    maps = d.get("maps") or [{"labelTh": f"แผนที่ · {place_th(city)}", "labelEn": f"Map · {city}", "lat": d["lat"], "lng": d["lng"], "venue": d.get("startMap", start)}]
+    maps = d.get("maps") or [{"labelTh": f"แผนที่{place_th(city)}", "labelEn": f"Map of {city}", "lat": d["lat"], "lng": d["lng"], "venue": d.get("startMap", start)}]
     maps_html = ""
     for i, m in enumerate(maps):
         vq = quote(f'{m["venue"]}, {city}')
@@ -486,16 +525,17 @@ def render(ev, nav, foot):
         maps_html += (f'  <div class="maplabel"><span data-th="{e(m["labelTh"])}" data-en="{e(m["labelEn"])}">{e(m["labelTh"])}</span><span>Stay22</span></div>\n'
                       f'  <iframe class="mapframe" id="{mid}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ที่พักใกล้{e(place_th(m["venue"]))}" data-th-title="ที่พักใกล้{e(place_th(m["venue"]))}" data-en-title="hotels near {e(m["venue"])}" '
                       f'src="https://www.stay22.com/embed/gm?aid={STAY22_AID}&amp;lat={m["lat"]}&amp;lng={m["lng"]}&amp;venue={vq}&amp;maincolor=72f1ba&amp;currency=THB&amp;priceper=nightly&amp;campaign=ev-{e(ev["slug"])}"></iframe>\n')
-    title_th = f"{name} — ที่พักใกล้{spot} | RaceStay"
-    title_en = f"{name} — Hotels Near the Start | RaceStay"
+    near_en = {"tri": "transition", "hyrox": "the venue"}.get(ev["sport"], "the start")
+    title_th = f"ที่พักใกล้{spot} {name} | RaceStay"
+    title_en = f"Hotels near {near_en} for {name} | RaceStay"
     head = f"""<!DOCTYPE html>
 <html lang="th">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-th="{e(title_th)}" data-en="{e(title_en)}">{e(name)} — RaceStay</title>
+<title data-th="{e(title_th)}" data-en="{e(title_en)}">{e(title_th)}</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<meta name="description" content="{e(name)} — ที่พักใกล้{spot} {e(place_th(start))} · {e(place_th(city))} · ระยะ {e(km_list[:-3])} กม.">
+<meta name="description" content="ที่พักใกล้{spot} {e(name)} ที่{e(place_th(start))} {e(place_th(city))} ระยะ {e(km_th)}">
 <link rel="stylesheet" href="assets/style.css?v={CSS_V}">
 <script src="assets/app.js?v={JS_V}" defer></script>
 </head>
@@ -507,26 +547,26 @@ def render(ev, nav, foot):
     lbl_en = {"tri": "transition", "hyrox": "venue"}.get(ev["sport"], "start")
     train = places.race_section(city, d["lat"], d["lng"], spot, lbl_en) if d.get("lat") else ""
     train_html = (f'\n<div class="band tone-paper2"><div class="in sec banded">\n'
-                  f'  <div class="seclabel"><span class="n" data-th="ซ้อมและฟื้นตัว" data-en="Train &amp; recover">ซ้อมและฟื้นตัว</span>'
+                  f'  <div class="seclabel"><span class="n" data-th="ซ้อมและฟื้นตัว" data-en="Train and recover">ซ้อมและฟื้นตัว</span>'
                   f'{bi("h2", f"ใกล้{spot}: ที่วิ่งเบา ฟิตเนส และที่ฟื้นตัว", f"Near the {lbl_en}: easy runs, gyms and recovery")}</div>\n'
                   f'{train}</div></div>\n') if train else ""
     body = f"""<div class="band herodark"><div class="in"><div class="crumb"><a href="index.html" data-th="← งานกีฬาทั้งหมด" data-en="← All events">← งานกีฬาทั้งหมด</a></div></div></div>
 
 <div class="band herodark"><div class="in phero">
-  {bi("div", s_th + " · " + place_th(city), s_en + " · " + city, "kick")}
+  {bi("div", s_th + "ที่" + place_th(city), ("Road race" if kind == "road" else s_en) + " in " + city, "kick")}
   <h1>{e(name)}</h1>
   {bi("p", ev["blurbTh"], ev["blurbEn"], "sub")}
 </div></div>
 
 <div class="band databand"><div class="in">
-  <span><b>{e(d["dayLabel"])}</b></span>{bi("span", place_th(start), start)}{bi("span", place_th(city), city)}{bi("span", km_list[:-3] + " กม.", km_list, "times")}
+  <span><b>{e(d["dayLabel"])}</b></span>{bi("span", place_th(start), start)}{bi("span", place_th(city), city)}{bi("span", km_th, km_en, "times")}
 </div></div>
 
 {panel}
 <div class="band tone-paper"><div class="in sec banded">
   <div class="seclabel"><span class="n" data-th="ทำไม" data-en="Why">ทำไม</span>{bi("h2", *H[0])}</div>
   {bi("p", d.get("whyTh", WHY[kind][0]), d.get("whyEn", WHY[kind][1]), "lead")}
-  <div class="callout"><span class="h" data-th="เคล็ดลับ" data-en="Insight · tip">เคล็ดลับ</span>{bi("span", d.get("tipTh", TIP[kind][0]), d.get("tipEn", TIP[kind][1]))}</div>
+  <div class="callout"><span class="h" data-th="เคล็ดลับ" data-en="Tip">เคล็ดลับ</span>{bi("span", d.get("tipTh", TIP[kind][0]), d.get("tipEn", TIP[kind][1]))}</div>
 </div></div>
 
 <div class="band tone-white"><div class="in sec banded">
@@ -544,9 +584,9 @@ def render(ev, nav, foot):
   <div class="seclabel"><span class="n" data-th="การเดินทาง" data-en="Transit">การเดินทาง</span>{bi("h2", *H[3])}</div>
   <div class="table-wrap"><table>
     <tr><th data-th="วิธี" data-en="Option">วิธี</th><th data-th="รายละเอียด" data-en="Details">รายละเอียด</th><th data-th="เหมาะกับ" data-en="Best for">เหมาะกับ</th></tr>
-    <tr>{bi("td", "เดินจากที่พัก", "Walk", "d")}{bi("td", "ชัวร์สุด ไม่ลุ้นจราจรหรือถนนปิด", "Surest — no traffic or closures")}{bi("td", "พักย่าน " + zone_th, zone_en + " stays")}</tr>
-    <tr><td class="d">Grab / <span data-th="แท็กซี่" data-en="Taxi">แท็กซี่</span></td>{bi("td", "เผื่อเวลาช่วงเช้ามืด · รถอาจหายาก", "Allow extra time pre-dawn · cars can be scarce")}{bi("td", "คนพักไกล", "Farther stays")}</tr>
-    <tr>{bi("td", "รถรับส่งของงาน", "Event shuttle", "d")}{bi("td", "เช็กประกาศผู้จัดว่ามีรถรับส่งหรือไม่", "Check the organizer’s notices for shuttles")}{bi("td", "คนไม่มีรถ", "No car")}</tr>
+    <tr>{bi("td", "เดินจากที่พัก", "Walk", "d")}{bi("td", "ชัวร์สุด ไม่ต้องลุ้นรถติดหรือถนนปิด", "The surest way, with no traffic or road closures to worry about")}{bi("td", "คนพักย่าน" + zone_th, "Stays " + zone_en[0].lower() + zone_en[1:] if zone_en.startswith("Around") else zone_en + " stays")}</tr>
+    <tr><td class="d">Grab <span data-th="หรือแท็กซี่" data-en="or taxi">หรือแท็กซี่</span></td>{bi("td", "เผื่อเวลาช่วงเช้ามืด เพราะรถอาจหายาก", "Allow extra time before dawn, when cars can be scarce")}{bi("td", "คนพักไกล", "Farther stays")}</tr>
+    <tr>{bi("td", "รถรับส่งของงาน", "Event shuttle", "d")}{bi("td", "เช็กประกาศผู้จัดว่ามีรถรับส่งหรือไม่", "Check the organizer's notices for shuttles")}{bi("td", "คนไม่มีรถ", "No car")}</tr>
   </table></div>
 </div></div>
 
@@ -562,10 +602,10 @@ def render(ev, nav, foot):
 <div class="band tone-white"><div class="in sec banded" id="faq">
   <div class="seclabel"><span class="n" data-th="คำถามบ่อย" data-en="FAQ">คำถามบ่อย</span>{bi("h2", *H[5])}</div>
   <div class="faq2" style="margin-top:16px">
-    <details open>{bi("summary", "ควรจองที่พักกี่คืน?", "How many nights should I book?")}{bi("p", "อย่างน้อยคืนก่อนแข่ง (เผื่อรับบิบ) ถ้าวิ่งระยะไกลเผื่ออีกคืนหลังแข่งไว้พักฟื้น", "At least the night before (for BIB pickup); for long distances add a recovery night.")}</details>
-    <details>{bi("summary", "ควรพักย่านไหน?", "Where should I stay?")}{bi("p", "แนะนำย่าน " + zone_th + " ที่เดินทางสะดวกถึง" + spot, "We recommend " + zone_en + " — easy to reach the start.")}</details>
-    <details>{bi("summary", "ปล่อยตัวเช้ามืด อาหารเช้าทำยังไง?", "Early start — what about breakfast?")}{bi("p", "ถามที่พักว่าขอกล่องอาหารเช้าล่วงหน้าได้ไหม หรือเตรียมของกินเบา ๆ ไว้เอง", "Ask your stay for a pre-arranged breakfast box, or bring light snacks.")}</details>
-    <details>{bi("summary", "ฝากกระเป๋าหลังเช็กเอาต์ได้ไหม?", "Can I store luggage after checkout?")}{bi("p", "ได้เกือบทุกที่ · ถ้าเลือกที่เช็กเอาต์สายได้ จะอาบน้ำหลังแข่งได้สบาย", "Almost everywhere · a late checkout lets you shower after finishing.")}</details>
+    <details open>{bi("summary", "ควรจองที่พักกี่คืน?", "How many nights should I book?")}{bi("p", "อย่างน้อยคืนก่อนแข่ง จะได้ไปรับบิบทัน ถ้าลงระยะไกลให้จองเพิ่มอีกคืนหลังแข่งไว้พักฟื้น", "At least the night before, so you can pick up your bib. For long distances, add a night after the race to recover.")}</details>
+    <details>{bi("summary", "ควรพักย่านไหน?", "Where should I stay?")}{bi("p", "แนะนำย่าน" + zone_th + " เดินทางไป" + spot + "สะดวก", zone_en + ". From there it's easy to get to " + near_en + ".")}</details>
+    <details>{bi("summary", "ปล่อยตัวเช้ามืด อาหารเช้าทำยังไง?", "What about breakfast before an early start?")}{bi("p", "ถามที่พักว่าขอกล่องอาหารเช้าล่วงหน้าได้ไหม หรือเตรียมของกินเบา ๆ ไว้เอง", "Ask your stay for a pre-arranged breakfast box, or bring light snacks.")}</details>
+    <details>{bi("summary", "ฝากกระเป๋าหลังเช็กเอาต์ได้ไหม?", "Can I store luggage after checkout?")}{bi("p", "ได้เกือบทุกที่ ถ้าเลือกที่ที่เช็กเอาต์สายได้ จะได้อาบน้ำหลังแข่งสบาย ๆ", "Almost everywhere. A late checkout also lets you shower after the race.")}</details>
   </div>
 </div></div>
 
