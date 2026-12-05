@@ -887,10 +887,13 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
 .lined{--pad:clamp(var(--space-20),4vw,var(--space-56));--ind:clamp(var(--space-16),3vw,var(--space-48));--rule:var(--line-strong);--rule-dark:rgba(255,255,255,.16)}
 .lined .band:not(.onvid) > .in.sec{position:relative;padding-left:calc(var(--pad) + var(--ind))}
 .lined .band:not(.onvid) > .in.sec::before{content:"";position:absolute;top:0;bottom:0;left:var(--pad);border-left:1px solid var(--rule);pointer-events:none}
-.lined .band:not(.onvid) > .in.sec::after{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);height:3px;background:linear-gradient(var(--mint),var(--mint)) 0 0/40px 3px no-repeat,linear-gradient(var(--rule),var(--rule)) 0 0/100% 1px no-repeat;pointer-events:none}
+.lined .band:not(.onvid) > .in.sec::after{content:"";position:absolute;top:0;left:var(--pad);right:calc((100% - 100vw) / 2);height:3px;background:linear-gradient(var(--mint),var(--mint)) 0 0/40px 3px no-repeat,linear-gradient(var(--rule),var(--rule)) 0 0/100% 1px no-repeat;pointer-events:none}
 .lined .stay{border-top:0;border-bottom:0}
+.lined .band:has(> .in.sec){overflow-x:clip}
+/* a section that ends on a ruled grid drops its bottom space, so the grid lines and the spine run into the next band */
+.lined .band:not(.onvid) > .in.sec:has(> .grid.c3:last-child){padding-bottom:0}
 /* cards -> ruled cells, flush on the spine; text lines up with the heading above */
-.lined .sec .grid.c3{gap:0;margin-left:calc(-1 * var(--ind));border-top:1px solid var(--rule)}
+.lined .sec .grid.c3{gap:0;margin-left:calc(-1 * var(--ind));border-top:1px solid var(--rule);border-right:1px solid var(--rule)}
 .lined .sec .grid.c3 > .card{background:transparent;border:0;border-left:1px solid var(--rule);border-radius:0;box-shadow:none;padding:var(--space-28) var(--ind) var(--space-32);min-height:280px;transition:background var(--dur-base)}
 .lined .sec .grid.c3 > a.card:hover{background:var(--white);transform:none;box-shadow:none}
 .lined .sec .grid.c3 > .card h3{font-size:22px;line-height:1.35}
@@ -899,10 +902,16 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
 /* calendar: 13 month tiles -> one ruled strip on the spine; the month list drops its white box */
 .lined .mtabs{gap:0;margin-left:calc(-1 * var(--ind));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .lined .mtab,.lined .mtab.off,.lined .mtab.tba{border-radius:0;box-shadow:none;background:transparent;border-left:1px solid var(--rule);padding:var(--space-14) var(--space-4) var(--space-12)}
+.lined .mtab:last-child{border-right:1px solid var(--rule)}
 .lined .mtab:hover{background:var(--white);box-shadow:none}
 .lined .mtab[aria-selected="true"]{background:var(--ink)}
 .lined .mtab:focus-visible{outline-offset:-3px}
-.lined .mpanel{background:transparent;box-shadow:none;border-radius:0;padding:var(--space-8) 0 0}
+.lined .mpanel{background:transparent;box-shadow:none;border-radius:0;padding:0;margin-left:calc(-1 * var(--ind));border:1px solid var(--rule);border-left:0}
+.lined .mlh{padding:var(--space-16) var(--ind) var(--space-12)}
+.lined .mgrid{column-gap:0;column-rule:1px solid var(--rule)}
+.lined .crow{padding:var(--space-12) var(--ind)}
+.lined .crow:focus-visible{outline-offset:-3px;border-radius:0}
+.lined .mgrid .none{padding:var(--space-12) var(--ind) var(--space-16)}
 .lined .cal .legend{margin-top:var(--space-16)}
 @media(max-width:760px){
   .lined .mtabs{margin-left:calc(-1 * var(--ind));margin-right:calc(-1 * var(--pad));padding:0 var(--pad) 0 0}
