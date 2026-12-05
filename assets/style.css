@@ -954,3 +954,6 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
 .band > .in:has(> .ad.leader) > .ad.leader{width:auto}
 .in.sec > .faq2 .faqcat{margin:0;padding:var(--space-28) var(--ind) var(--space-12);border-top:1px solid var(--rule)}
 .in.sec > .faq2 .faqcat + details{border-top:0;padding-top:var(--space-8)}
+/* the race-page stat panel sits on its own band right above the first section: give the opener rule room */
+.band > .in:has(> .statpanel){padding-bottom:var(--space-56)}
+@media(max-width:760px){.band > .in:has(> .statpanel){padding-bottom:var(--space-36)}}
