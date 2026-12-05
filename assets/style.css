@@ -986,3 +986,24 @@ a.prow:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radi
   .evcard .dbody h3{font-size:24px;line-height:1.25;font-weight:700}
   .evcard .dbody .desc{font-size:16px;line-height:1.6}
 }
+/* ===== light page hero on the line system (owner 2026-12-05, organizers: "line spacing and composition"):
+   the hero text starts on the same left edge as every section below it (spine + indent), the subtitle sits
+   --gap-line above the first section rule, and the title gets room to breathe before the subtitle.
+   Dark race heroes keep their own layout. ===== */
+.band:not(.herodark):not(.onvid) > .in.phero{padding-left:calc(var(--pad) + var(--ind));padding-bottom:var(--gap-line)}
+.phero h1{margin-bottom:var(--space-16)}
+.phero .sub{line-height:1.7}
+/* ===== forms (organizers, advertise): label sits 8px above its field, fields 20px apart. On desktop the section
+   becomes two columns — heading and intro on the left, the form on the right with fields paired two-up. ===== */
+.form{gap:var(--space-20)}
+.form .field{display:grid;gap:var(--space-8);min-width:0}
+.form .field label{margin-bottom:0}
+.form .btn{margin-top:var(--space-4)}
+.form .formnote{margin-top:calc(var(--space-8) * -1)}
+@media(min-width:1024px){
+  .in.sec:has(> .form){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;column-gap:var(--space-64);align-content:start}
+  .in.sec:has(> .form) > .seclabel{grid-column:1;grid-row:1}
+  .in.sec:has(> .form) > .lead{grid-column:1;grid-row:2;align-self:start}
+  .in.sec:has(> .form) > .form{grid-column:2;grid-row:1 / span 2;grid-template-columns:1fr 1fr;column-gap:var(--space-24);max-width:none;margin-top:0}
+  .form .field.full,.form .btn,.form .formnote{grid-column:1 / -1}
+}

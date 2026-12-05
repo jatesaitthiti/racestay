@@ -6,7 +6,7 @@
 <title data-th="สำหรับผู้จัดงาน | RaceStay" data-en="For Organizers | RaceStay">สำหรับผู้จัดงาน | RaceStay</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="description" content="ลงงานกีฬาของคุณบน RaceStay ได้ฟรี เราช่วยนักกีฬาหาที่พักใกล้จุดสตาร์ท คำถามเรื่องที่พักจะได้น้อยลง">
-<link rel="stylesheet" href="assets/style.css?v=125">
+<link rel="stylesheet" href="assets/style.css?v=126">
 <script src="assets/app.js?v=37" defer></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
 <!-- HERO -->
 <div class="band"><div class="in phero">
   <div class="kick" data-th="สำหรับผู้จัดงาน" data-en="For organizers">สำหรับผู้จัดงาน</div>
-  <h1 data-th="ลงงานของคุณบน RaceStay<br>ฟรี" data-en="List your event on RaceStay<br>free">ลงงานของคุณบน RaceStay<br>ฟรี</h1>
+  <h1 data-th="ลงงานของคุณบน RaceStay ได้ฟรี" data-en="List your event on RaceStay for free">ลงงานของคุณบน RaceStay ได้ฟรี</h1>
   <p class="sub" data-th="จัดงานวิ่ง เทรล ไตรกีฬา หรือไฮรอกซ์อยู่ใช่ไหม ให้เราช่วยนักกีฬาของคุณหาที่พักใกล้จุดสตาร์ท คำถามเรื่องที่พักจะน้อยลง และคนมาถึงเส้นสตาร์ททันเวลามากขึ้น" data-en="Running a road race, trail, triathlon or HYROX? Let us help your athletes find hotels near the start. You get fewer questions about where to stay, and more athletes make the gun on time.">จัดงานวิ่ง เทรล ไตรกีฬา หรือไฮรอกซ์อยู่ใช่ไหม ให้เราช่วยนักกีฬาของคุณหาที่พักใกล้จุดสตาร์ท คำถามเรื่องที่พักจะน้อยลง และคนมาถึงเส้นสตาร์ททันเวลามากขึ้น</p>
 </div></div>
 
@@ -70,23 +70,33 @@
 <!-- SUBMIT FORM -->
 <div class="band stay"><div class="in sec">
   <div class="seclabel"><span class="n" data-th="ส่งข้อมูล" data-en="Submit">ส่งข้อมูล</span><h2 data-th="ส่งข้อมูลงานของคุณ" data-en="Submit your event">ส่งข้อมูลงานของคุณ</h2></div>
-  <p class="lead" data-th="กรอกข้อมูลเบื้องต้น ทีมงานจะติดต่อกลับเพื่อจัดทำหน้างานให้ (แบบฟอร์มสาธิต)" data-en="Share the basics and our team will follow up to build your event page. (Demo form.)">กรอกข้อมูลเบื้องต้น ทีมงานจะติดต่อกลับเพื่อจัดทำหน้างานให้ (แบบฟอร์มสาธิต)</p>
+  <p class="lead" data-th="กรอกข้อมูลเบื้องต้น ทีมงานจะติดต่อกลับเพื่อ<span class='nobr'>จัดทำหน้างานให้ (แบบฟอร์มสาธิต)</span>" data-en="Share the basics and our team will follow up to build your event page. <span class='nobr'>(Demo form.)</span>">กรอกข้อมูลเบื้องต้น ทีมงานจะติดต่อกลับเพื่อ<span class='nobr'>จัดทำหน้างานให้ (แบบฟอร์มสาธิต)</span></p>
   <form class="form" onsubmit="return false">
-    <label for="f-organizers-1" data-th="ชื่องาน" data-en="Event name">ชื่องาน</label>
-    <input id="f-organizers-1" type="text" aria-label="ชื่องาน" data-th-aria="ชื่องาน" data-en-aria="event name" data-th-ph="เช่น Amazing Thailand Marathon 2027" data-en-ph="e.g. Amazing Thailand Marathon 2027" placeholder="เช่น Amazing Thailand Marathon 2027">
-    <label for="f-organizers-2" data-th="ประเภทกีฬา" data-en="Sport">ประเภทกีฬา</label>
-    <select id="f-organizers-2" aria-label="กีฬา" data-th-aria="กีฬา" data-en-aria="sport">
-      <option data-th="วิ่งถนน" data-en="Road running">วิ่งถนน</option>
-      <option data-th="วิ่งเทรล" data-en="Trail running">วิ่งเทรล</option>
-      <option data-th="ไตรกีฬา" data-en="Triathlon">ไตรกีฬา</option>
-      <option data-th="ไฮรอกซ์" data-en="HYROX">ไฮรอกซ์</option>
-    </select>
-    <label for="f-organizers-3" data-th="เมืองหรือจังหวัด" data-en="City or province">เมืองหรือจังหวัด</label>
-    <input id="f-organizers-3" type="text" aria-label="เมือง" data-th-aria="เมือง" data-en-aria="city" data-th-ph="เช่น กรุงเทพฯ" data-en-ph="e.g. Bangkok" placeholder="เช่น กรุงเทพฯ">
-    <label for="f-organizers-4" data-th="วันที่จัดงาน" data-en="Event date">วันที่จัดงาน</label>
-    <input id="f-organizers-4" type="text" aria-label="วันที่" data-th-aria="วันที่" data-en-aria="date" data-th-ph="เช่น 28 พ.ย. 2027" data-en-ph="e.g. 28 Nov 2027" placeholder="เช่น 28 พ.ย. 2027">
-    <label for="f-organizers-5" data-th="อีเมลติดต่อ" data-en="Contact email">อีเมลติดต่อ</label>
-    <input id="f-organizers-5" type="email" aria-label="อีเมล" data-th-aria="อีเมล" data-en-aria="email" data-th-ph="you@email.com" data-en-ph="you@email.com" placeholder="you@email.com">
+    <div class="field full">
+      <label for="f-organizers-1" data-th="ชื่องาน" data-en="Event name">ชื่องาน</label>
+      <input id="f-organizers-1" type="text" aria-label="ชื่องาน" data-th-aria="ชื่องาน" data-en-aria="event name" data-th-ph="เช่น Amazing Thailand Marathon 2027" data-en-ph="e.g. Amazing Thailand Marathon 2027" placeholder="เช่น Amazing Thailand Marathon 2027">
+    </div>
+    <div class="field">
+      <label for="f-organizers-2" data-th="ประเภทกีฬา" data-en="Sport">ประเภทกีฬา</label>
+      <select id="f-organizers-2" aria-label="กีฬา" data-th-aria="กีฬา" data-en-aria="sport">
+        <option data-th="วิ่งถนน" data-en="Road running">วิ่งถนน</option>
+        <option data-th="วิ่งเทรล" data-en="Trail running">วิ่งเทรล</option>
+        <option data-th="ไตรกีฬา" data-en="Triathlon">ไตรกีฬา</option>
+        <option data-th="ไฮรอกซ์" data-en="HYROX">ไฮรอกซ์</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-organizers-3" data-th="เมืองหรือจังหวัด" data-en="City or province">เมืองหรือจังหวัด</label>
+      <input id="f-organizers-3" type="text" aria-label="เมือง" data-th-aria="เมือง" data-en-aria="city" data-th-ph="เช่น กรุงเทพฯ" data-en-ph="e.g. Bangkok" placeholder="เช่น กรุงเทพฯ">
+    </div>
+    <div class="field">
+      <label for="f-organizers-4" data-th="วันที่จัดงาน" data-en="Event date">วันที่จัดงาน</label>
+      <input id="f-organizers-4" type="text" aria-label="วันที่" data-th-aria="วันที่" data-en-aria="date" data-th-ph="เช่น 28 พ.ย. 2027" data-en-ph="e.g. 28 Nov 2027" placeholder="เช่น 28 พ.ย. 2027">
+    </div>
+    <div class="field">
+      <label for="f-organizers-5" data-th="อีเมลติดต่อ" data-en="Contact email">อีเมลติดต่อ</label>
+      <input id="f-organizers-5" type="email" aria-label="อีเมล" data-th-aria="อีเมล" data-en-aria="email" data-th-ph="you@email.com" data-en-ph="you@email.com" placeholder="you@email.com">
+    </div>
     <button class="btn" type="submit" data-th="ส่งข้อมูลงาน" data-en="Submit event">ส่งข้อมูลงาน</button>
     <div class="formnote" data-th="* แบบฟอร์มนี้เป็นตัวอย่าง ยังไม่ส่งข้อมูลจริง" data-en="* This is a demo form. It does not send anything yet.">* แบบฟอร์มนี้เป็นตัวอย่าง ยังไม่ส่งข้อมูลจริง</div>
   </form>
